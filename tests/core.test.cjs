@@ -1,9 +1,9 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
-const {roundTripDistance, storeMenus, seatingFor, estimateSeats, mealProfiles, estimateMeal, features, restaurants, modes, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl, menuPrice} = require('../data.js');
+const {roundTripDistance, storeMenus, seatingFor, estimateSeats, mealProfiles, estimateMeal, features, restaurants, modes, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl, storefrontMenus} = require('../data.js');
 
 test('公開店家資料具有唯一 ID、合法距離與設施狀態', () => {
-  assert.equal(restaurants.length, 49);
+  assert.equal(restaurants.length, 42);
   const records = restaurants;
   assert.equal(new Set(records.map(item => item.id)).size, records.length);
   for (const item of records) {
@@ -20,7 +20,7 @@ test('公開店家資料具有唯一 ID、合法距離與設施狀態', () => {
   }
 });
 test('可量化的往返交通係數與 0.5 km 已知答案', () => {
-  assert.deepEqual(Object.values(modes).map(([,rate]) => emissions(0.5, rate)), [0,0,0.09,0.2,0.078]);
+  assert.deepEqual(Object.values(modes).map(([,rate]) => rate === null ? null : emissions(0.5, rate)), [0,0,0.09,0.2,null]);
   assert.equal(emissions(0, 0.2),0);
 });
 test('拒絕負值、空值、非數值及無限大', () => {
@@ -29,9 +29,10 @@ test('拒絕負值、空值、非數值及無限大', () => {
     assert.throws(() => emissions(0.5,value),RangeError);
   }
 });
-test('搜尋、設施交集與未知狀態', () => {
-  assert.deepEqual(selectRestaurants(restaurants,'',['wifi'],'near').map(item => item.name),['樂丘廚房','泰丘鍋物']);
-  assert.equal(selectRestaurants(restaurants,'',['drink'],'near').length,6);
+test('搜尋、設施交集與無符合結果', () => {
+  assert.deepEqual(selectRestaurants(restaurants,'',['wifi'],'near').map(item => item.name),['泰丘鍋物','海底撈火鍋中友店','微滷']);
+  assert.equal(selectRestaurants(restaurants,'',['drink'],'near').length,27);
+  assert.deepEqual(selectRestaurants(restaurants,'不存在的店名',['wifi','drink'],'near'),[]);
 });
 test('排序不修改原始資料', () => {
   const input = [restaurants[1], restaurants[0]];
@@ -69,9 +70,8 @@ test('座位區間依時段與平假日改變，拒絕無效輸入', () => {
 test('店家菜單資料只列個別門市品項，每道都有可用配方', () => {
   const stores = restaurants;
   assert.ok(stores.every(store => storeMenus[store.name]?.items.length));
-  for (const [name, menu] of Object.entries(storeMenus)) {
-    const store = stores.find(item => item.name === name);
-    assert.ok(store,name);
+  for (const {name} of stores) {
+    const menu = storeMenus[name];
     assert.equal(new URL(menu.source).protocol,'https:');
     assert.ok(menu.items.length);
     assert.equal(new Set(menu.items.map(([,id])=>id)).size,menu.items.length);
@@ -85,21 +85,17 @@ test('店家菜單資料只列個別門市品項，每道都有可用配方', ()
     assert.ok(Number.isInteger(low) && Number.isInteger(high) && low >= 0 && high >= low,store.name);
     assert.ok(high === 0 || peak.length > 0,store.name);
   }
-  assert.deepEqual(seatingFor(stores.find(store=>store.name==='金色魔法紅茶')).capacity,[0,0]);
+  assert.deepEqual(seatingFor(stores.find(store=>store.id==='directory-金色魔法紅茶')).capacity,[0,0]);
   assert.equal(storeMenus['泰丘鍋物'].items.length,3);
   assert.equal(storeMenus['日嚐拉麵館'].items[0][0],'九州豚骨拉麵');
-  assert.equal(stores.find(store=>store.name==='統元豆花').capacity,20);
 });
 test('公開店家以各據點步行去回程計算，缺少資料保留空值', () => {
   const routes = restaurants.filter(shop => shop.walking);
-  assert.equal(routes.length,48);
+  assert.equal(routes.length,42);
   for (const {walking} of routes) assert.ok(walking.outMeters > 0 && walking.backMeters > 0);
   assert.ok(new Set(routes.map(shop=>roundTripDistance(shop))).size > 25);
   assert.equal(roundTripDistance({km:0.3}),null);
   assert.equal(roundTripDistance({walking:{outMeters:150,backMeters:190}}),0.34);
-  const sorted = selectRestaurants(restaurants,'',[],'near');
-  assert.deepEqual(sorted.filter(shop=>!shop.walking).map(shop=>shop.name),['Morni 莫尼早餐一中店']);
-  assert.equal(sorted.at(-1).name,'Morni 莫尼早餐一中店');
 });
 test('五種交通方式正確傳給 Google 地圖', () => {
   const expected = {walk:'walking',bike:'bicycling',scooter:'two-wheeler',car:'driving',transit:'transit'};
@@ -117,15 +113,19 @@ test('五種交通方式正確傳給 Google 地圖', () => {
   assert.match(new URL(googleDirectionsUrl(restaurants[1],'transit')).searchParams.get('origin'),/三民校區/);
 });
 
-test('每個店家品項有正數單價，且參考價保留來源', () => {
-  for (const shop of restaurants) {
-    for (const [,id] of storeMenus[shop.name].items) {
-      const price = menuPrice(shop,id);
-      assert.ok(Number.isInteger(price.amount) && price.amount > 0,shop.name + ' ' + id);
-      if (price.source) assert.equal(new URL(price.source).protocol,'https:');
+test('門市菜單依店家 ID 提供品項、價位標示與來源', () => {
+  for (const {id} of restaurants) {
+    const menu = storefrontMenus[id];
+    assert.ok(menu?.categories.length,id);
+    assert.equal(new URL(menu.source).protocol,'https:');
+    for (const [category,items] of menu.categories) {
+      assert.ok(category && items.length,id);
+      for (const {name,price,source} of items) {
+        assert.ok(name && price,id);
+        if (source) assert.equal(new URL(source).protocol,'https:');
+      }
     }
   }
-  const ot = restaurants.find(shop=>shop.name==='一中大本營');
-  assert.equal(menuPrice(ot,'otEgg').amount,75);
-  assert.equal(menuPrice(ot,'taroEgg').source,null);
+  const [,friedItems] = storefrontMenus.fried.categories[0];
+  assert.equal(friedItems.find(item => item.name === '招牌大雞排').price,'門市 90 元');
 });
