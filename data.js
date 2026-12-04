@@ -7112,14 +7112,13 @@ if (typeof module !== 'undefined') module.exports = {storefrontMealProfile, elec
 const businessHours = {
   "fried": {
     "days": "週一至週日",
-    "hours": "週一至週五 15:00–23:00；週六、日 12:30–23:00",
+    "hours": "週一至週五 15:00–23:00；週六至週日 12:30–23:00",
     "closed": "無公休"
   },
   "ice": {
-    "days": "週一至週日",
+    "days": "週一、週三至週日",
     "hours": "12:00–22:00",
-    "closed": "無公休",
-    "note": "公休及時間來源有差異"
+    "closed": "週二公休"
   },
   "half": {
     "days": "週二至週日",
@@ -7133,9 +7132,8 @@ const businessHours = {
   },
   "tea": {
     "days": "週一至週日",
-    "hours": "11:00 起；打烊時間待確認",
-    "closed": "無公休",
-    "note": "不同來源打烊時間不一致"
+    "hours": "11:00–23:00",
+    "closed": "無公休"
   },
   "bean": {
     "days": "週一至週日",
@@ -7144,30 +7142,28 @@ const businessHours = {
   },
   "directory-一心古早味蛋餅": {
     "days": "週一至週日",
-    "hours": "週一至週五 06:30–12:00；週六、日 07:00–12:00",
+    "hours": "07:00–12:00",
     "closed": "無公休"
   },
   "directory-OT蛋餅": {
     "days": "週二至週日",
-    "hours": "06:30 起；打烊時間待確認",
+    "hours": "週二至週五 06:30–11:20；週六至週日 07:00–11:15",
     "closed": "週一公休"
   },
   "directory-一中街打餅舖烙餅": {
     "days": "週一至週日",
-    "hours": "11:00–23:00",
+    "hours": "11:00–22:30",
     "closed": "無公休"
   },
   "directory-朝氣美濃商行": {
     "days": "週一至週日",
     "hours": "07:00–14:00",
-    "closed": "無公休",
-    "note": "外送接單時段，門市待確認"
+    "closed": "無公休"
   },
   "directory-晨家": {
     "days": "週一至週日",
-    "hours": "06:30–13:45",
-    "closed": "無公休",
-    "note": "外送接單時段，門市待確認"
+    "hours": "06:30–14:00",
+    "closed": "無公休"
   },
   "directory-阿如早餐店": {
     "days": "週一至週日",
@@ -7177,8 +7173,7 @@ const businessHours = {
   "directory-再睡5分鐘": {
     "days": "週一至週日",
     "hours": "11:05–22:00",
-    "closed": "無公休",
-    "note": "來源時段有差異"
+    "closed": "無公休"
   },
   "directory-多多茶坊": {
     "days": "週一至週日",
@@ -7192,39 +7187,37 @@ const businessHours = {
   },
   "directory-阿里山鐵道紅茶冰": {
     "days": "週一至週日",
-    "hours": "待確認",
+    "hours": "11:00–22:00",
     "closed": "無公休"
   },
   "directory-山裏山外": {
     "days": "週一至週日",
-    "hours": "10:30–21:50",
-    "closed": "無公休",
-    "note": "外送接單時段，門市待確認"
+    "hours": "10:30–22:00",
+    "closed": "無公休"
   },
   "directory-Q弟紅豆餅一中店": {
     "days": "週一至週日",
-    "hours": "待確認",
-    "closed": "無公休",
-    "note": "先前查到的地址不同，暫不套用"
+    "hours": "11:00–22:00",
+    "closed": "無公休"
   },
   "directory-王子神谷日式厚鬆餅": {
-    "days": "週一、週三至週日",
-    "hours": "週一、五至日 13:30–21:30；週三 15:30–21:30；週四 14:00–21:30",
-    "closed": "週二公休"
+    "days": "週一、週四至週日",
+    "hours": "13:30–21:30",
+    "closed": "週二、週三公休"
   },
   "directory-老窗白糖粿": {
-    "days": "週一、週三至週日",
-    "hours": "13:00–22:00",
-    "closed": "週二公休"
+    "days": "週一至週三、週五至週日",
+    "hours": "週一、週六、週日 14:00–21:30；週二、週三、週五 14:30–21:30",
+    "closed": "週四公休"
   },
   "directory-第一名地瓜球": {
     "days": "週二至週日",
-    "hours": "16:00–22:00（週日另有 15:00 開門紀錄）",
+    "hours": "週二至週五 16:00–22:00；週六至週日 15:00–22:00",
     "closed": "週一公休"
   },
   "directory-艾德咖啡": {
     "days": "週一至週日",
-    "hours": "週日至週四 10:00–22:00；週五、六 10:00–22:40",
+    "hours": "週日至週四 10:00–22:10；週五至週六 10:00–22:40",
     "closed": "無公休"
   },
   "directory-和記傻瓜麵": {
@@ -7238,24 +7231,23 @@ const businessHours = {
     "closed": "無公休"
   },
   "directory-九州拉麵": {
+    "days": "週一至週六",
+    "hours": "11:00–20:00",
+    "closed": "週日公休"
+  },
+  "directory-好吃河粉": {
+    "days": "週一至週日",
+    "hours": "10:30–20:30",
+    "closed": "無公休"
+  },
+  "directory-好犀利麻辣燙 愛廣場店": {
     "days": "週一至週日",
     "hours": "11:00–20:00",
     "closed": "無公休"
   },
-  "directory-好吃河粉": {
-    "days": "週二至週日",
-    "hours": "10:30–20:30",
-    "closed": "週一公休"
-  },
-  "directory-好犀利麻辣燙 愛廣場店": {
-    "days": "週一至週日",
-    "hours": "11:00–22:00",
-    "closed": "無公休",
-    "note": "商場時段，店家待確認"
-  },
   "directory-泰丘鍋物": {
     "days": "週一至週日",
-    "hours": "11:30–22:00（最後點餐 21:00）",
+    "hours": "11:30–22:00",
     "closed": "無公休"
   },
   "directory-那個鍋": {
@@ -7264,19 +7256,18 @@ const businessHours = {
     "closed": "無公休"
   },
   "directory-全方位自助餐": {
-    "days": "週一至週日",
-    "hours": "待確認",
-    "closed": "無公休"
+    "days": "週一至週五",
+    "hours": "11:30–13:30、17:00–19:00",
+    "closed": "週六、週日公休"
   },
   "directory-古早味便當": {
     "days": "週一至週日",
     "hours": "11:30–20:00",
-    "closed": "無公休",
-    "note": "分店時間待確認"
+    "closed": "無公休"
   },
   "directory-阿六飯筒": {
     "days": "週一至週日",
-    "hours": "待確認",
+    "hours": "11:00–21:30",
     "closed": "無公休"
   },
   "directory-求求辣年糕": {
@@ -7286,50 +7277,47 @@ const businessHours = {
   },
   "directory-日船章魚燒": {
     "days": "週一至週日",
-    "hours": "16:00–23:00",
+    "hours": "12:00–22:30",
     "closed": "無公休"
   },
   "directory-品香滷味燙": {
-    "days": "週一至週日",
+    "days": "週日至週五",
     "hours": "11:30–22:00",
-    "closed": "無公休",
-    "note": "週六營業待確認"
+    "closed": "週六公休"
   },
   "directory-微滷": {
-    "days": "週一至週日",
+    "days": "週一、週三至週日",
     "hours": "11:30–20:00",
-    "closed": "無公休"
+    "closed": "週二公休"
   },
   "directory-日嚐拉麵館": {
     "days": "週一至週日",
-    "hours": "週一至週五 11:00–14:00、16:00–21:00；週六、日 11:00–21:00",
-    "closed": "無公休",
-    "note": "週一營業待確認"
+    "hours": "11:00–15:00、16:00–20:00",
+    "closed": "無公休"
   },
   "directory-日日利海盜飯糰": {
     "days": "週一、週二、週四至週日",
-    "hours": "06:31–12:00",
+    "hours": "06:30–12:00",
     "closed": "週三公休"
   },
   "directory-桐生日式可麗餅": {
-    "days": "週一至週日",
-    "hours": "14:00–21:00（售完可能提早打烊）",
-    "closed": "無公休",
-    "note": "實際休息依官方公告"
+    "days": "週二至週日",
+    "hours": "14:00–21:00",
+    "closed": "週一公休"
   },
   "directory-滷王滷味": {
     "days": "週一至週日",
-    "hours": "待確認",
+    "hours": "11:00–23:30",
     "closed": "無公休"
   },
   "directory-JT燉飯": {
     "days": "週一至週日",
-    "hours": "11:00–21:45",
+    "hours": "週一至週四 11:00–21:30；週五至週日 11:00–22:00",
     "closed": "無公休"
   },
   "directory-海底撈火鍋 中友店": {
     "days": "週一至週日",
-    "hours": "11:00–翌日 04:00",
+    "hours": "11:00–隔日04:00",
     "closed": "無公休"
   }
 };
@@ -7354,7 +7342,7 @@ const userServiceUpdates = {
     "services": "d"
   },
   "tea": {
-    "name": "阿月紅茶冰",
+    "name": "阿月紅茶冰（愛廣場）",
     "services": "d"
   },
   "bean": {
@@ -7378,7 +7366,7 @@ const userServiceUpdates = {
     "services": "sad"
   },
   "directory-晨家": {
-    "name": "晨家早午餐",
+    "name": "晨家早午餐(一中店)",
     "services": "sad"
   },
   "directory-阿如早餐店": {
@@ -7414,7 +7402,7 @@ const userServiceUpdates = {
     "services": "sad"
   },
   "directory-老窗白糖粿": {
-    "name": "老窗白糖粿",
+    "name": "北藤貴白糖粿（一中店）",
     "services": ""
   },
   "directory-第一名地瓜球": {
@@ -7519,5 +7507,3 @@ for (const shop of restaurants) {
   shop.amenities = Object.fromEntries(Object.entries(codes).map(([key, code]) => [key, update.services.includes(code)]));
   shop.facilityEvidence = Object.fromEntries(Object.entries(shop.amenities).map(([key, value]) => [key, [value, null, "使用者提供的店家服務資料"]]));
 }
-
-if (typeof module !== "undefined") module.exports = {roundTripDistance, seatingStudies, seatingFor, storeMenus, storefrontMenus, storefrontMealProfile, straightDistance, estimateSeats, restaurants, modes, features, mealProfiles, estimateMeal, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl};

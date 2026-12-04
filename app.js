@@ -111,9 +111,6 @@ function buildSeatEstimate(item) {
 }
 
 
-const PAGE_SIZE = 10;
-let currentPage = 1;
-let pageCount = 1;
 let originPoint = null;
 let locationWatch = null;
 function recommendedDistance(item) {
@@ -129,7 +126,7 @@ function stopLocationRecommendation(message, sort = 'near') {
   locationWatch = null;
   if (watch?.id != null) watch.geolocation.clearWatch(watch.id);
   originPoint = null;
-  currentPage = 1;
+
   $('sort').value = sort;
   $('location-option').disabled = true;
   setLocationStatus(message);
@@ -156,7 +153,7 @@ $('my-location').addEventListener('click',() => {
     setLocationStatus('定位更新中 · 依你的位置按直線距離排序。');
     if (originPoint?.[0] === latitude && originPoint[1] === longitude) return;
     const firstLocation = originPoint === null;
-    if (firstLocation) currentPage = 1;
+
     originPoint = [latitude,longitude];
     $('location-option').disabled = false;
     $('sort').value = 'location';
@@ -334,7 +331,7 @@ function buildOrder(item, trip) {
     purchases.set(item.id,store);
     showPurchases();
     purchaseFeedback.textContent = '已記錄 ' + choice.name + ' × ' + quantity + ' · ' + money(amount) + '。';
-    currentPage = 1;
+
     renderCards(true);
   });
   const assumptions = el('details');
@@ -602,34 +599,6 @@ function openDetail(item) {
   $('detail-body').scrollTop = 0;
 }
 
-function goToPage(page) {
-  const next = Math.max(1, Math.min(pageCount, page));
-  if (next === currentPage) return;
-  currentPage = next;
-  renderCards();
-  $('status').focus({preventScroll:true});
-  $('status').scrollIntoView({block:'start', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-}
-function renderPagination(total) {
-  pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE));
-  currentPage = Math.min(pageCount, Math.max(1,currentPage));
-  $('pagination').hidden = total === 0;
-  $('page-prev').disabled = currentPage === 1;
-  $('page-next').disabled = currentPage === pageCount;
-  const buttons = Array.from({length:pageCount}, (_,i) => {
-    const page = i+1;
-    const button = el('button',String(page),'outline page-number');
-    button.type = 'button';
-    button.setAttribute('aria-label','第 '+page+' 頁');
-    if (page === currentPage) button.setAttribute('aria-current','page');
-    button.addEventListener('click',() => goToPage(page));
-    return button;
-  });
-  $('page-numbers').replaceChildren(...buttons);
-  const start = (currentPage-1)*PAGE_SIZE;
-  $('page-info').textContent = total ? '第 '+currentPage+' / '+pageCount+' 頁 · 共 '+total+' 家' : '';
-  return start;
-}
 function renderCards(animate = false) {
   const grid = $('cards');
   const previous = new Map([...grid.children].map(card => [card.dataset.store,card]));
@@ -666,8 +635,7 @@ function renderCards(animate = false) {
     details.firstElementChild.textContent = '已購買 · ' + purchase.count + ' 次／' + purchase.quantity + ' 份 · 累計 ' + money(purchase.total);
     details.lastElementChild.textContent = [...purchase.lines.values()].map(({name,quantity}) => name + ' × ' + quantity).join('、');
   }
-  const start = renderPagination(matches.length);
-  const cards = matches.slice(start,start+PAGE_SIZE).map(item => {
+  const cards = matches.map(item => {
     const nearby = sortMode === 'location' ? recommendedDistance(item) : null;
     const distance = sortMode === 'location'
       ? (nearby == null ? '地圖以店名搜尋' : '距你約 ' + nearby.toFixed(2) + ' km（直線）')
@@ -750,14 +718,14 @@ function initializeFilters() {
   $('kind').replaceChildren(new Option('所有類型',''), ...kinds.map(kind => new Option(kind,kind)));
   renderCards();
 }
-function refreshFromFirstPage() { currentPage = 1; renderCards(); }
+function refreshCards() { renderCards(); }
 $('status').tabIndex = -1;
-$('page-prev').addEventListener('click',() => goToPage(currentPage-1));
-$('page-next').addEventListener('click',() => goToPage(currentPage+1));
-$('query').addEventListener('input',refreshFromFirstPage);
-$('features').addEventListener('change',refreshFromFirstPage);
+
+
+$('query').addEventListener('input',refreshCards);
+$('features').addEventListener('change',refreshCards);
 $('sort').addEventListener('change',() => {
-  currentPage = 1;
+
   const sort = $('sort').value;
   if (locationWatch && sort !== 'location') {
     stopLocationRecommendation('已停止定位，使用所選排序。',sort);
@@ -765,6 +733,6 @@ $('sort').addEventListener('change',() => {
   }
   renderCards(true);
 });
-$('kind').addEventListener('change',refreshFromFirstPage);
-$('reset').addEventListener('click',() => { resetFilters(); refreshFromFirstPage(); $('query').focus(); });
+$('kind').addEventListener('change',refreshCards);
+$('reset').addEventListener('click',() => { resetFilters(); refreshCards(); $('query').focus(); });
 initializeFilters();
