@@ -31,9 +31,9 @@ const menuSummary = item => {
 const distanceText = item => {
   if (item.walking) {
     const {outMeters,backMeters} = item.walking;
-    return '步行去程約 ' + (outMeters / 1000).toFixed(2) + ' km · 來回約 ' + ((outMeters+backMeters) / 1000).toFixed(2) + ' km';
+    return (item.walking.estimated ? '步行距離推估：去程約 ' : '步行去程約 ') + (outMeters / 1000).toFixed(2) + ' km · 來回約 ' + ((outMeters+backMeters) / 1000).toFixed(2) + ' km';
   }
-  return '地圖以店名搜尋';
+  return '步行距離待確認 · 地圖以店名搜尋';
 };
 for (const [key, label] of Object.entries(features)) {
   const wrapper = el('label', '', 'check');
@@ -53,6 +53,7 @@ function buildSeatEstimate(item) {
     section.append(el('p','可使用商場共用座位，空位與席數依現場。','muted'));
     return section;
   }
+  if (item.amenities.seats == null) { section.append(el('p','座位資料待確認。','muted')); return section; }
   const study = seatingFor(item);
   const [low,high] = study.capacity;
   const total = low === high ? String(low) : low + '–' + high;
@@ -197,6 +198,7 @@ function purchasePrice(price) {
   const sourcePrefix = /^(?:門市(?:實拍|看板|報導)?|官方菜單|內用)\s+/;
   const amountText = price.replace(sourcePrefix,'');
   if (amountText === '免費') return 0;
+  if (amountText.includes('元起') || amountText.includes('待確認')) return null;
   const amount = amountText.match(/^(?:(?:加購|加價|\+)\s*)?(\d+(?:,\d{3})*)\s*元(?=$|[／（])/);
   return amount ? Number(amount[1].replaceAll(',','')) : null;
 }
@@ -204,7 +206,7 @@ function purchasePrice(price) {
 const mealAmount = value => value.toFixed(3) + ' kg CO₂e';
 function buildOrder(item, trip) {
   const panel = el('section','','order-panel');
-  const menu = storeMenus[item.name];
+  const menu = storeMenus[item.name] ?? {items:[]};
   const storefront = storefrontMenus[item.id];
   const categories = storefront?.categories ?? [['餐點',menu.items.map(([name]) =>
     ({name,price:'門市價待確認'}))]];
@@ -227,20 +229,21 @@ function buildOrder(item, trip) {
       const {name,variant,price:rawPrice,source = storefront?.source} = dish;
       const price = menuPriceLabel(rawPrice);
       const key = menuNameKey(name);
-      const fullName = variant ? name + '（' + variant + '）' : name;
+      const qualifiedName = nameCounts.get(key) > 1 && !name.includes(category) && !variant ? category + '：' + name : name;
+      const fullName = variant ? qualifiedName + '（' + variant + '）' : qualifiedName;
       const sizedEstimate = variant ? estimates.get(menuNameKey(fullName)) : undefined;
       const estimate = sizedEstimate ?? (nameCounts.get(key) === 1 ? estimates.get(key) : undefined);
       const profile = storefrontMealProfile(item.id,category,dish,mealProfiles[estimate?.[1]],Boolean(sizedEstimate));
       const label = variant && price.includes(variant) ? name : fullName;
       group.append(new Option(label + ' · ' + price,String(choices.length)));
-      choices.push({name:fullName,price,source,estimate,profile,unitPrice:purchasePrice(price)});
+      choices.push({name:fullName,price,source,estimate,profile,unitPrice:dish.unorderable ? null : purchasePrice(price)});
     }
     pick.append(group);
   }
   const firstEstimated = choices.findIndex(choice => choice.profile);
   if (firstEstimated >= 0) pick.selectedIndex = firstEstimated;
   const pricedEstimates = new Set(choices.map(choice => choice.estimate));
-  const otherEstimates = menu.items.filter(estimate => !pricedEstimates.has(estimate));
+  const otherEstimates = storefront?.sourceText ? [] : menu.items.filter(estimate => !pricedEstimates.has(estimate));
   if (otherEstimates.length) {
     const group = el('optgroup');
     group.label = '原有碳排估算品項（門市價待確認）';
@@ -254,7 +257,7 @@ function buildOrder(item, trip) {
   }
   const selectedItem = el('p','','selected-menu-item');
   selectedItem.setAttribute('aria-live','polite');
-  const menuSource = menu.source ? link('查看估算品項參考 ↗',menu.source) : null;
+  const menuSource = menu.source && !storefront?.sourceText ? link('查看估算品項參考 ↗',menu.source) : null;
   const portions = el('input');
   Object.assign(portions,{type:'number',min:'1',max:'99',step:'1',value:'1',required:true});
   const mode = el('select');
@@ -554,6 +557,15 @@ function buildStoreMap(item, trip) {
   return section;
 }
 
+function buildWordMenu(item) {
+  const section=el('details','','word-menu');
+  const menu=storefrontMenus[item.id];
+  section.append(el('summary',menu?.sourceText ? '完整菜單及優惠說明（使用者提供 Word）' : '菜單資料來源說明'));
+  if(menu?.sourceText){
+    for(const line of menu.sourceText) { const row=el('p',line); row.style.whiteSpace='pre-line'; section.append(row); }
+  } else section.append(el('p','本次 Word 檔未提供此店菜單，暫保留網站原有資料。','muted'));
+  return section;
+}
 function openDetail(item) {
   const dialog = $('detail');
   const trip = {mode:'scooter',located:false};
@@ -564,7 +576,7 @@ function openDetail(item) {
   facilities.append(el('h3','店家設施'),statuses);
   for (const [key,label] of Object.entries(features)) {
     const available = item.amenities[key] === true;
-    statuses.append(el('dt',label),el('dd',available ? '有' : '無'));
+    statuses.append(el('dt',label),el('dd',available ? '有' : item.amenities[key] === false ? '無' : '待確認'));
   }
   const actions = el('div','','actions');
 
@@ -572,6 +584,7 @@ function openDetail(item) {
     title,
     ...(item.note ? [el('p',item.note)] : []),
     el('p',[item.address,distanceText(item)].filter(Boolean).join(' · ')),
+    buildWordMenu(item),
     buildOrder(item,trip),
     facilities,
     buildSeatEstimate(item)
@@ -650,7 +663,7 @@ function renderCards(animate = false) {
     const card = el('article','','card');
     card.dataset.store = item.id;
     const photo = el('img','','food');
-    const shopPhotos = {"fried": "assets/shops/shop-01.jpg", "ice": "assets/shops/shop-02.jpg", "half": "assets/shops/shop-03.jpg", "mung": "assets/shops/shop-04.jpg", "tea": "assets/shops/shop-05.jpg", "bean": "assets/shops/shop-06.jpg", "directory-一心古早味蛋餅": "assets/shops/shop-07.jpg", "directory-OT蛋餅": "assets/shops/shop-08.jpg", "directory-一中街打餅舖烙餅": "assets/shops/shop-09.jpg", "directory-朝氣美濃商行": "assets/shops/shop-10.jpg", "directory-晨家": "assets/shops/shop-11.jpg", "directory-阿如早餐店": "assets/shops/shop-12.jpg", "directory-再睡5分鐘": "assets/shops/shop-13.jpg", "directory-多多茶坊": "assets/shops/shop-14.jpg", "directory-金色魔法紅茶": "assets/shops/shop-15.jpg", "directory-阿里山鐵道紅茶冰": "assets/shops/shop-16.jpg", "directory-山裏山外": "assets/shops/shop-17.jpg", "directory-Q弟紅豆餅一中店": "assets/shops/shop-18.jpg", "directory-王子神谷日式厚鬆餅": "assets/shops/shop-19.jpg", "directory-老窗白糖粿": "assets/shops/shop-20.jpg", "directory-第一名地瓜球": "assets/shops/shop-21.jpg", "directory-艾德咖啡": "assets/shops/shop-22.jpg", "directory-和記傻瓜麵": "assets/shops/shop-23.jpg", "directory-王印製麵": "assets/shops/shop-24.jpg", "directory-九州拉麵": "assets/shops/shop-25.jpg", "directory-好吃河粉": "assets/shops/shop-26.jpg", "directory-好犀利麻辣燙 愛廣場店": "assets/shops/shop-27.jpg", "directory-泰丘鍋物": "assets/shops/shop-28.jpg", "directory-那個鍋": "assets/shops/shop-29.jpg", "directory-全方位自助餐": "assets/shops/shop-30.jpg", "directory-古早味便當": "assets/shops/shop-31.jpg", "directory-阿六飯筒": "assets/shops/shop-32.jpg", "directory-求求辣年糕": "assets/shops/shop-33.jpg", "directory-日船章魚燒": "assets/shops/shop-34.jpg", "directory-品香滷味燙": "assets/shops/shop-35.jpg", "directory-微滷": "assets/shops/shop-36.jpg", "directory-日嚐拉麵館": "assets/shops/shop-37.jpg", "directory-日日利海盜飯糰": "assets/shops/shop-38.jpg", "directory-桐生日式可麗餅": "assets/shops/shop-39.jpg", "directory-滷王滷味": "assets/shops/shop-40.jpg", "directory-JT燉飯": "assets/shops/shop-41.jpg", "directory-海底撈火鍋 中友店": "assets/shops/shop-42.jpg"};
+    const shopPhotos = {"fried": "assets/shops/shop-01.jpg", "ice": "assets/shops/shop-02.jpg", "half": "assets/shops/shop-03.jpg", "mung": "assets/shops/shop-04.jpg", "tea": "assets/shops/shop-05.jpg", "bean": "assets/shops/shop-06.jpg", "directory-一心古早味蛋餅": "assets/shops/shop-07.jpg", "directory-OT蛋餅": "assets/shops/shop-08.jpg", "directory-一中街打餅舖烙餅": "assets/shops/shop-09.jpg", "directory-朝氣美濃商行": "assets/shops/shop-10.jpg", "directory-晨家": "assets/shops/shop-11.jpg", "directory-阿如早餐店": "assets/shops/shop-12.jpg", "directory-再睡5分鐘": "assets/shops/shop-13.jpg", "directory-多多茶坊": "assets/shops/shop-14.jpg", "directory-金色魔法紅茶": "assets/shops/shop-15.jpg", "directory-阿里山鐵道紅茶冰": "assets/shops/shop-16.jpg", "directory-戰豆冰": "assets/shops/shop-17.jpg", "directory-Q弟紅豆餅一中店": "assets/shops/shop-18.jpg", "directory-王子神谷日式厚鬆餅": "assets/shops/shop-19.jpg", "directory-法國道地吉拿棒": "assets/shops/shop-20.jpg", "directory-第一名地瓜球": "assets/shops/shop-21.jpg", "directory-艾德咖啡": "assets/shops/shop-22.jpg", "directory-和記傻瓜麵": "assets/shops/shop-23.jpg", "directory-王印製麵": "assets/shops/shop-24.jpg", "directory-九州拉麵": "assets/shops/shop-25.jpg", "directory-好吃河粉": "assets/shops/shop-26.jpg", "directory-好犀利麻辣燙 愛廣場店": "assets/shops/shop-27.jpg", "directory-泰丘鍋物": "assets/shops/shop-28.jpg", "directory-那個鍋": "assets/shops/shop-29.jpg", "directory-全方位自助餐": "assets/shops/shop-30.jpg", "directory-古早味便當": "assets/shops/shop-31.jpg", "directory-阿六飯筒": "assets/shops/shop-32.jpg", "directory-求求辣年糕": "assets/shops/shop-33.jpg", "directory-日船章魚燒": "assets/shops/shop-34.jpg", "directory-品香滷味燙": "assets/shops/shop-35.jpg", "directory-微滷": "assets/shops/shop-36.jpg", "directory-日嚐拉麵館": "assets/shops/shop-37.jpg", "directory-日日利海盜飯糰": "assets/shops/shop-38.jpg", "directory-桐生日式可麗餅": "assets/shops/shop-39.jpg", "directory-滷王滷味": "assets/shops/shop-40.jpg", "directory-JT燉飯": "assets/shops/shop-41.jpg", "directory-海底撈火鍋 中友店": "assets/shops/shop-42.jpg"};
     const fallbackPhoto = 'assets/fallback.jpg';
     const customPhoto = shopPhotos[item.id];
     photo.alt = customPhoto ? item.name : '';
@@ -678,7 +691,7 @@ function renderCards(animate = false) {
     hours.setAttribute('aria-label','營業資訊');
     hours.append(el('p','營業星期：' + (schedule?.days ?? '待確認')),
       el('p','營業時間：' + (schedule?.hours ?? '待確認')),
-      el('p',schedule?.closed ?? '無公休','hours-closed'));
+      el('p',schedule?.closed ?? '公休日待確認','hours-closed'));
     if (schedule?.note) hours.append(el('p',schedule.note,'hours-note'));
     body.append(el('span',[item.location, item.kind, customPhoto ? '店家圖片' : '圖片暫缺'].filter(Boolean).join(' · '),'eyebrow'), title, el('p',meta,'muted card-meta'),el('p',[seatLabel,...known].join(' · '),'tag'),hours,orderDetails,detail);
     card.append(photo,body);
