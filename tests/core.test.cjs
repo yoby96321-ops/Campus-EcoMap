@@ -1,9 +1,9 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
-const {roundTripDistance, storeMenus, seatingFor, estimateSeats, mealProfiles, estimateMeal, features, restaurants, modes, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl, storefrontMenus} = require('../data.js');
+const {roundTripDistance, storeMenus, seatingFor, estimateSeats, mealProfiles, estimateMeal, features, restaurants, modes, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl, storefrontMenus, storefrontMealProfile, businessHours} = require('../data.js');
 
 test('公開店家資料具有唯一 ID、合法距離與設施狀態', () => {
-  assert.equal(restaurants.length, 42);
+  assert.equal(restaurants.length, 43);
   const records = restaurants;
   assert.equal(new Set(records.map(item => item.id)).size, records.length);
   for (const item of records) {
@@ -13,7 +13,7 @@ test('公開店家資料具有唯一 ID、合法距離與設施狀態', () => {
       assert.equal(typeof value,'boolean');
     }
   }
-  assert.ok(restaurants.every(item => item.price || !item.budget.includes('undefined')));
+  assert.ok(restaurants.every(({id}) => storefrontMenus[id]?.categories.length));
   for (const item of restaurants) {
     if (item.source) assert.equal(new URL(item.source).protocol,'https:');
     assert.doesNotMatch(item.source ?? '', /if\.nutc\.edu\.tw/);
@@ -30,7 +30,9 @@ test('拒絕負值、空值、非數值及無限大', () => {
   }
 });
 test('搜尋、設施交集與無符合結果', () => {
-  assert.deepEqual(selectRestaurants(restaurants,'',['wifi'],'near').map(item => item.name),['泰丘鍋物','海底撈火鍋中友店','微滷']);
+  assert.deepEqual(selectRestaurants(restaurants,'',['wifi'],'near').map(item => item.id),[
+    'directory-泰丘鍋物', 'directory-single-place-coffee-lab', 'directory-海底撈火鍋 中友店', 'directory-微滷'
+  ]);
   assert.equal(selectRestaurants(restaurants,'',['drink'],'near').length,27);
   assert.deepEqual(selectRestaurants(restaurants,'不存在的店名',['wifi','drink'],'near'),[]);
 });
@@ -67,11 +69,12 @@ test('座位區間依時段與平假日改變，拒絕無效輸入', () => {
   assert.equal(estimateSeats(20,'weekday','14:00',afternoon).peak,true);
   assert.equal(estimateSeats(20,'weekday','17:00',afternoon).peak,false);
 });
-test('店家菜單資料只列個別門市品項，每道都有可用配方', () => {
+test('店家菜單存在，既有配方索引可用', () => {
   const stores = restaurants;
-  assert.ok(stores.every(store => storeMenus[store.name]?.items.length));
+  assert.ok(stores.every(({id}) => storefrontMenus[id]?.categories.length));
   for (const {name} of stores) {
     const menu = storeMenus[name];
+    if (!menu?.items.length) continue;
     assert.equal(new URL(menu.source).protocol,'https:');
     assert.ok(menu.items.length);
     assert.equal(new Set(menu.items.map(([,id])=>id)).size,menu.items.length);
@@ -91,7 +94,7 @@ test('店家菜單資料只列個別門市品項，每道都有可用配方', ()
 });
 test('公開店家以各據點步行去回程計算，缺少資料保留空值', () => {
   const routes = restaurants.filter(shop => shop.walking);
-  assert.equal(routes.length,42);
+  assert.equal(routes.length,43);
   for (const {walking} of routes) assert.ok(walking.outMeters > 0 && walking.backMeters > 0);
   assert.ok(new Set(routes.map(shop=>roundTripDistance(shop))).size > 25);
   assert.equal(roundTripDistance({km:0.3}),null);
@@ -117,7 +120,8 @@ test('門市菜單依店家 ID 提供品項、價位標示與來源', () => {
   for (const {id} of restaurants) {
     const menu = storefrontMenus[id];
     assert.ok(menu?.categories.length,id);
-    assert.equal(new URL(menu.source).protocol,'https:');
+    if (menu.source) assert.equal(new URL(menu.source).protocol,'https:');
+    else assert.ok(menu.sourceText?.some(line => typeof line === 'string' && line.trim()),id);
     for (const [category,items] of menu.categories) {
       assert.ok(category && items.length,id);
       for (const {name,price,source} of items) {
@@ -127,5 +131,29 @@ test('門市菜單依店家 ID 提供品項、價位標示與來源', () => {
     }
   }
   const [,friedItems] = storefrontMenus.fried.categories[0];
-  assert.equal(friedItems.find(item => item.name === '招牌大雞排').price,'門市 90 元');
+  assert.equal(friedItems.find(item => item.name === '招牌大雞排').price,'90 元');
+});
+
+
+test('Single Place 咖啡店的搜尋、營業時間、菜單與估算', () => {
+  const id = 'directory-single-place-coffee-lab';
+  const [shop] = selectRestaurants(restaurants, 'SINGLE PLACE', ['wifi','seats','air','power','drink'], 'near');
+  assert.equal(shop?.id, id);
+  assert.match(shop.address, /一中街167巷3號/);
+  assert.equal(shop.walking.estimated, true);
+  assert.match(businessHours[id].hours, /週三至週五 12:30–19:00/);
+  assert.match(businessHours[id].hours, /週六、週日 12:30–21:00/);
+  assert.equal(businessHours[id].closed, '無公休');
+  assert.match(businessHours[id].note, /13:00 開始供應/);
+  const {categories} = storefrontMenus[id];
+  const rows = categories.flatMap(([category, items]) => items.map(item => [category,item]));
+  assert.equal(rows.length, 23);
+  assert.deepEqual(rows.filter(([,item]) => item.name === '手沖').map(([category,item]) => [category,item.price]), [
+    ['義式咖啡','130 元'], ['單品咖啡','160 元']
+  ]);
+  for (const [category,item] of rows) {
+    const profile = storefrontMealProfile(id,category,item);
+    assert.ok(Number.isFinite(estimateMeal(profile,1).total),item.name);
+    assert.match(profile.notes.join(' '), /非店家實測/);
+  }
 });

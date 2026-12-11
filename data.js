@@ -18424,3 +18424,29 @@ storefrontMealProfile=function(id,c,d,linked,specific=false){
  return {ingredients:a.map(([x,g,f])=>[x,g*scale,f]),kwh:k*scale,notes:['依菜單可辨識食材及假設份量重新建模；組合採明示情境，非店家實測。']};
 };
 if(typeof module!=='undefined')module.exports.storefrontMealProfile=storefrontMealProfile;
+
+
+// Single Place Coffee Lab：店家資料由使用者提供。
+const singlePlaceId='directory-single-place-coffee-lab';
+const singlePlaceName='Single Place Coffee Lab';
+const singlePlaceAddress='臺中市北區新北里一中街167巷3號';
+const singlePlaceAmenities={seats:true,air:true,drink:true,wifi:true,power:true};
+restaurants.push({id:singlePlaceId,name:singlePlaceName,kind:'咖啡與輕食',address:singlePlaceAddress,art:'category-cafe',location:'一中商圈',amenities:singlePlaceAmenities,facilityEvidence:Object.fromEntries(Object.keys(singlePlaceAmenities).map(k=>[k,[true,null,'使用者提供的店家服務資料']])),note:'主打單一產區的精品咖啡店；13:00開始供應菜單。步行距離以鄰近一中街179巷店家既有路線作粗估代理，非實際導航。',walking:{address:singlePlaceAddress,outMeters:395,backMeters:395,estimated:true,note:'以鄰近一中街179巷既有步行距離作粗估代理，非實際導航；精確點位待核對。'}});
+businessHours[singlePlaceId]={days:'週一至週日',hours:'週一、週二、週六、週日 12:30–21:00；週三至週五 12:30–19:00',closed:'無公休',note:'菜單各系列 13:00 開始供應'};
+seatingStudies[singlePlaceName]={capacity:[8,40],capacityBasis:'有座位；席數沿用同類咖啡店教學模型，非實際清點。',peak:[['14:00','17:00']],peakBasis:'下午茶情境推估，非實際人流。'};
+const singlePlaceGroups=[['義式咖啡',[['濃縮',100],['手沖',130],['卡布奇諾',120],['拿鐵',130],['咖啡蘇打',120],['盛夏果實',470],['綠野仙蹤',420],['酒香提拉',420]]],['單品咖啡',[['單品濃縮',130],['手沖',160],['摩卡壺',200],['單品卡布',160],['S.O.E',240]]],['甜點',[['焦糖炙燒乳酪',130],['伯爵茶生乳酪',150],['棉花糖種乳酪',130],['老嬤嬤的戚風',120],['日式一磅蛋糕',110],['荷蘭鍋煎蛋糕',100],['手作脆皮握夫',140]]],['風味茶飲',[['仕女伯爵茶',100]]],['配方豆',[['單品耳掛',60],['配方耳掛',40]]]];
+storefrontMenus[singlePlaceId]={count:23,categories:singlePlaceGroups.map(([c,ds])=>[c,ds.map(([name,p])=>({name,price:p+' 元'}))]),sourceText:singlePlaceGroups.flatMap(([c,ds])=>['使用者提供的菜單：'+c+'（13:00 開始供應）',...ds.map(([n,p])=>n+' NT$'+p)])};
+const beforeSinglePlace=storefrontMealProfile;
+storefrontMealProfile=function(id,c,d,linked,specific=false){
+ if(id!==singlePlaceId)return beforeSinglePlace(id,c,d,linked,specific);
+ const n=d.name;let ingredients=[],kwh=.08,assumption='一般單杯或單份配方情境，份量與係數非店家實測。';
+ const add=(...a)=>ingredients.push(a);
+ if(c==='配方豆'){add('烘焙咖啡豆',12,15);add('濾紙及包材',4,2.5);kwh=0;assumption='每包假設12克咖啡豆及4克包材，不含消費者沖泡。';}
+ else if(c==='風味茶飲'){add('乾茶葉',5,3.3);kwh=.08;}
+ else if(c==='甜點'){
+ if(/乳酪/.test(n)){add('乳酪',75,8);add('糖',20,1.5);add('餅乾底',25,2.5);add('鮮奶油',20,5);if(/伯爵/.test(n))add('茶葉',3,3.3);if(/棉花糖/.test(n))add('棉花糖',15,2);kwh=.15;}
+ else {add('麵粉',45,1.6);add('雞蛋',35,4.5);add('糖',20,1.5);add('奶油或植物油',/一磅/.test(n)?35:15,4);add('牛奶',25,3);kwh=/荷蘭鍋|握夫/.test(n)?.18:.14;}}
+ else {add('烘焙咖啡豆',/手沖|摩卡壺/.test(n)?20:18,15);if(/卡布/.test(n))add('牛奶',120,3);if(n==='拿鐵')add('牛奶',180,3);if(n==='咖啡蘇打'){add('氣泡水',200,.15);add('糖漿',15,1.5);}if(/盛夏果實|綠野仙蹤|酒香提拉/.test(n)){assumption='創意品名未揭露配方，僅以單杯咖啡特調代理情境估算，非確認成分。';if(n==='盛夏果實')add('水果或果汁情境',100,.8);else if(n==='綠野仙蹤')add('植物風味配料情境',60,1.5);else add('乳料及風味糖漿情境',100,3);add('糖',15,1.5);kwh=.12;}}
+ return {ingredients,kwh,notes:[/盛夏果實|綠野仙蹤|酒香提拉/.test(n) ? '低信心情境估算，非店家實測。' : '教學估算，非店家實測。',assumption]};
+};
+if(typeof module!=='undefined')module.exports.storefrontMealProfile=storefrontMealProfile;
