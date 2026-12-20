@@ -47,8 +47,6 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 @media(max-width:1240px){.hero,#explore{margin-inline:clamp(16px,3vw,38px)}}
 @media(max-width:780px){.hero{grid-template-columns:1fr 1.2fr;min-height:320px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.hero{grid-template-columns:1fr}.hero h1{font-size:clamp(2.35rem,8vw,3.1rem)}.hero h1 br{display:none}.hero-gallery{height:190px}.grid{grid-template-columns:1fr}.food{aspect-ratio:2}.discovery-filters label{flex-basis:125px}.discovery-filters label:first-child{flex-basis:100%}}
-.meal-results{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px;gap:.6rem;background:#e8effa;border-radius:10px}
-.meal-results dd{text-align:right;font-weight:750;overflow-wrap:anywhere}
 .card img.food{display:block;width:100%;object-fit:cover;object-position:center}
 .seat-estimate{margin-top:20px;padding:16px;border:1px solid var(--line);border-radius:12px;background:#f0f5ff}
 .seat-estimate .filters label{flex-basis:140px}
@@ -68,7 +66,6 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .selected-menu-item a{font-weight:700;text-underline-offset:3px}
 .order-panel details{margin-top:.6rem}
 .order-summary{margin-block:10px}
-.order-summary dt:last-of-type,.order-summary dd:last-of-type{font-weight:800;color:var(--navy)}
 .purchase-panel{border-top:1px solid var(--line);padding-top:12px;margin-bottom:15px}
 .purchase-actions{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}
 .purchase-subtotal,.purchase-feedback{margin:0;font-weight:750;color:var(--navy)}
@@ -109,8 +106,6 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 #detail-body h2{margin-top:0}
 #detail .filters label{grid-template-columns:minmax(0,1fr)}
 #detail .filters input,#detail .filters select{display:block;max-width:100%;min-width:0;min-height:44px}
-.meal-results{grid-template-columns:minmax(0,1fr) auto}
-.meal-results dd{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
 
 @media(max-width:550px){
   #detail[open]{width:calc(100% - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px)}
@@ -135,3 +130,38 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 #page-info{flex-basis:100%;text-align:center;font-size:.9rem;margin:2px 0 0}
 #status{scroll-margin-top:16px}
 @media(max-width:550px){.pagination{padding:12px;gap:6px}.pagination button{padding:.4em .6em}.page-numbers{gap:4px}}
+
+/* 長品名、規格與每份估值共用一個選單。 */
+.order-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);row-gap:10px}
+.order-fields .estimate-item-field{grid-column:1/-1;margin:0}
+.order-panel li{overflow-wrap:anywhere}
+.order-panel [hidden]{display:none!important}
+@media(max-width:390px){.meal-results dd{white-space:normal;overflow-wrap:anywhere}.meal-results{grid-template-columns:1fr 1.15fr}}
+
+.card .card-address {font-size:.93rem;color:#36564a;margin:0}
+.card .shop-poster{background:linear-gradient(118deg,#123f35,#265b49);color:#fff9e8;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.4rem;min-height:135px}
+.card .shop-poster strong{font-size:1.42rem;letter-spacing:.045em}
+.card .shop-poster span{font-size:.8rem;color:#ffda82;letter-spacing:.22em}
+.card .shop-poster small{color:#d9f1e7}
+.card[data-store="directory-angel-yizhong"] .shop-poster{background:linear-gradient(110deg,#6e261a,#ae4427)}
+.card[data-store="directory-takumiya"] .shop-poster{background:linear-gradient(110deg,#182e41,#2a5468)}
+.card .card-hours p{white-space:normal}
+.card .card-meta{overflow-wrap:anywhere}
+
+.order-panel .purchase-panel{margin-bottom:0}
+.order-panel .purchase-log li{align-items:center;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.remove-line{border:0;background:none;color:#823522;padding:5px 2px;text-decoration:underline;font-size:.86rem}
+.order-note{font-size:.87rem;margin:10px 0}
+.order-panel .purchase-actions+.purchase-actions,.order-panel .purchase-actions:last-of-type{margin-top:10px}
+.purchase-actions button:disabled{opacity:.55;cursor:default}
+.purchase-actions .outline:disabled{opacity:.55}
+.order-summary:not([hidden]){padding:14px;margin:10px 0 0;border-radius:10px;background:#e0f3e6;color:#154b37}
+.order-summary p{font-size:.92rem;margin:0}
+.order-summary strong{font-size:1.12rem;display:block;margin:4px 0;overflow-wrap:anywhere}
+.order-summary small{display:block;margin-top:8px}
+#detail-body .word-menu{margin:12px 0}
+#detail-body .word-menu summary{cursor:pointer}
+#detail-body .word-menu p{overflow-wrap:anywhere}
+.card[data-store="directory-chumushan"] .shop-poster{background:linear-gradient(115deg,#6a3427,#9c4c30)}
+.card[data-store="directory-potato-house"] .shop-poster{background:linear-gradient(115deg,#774615,#865717)}
+.card[data-store="directory-frogcoming"] .shop-poster{background:linear-gradient(115deg,#15395f,#26576b)}

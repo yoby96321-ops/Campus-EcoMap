@@ -1,4 +1,8 @@
 'use strict';
+// 圖片依原始店家順序編號，搜尋與排序不會改變圖片對應。
+const shopPhotos = Object.fromEntries(restaurants.map((shop, index) => [
+  shop.id, shop.photo || `assets/shops/shop-${String(index + 1).padStart(2, '0')}.jpg`
+]));
 const $ = id => document.getElementById(id);
 const el = (tag, label, className) => {
   const item = document.createElement(tag);
@@ -111,7 +115,6 @@ function buildSeatEstimate(item) {
   return section;
 }
 
-
 let originPoint = null;
 let locationWatch = null;
 function recommendedDistance(item) {
@@ -172,16 +175,6 @@ $('my-location').addEventListener('click',() => {
 window.addEventListener('pagehide',() => {
   if (locationWatch) stopLocationRecommendation('已停止定位，恢復校區距離排序。');
 });
-const estimateMenuAliases = {
-  fried: {'雞排':'招牌大雞排','花枝丸':'花枝脆丸'},
-  ice: {'豐仁冰（酸梅冰沙）':'招牌一中豐仁冰','乾豐仁冰（平日限定）':'乾式豐仁冰'},
-  half: {'玉米起司蛋半月燒':'玉米起司燒','半月燒牛肉餡餅':'牛肉燒','半月燒豬肉餡餅':'豬肉燒','半月燒雞肉餡餅':'雞肉燒'},
-  tea: {'紅茶冰':'古早味紅茶冰'},
-  'directory-Q弟紅豆餅一中店': {'原味紅豆餅':'蜜紅豆'},
-  'directory-古早味便當': {'炸雞腿便當':'大雞腿便當','滷排骨飯':'香滷排骨便當'},
-  'directory-海底撈火鍋 中友店': {'撈麵':'撈派撈麵'},
-  'directory-好犀利麻辣燙 愛廣場店': {'極品麻辣鴨血臭豆腐':'極品麻辣鴨血＋臭豆腐'}
-};
 const menuNameKey = name => name.normalize('NFKC').replace(/\s/g,'');
 const menuPriceLabel = price => price
   .replace(/^\d{4}-\d{2}(?:-\d{2})?\s+/, '')
@@ -192,6 +185,10 @@ const menuPriceLabel = price => price
   .trim();
 
 const purchases = new Map();
+const drafts = new Map();
+const storePrice = store => store.unpriced
+  ? (store.total ? '已標價合計 ' + money(store.total) : '依規格計價')
+  : money(store.total);
 const money = amount => 'NT$' + amount.toLocaleString('zh-TW');
 function purchasePrice(price) {
   if (price.includes('售完') || price === '含在份價') return null;
@@ -203,13 +200,10 @@ function purchasePrice(price) {
   return amount ? Number(amount[1].replaceAll(',','')) : null;
 }
 
-const mealAmount = value => value.toFixed(3) + ' kg CO₂e';
+const mealAmount = value => (Math.round((value + 1e-10) * 1000) / 1000).toFixed(3) + ' kg CO₂e';
 function buildOrder(item, trip) {
   const panel = el('section','','order-panel');
-  const menu = storeMenus[item.name] ?? {items:[]};
-  const storefront = storefrontMenus[item.id];
-  const categories = storefront?.categories ?? [['餐點',menu.items.map(([name]) =>
-    ({name,price:'門市價待確認'}))]];
+  const categories = storefrontMenus[item.id].categories;
   const nameCounts = new Map();
   for (const [,dishes] of categories) {
     for (const {name} of dishes) {
@@ -217,54 +211,35 @@ function buildOrder(item, trip) {
       nameCounts.set(key,(nameCounts.get(key) ?? 0) + 1);
     }
   }
-  const aliases = storefront ? estimateMenuAliases[item.id] : null;
-  const estimates = new Map(menu.items.map(estimate =>
-    [menuNameKey(aliases?.[estimate[0]] ?? estimate[0]),estimate]));
   const choices = [];
   const pick = el('select');
   for (const [category,dishes] of categories) {
     const group = el('optgroup');
     group.label = category;
     for (const dish of dishes) {
-      const {name,variant,price:rawPrice,source = storefront?.source} = dish;
+      const {name, variant, price:rawPrice, source} = dish;
       const price = menuPriceLabel(rawPrice);
-      const key = menuNameKey(name);
-      const qualifiedName = nameCounts.get(key) > 1 && !name.includes(category) && !variant ? category + '：' + name : name;
-      const fullName = variant ? qualifiedName + '（' + variant + '）' : qualifiedName;
-      const sizedEstimate = variant ? estimates.get(menuNameKey(fullName)) : undefined;
-      const estimate = sizedEstimate ?? (nameCounts.get(key) === 1 ? estimates.get(key) : undefined);
-      const profile = storefrontMealProfile(item.id,category,dish,mealProfiles[estimate?.[1]],Boolean(sizedEstimate));
-      const label = variant && price.includes(variant) ? name : fullName;
-      group.append(new Option(label + ' · ' + price,String(choices.length)));
-      choices.push({name:fullName,price,source,estimate,profile,unitPrice:dish.unorderable ? null : purchasePrice(price)});
+      const repeated = nameCounts.get(menuNameKey(name)) > 1;
+      const prefix = repeated && !variant && !name.includes(category) ? category + '：' : '';
+      const fullName = prefix + name + (variant ? '（' + variant + '）' : '');
+      const profile = storefrontMealProfile(item.id, category, dish);
+      const option = new Option(fullName + ' · ' + price, String(choices.length));
+      option.dataset.line = dish.line;
+      group.append(option);
+      choices.push({name:fullName, price, source, profile, unitPrice:purchasePrice(price), disabled:dish.unorderable || price.includes('售完') || price === '含在份價'});
     }
     pick.append(group);
   }
-  const firstEstimated = choices.findIndex(choice => choice.profile);
-  if (firstEstimated >= 0) pick.selectedIndex = firstEstimated;
-  const pricedEstimates = new Set(choices.map(choice => choice.estimate));
-  const otherEstimates = storefront?.sourceText ? [] : menu.items.filter(estimate => !pricedEstimates.has(estimate));
-  if (otherEstimates.length) {
-    const group = el('optgroup');
-    group.label = '原有碳排估算品項（門市價待確認）';
-    for (const estimate of otherEstimates) {
-      const [name,profileId] = estimate;
-      const price = '門市價待確認';
-      group.append(new Option(name + ' · ' + price,String(choices.length)));
-      choices.push({name,price,estimate,profile:mealProfiles[profileId],unitPrice:null});
-    }
-    pick.append(group);
-  }
+  pick.selectedIndex = 0;
   const selectedItem = el('p','','selected-menu-item');
   selectedItem.setAttribute('aria-live','polite');
-  const menuSource = menu.source && !storefront?.sourceText ? link('查看估算品項參考 ↗',menu.source) : null;
   const portions = el('input');
   Object.assign(portions,{type:'number',min:'1',max:'99',step:'1',value:'1',required:true});
   const mode = el('select');
   for (const [key,[label]] of Object.entries(modes)) mode.add(new Option(label,key));
   mode.value = 'scooter';
   const fields = el('div','','filters order-fields');
-  for (const [name,input] of [['估算品項',pick],['份數',portions],['交通方式',mode]]) {
+  for (const [name,input] of [['餐點品項',pick],['份數',portions],['交通方式',mode]]) {
     const caption = el('label',name);
     if (input === pick) caption.className = 'estimate-item-field';
     caption.append(input);
@@ -272,145 +247,191 @@ function buildOrder(item, trip) {
   }
   const campusKm = roundTripDistance(item);
   let km = campusKm;
-  const distance = el('p',distanceText(item) +
-    (item.walking ? '。各交通方式使用同一段步行距離比較，實際車行路線可能不同。' : ''),'muted');
-  const summary = el('div','','order-summary');
-  summary.setAttribute('aria-live','polite');
-  const rows = el('dl','','meal-results');
-  const values = new Map();
-  for (const [key,label] of [
-    ['ingredients','食材上游'],['cooking','店家備製與烹調用電'],['meal','餐點製作小計'],
-    ['traffic','一人往返交通'],['total','餐點與交通合計']
-  ]) {
-    const result = el('dd');
-    result.dataset.emission = key;
-    values.set(key,result);
-    rows.append(el('dt',label),result);
+  const distance = el('p','','muted');
+  distance.hidden = true;
+  const cart = drafts.get(item.id) ?? new Map();
+  const previous = purchases.get(item.id);
+  if (previous) {
+    mode.value = previous.mode;
+    trip.mode = previous.mode;
   }
-  const message = el('p');
-  summary.append(message,rows);
-  const purchasePanel = el('div','','purchase-panel');
-  const purchaseActions = el('div','','purchase-actions');
+  const panelBody = el('div','','purchase-panel');
   const subtotal = el('p','','purchase-subtotal');
-  const confirm = el('button','確認購買','button');
-  confirm.type = 'button';
-  purchaseActions.append(subtotal,confirm);
-  const purchaseFeedback = el('p','','purchase-feedback');
-  purchaseFeedback.setAttribute('role','status');
-  const purchaseLog = el('div','','purchase-log');
-  const purchaseLogTitle = el('p');
-  const purchaseLines = el('ul');
-  purchaseLog.append(purchaseLogTitle,purchaseLines);
-  purchasePanel.append(purchaseActions,purchaseFeedback,purchaseLog);
-  function showPurchases() {
-    const store = purchases.get(item.id);
-    purchaseLog.hidden = !store;
-    if (!store) return;
-    purchaseLogTitle.textContent = '本店已點品項 · 累計 ' + money(store.total);
-    purchaseLines.replaceChildren(...[...store.lines.values()].map(({name,quantity,unitPrice}) => {
-      const line = el('li');
-      line.append(el('span',name + ' × ' + quantity),el('span',money(unitPrice * quantity)));
-      return line;
-    }));
-  }
-  function pendingPurchase() {
+  const add = el('button','加入清單','outline');
+  const controls = el('div','','purchase-actions');
+  controls.append(subtotal,add);
+  const list = el('div','','purchase-log');
+  const label = el('p');
+  const lines = el('ul');
+  list.append(label,lines);
+  const finish = el('button','完成點餐','button');
+  const reset = el('button','清空本店','outline');
+  const actions = el('div','','purchase-actions');
+  actions.append(reset,finish);
+  const feedback = el('p','','purchase-feedback');
+  feedback.setAttribute('role','status');
+  const result = el('div','','order-summary');
+  result.setAttribute('role','status');
+  const note = el('p','','muted order-note');
+  for (const button of [add,finish,reset]) button.type='button';
+  panelBody.append(controls,list,note,actions,feedback,result);
+  panel.append(el('h3','點餐'),fields,selectedItem,distance,panelBody);
+  // 草稿只記錄餐點。結帳才計算餐點及本店一次往返，保留未四捨五入的數值。
+  let done = !!previous && !cart.size;
+  function selected() {
     const choice = choices[pick.selectedIndex];
     const quantity = portions.valueAsNumber;
-    if (choice?.unitPrice == null || !portions.validity.valid) return null;
-    return {choice,quantity,amount:choice.unitPrice * quantity};
+    if (!choice?.profile || !portions.validity.valid || choice.disabled) return null;
+    return { ...choice, quantity };
   }
-  confirm.addEventListener('click',() => {
-    const pending = pendingPurchase();
-    if (!pending) return;
-    const {choice,quantity,amount} = pending;
-    const store = purchases.get(item.id) ?? {count:0,quantity:0,total:0,lines:new Map()};
-    const line = store.lines.get(pick.value) ?? {name:choice.name,unitPrice:choice.unitPrice,quantity:0};
-    line.quantity += quantity;
-    store.lines.set(pick.value,line);
-    store.count++;
-    store.quantity += quantity;
-    store.total += amount;
-    purchases.delete(item.id);
-    purchases.set(item.id,store);
-    showPurchases();
-    purchaseFeedback.textContent = '已記錄 ' + choice.name + ' × ' + quantity + ' · ' + money(amount) + '。';
-
-    renderCards(true);
-  });
-  const assumptions = el('details');
-  const ingredients = el('ul');
-  assumptions.append(el('summary','查看配方假設'),ingredients);
-  const comparison = el('details');
-  const transportRows = el('ul');
-  comparison.append(el('summary','比較交通方式'),transportRows);
-  function updateComparison() {
-    comparison.hidden = trip.located;
-    transportRows.replaceChildren(...Object.values(modes).map(([label,factor]) =>
-      el('li',label + ' ' + (campusKm == null || factor == null ? '僅提供餐點估算' : mealAmount(campusKm * factor)))));
+  function drawList() {
+    list.hidden = !cart.size;
+    label.textContent = done ? '本店已點品項' : '本店清單';
+    lines.replaceChildren();
+    for (const [key,line] of cart) {
+      const row = el('li');
+      const cost = line.unitPrice == null ? line.price : money(line.unitPrice * line.quantity);
+      row.append(el('span',line.name + ' × ' + line.quantity),el('span',cost));
+      const remove = el('button','移除','remove-line');
+      remove.type = 'button';
+      remove.setAttribute('aria-label','移除 ' + line.name);
+      remove.addEventListener('click',() => {
+        cart.delete(key);
+        if (!cart.size) drafts.delete(item.id);
+        feedback.textContent = '';
+        drawList();
+        refresh();
+      });
+      row.append(remove);
+      lines.append(row);
+    }
   }
-  function calculate() {
+  function refresh() {
     const choice = choices[pick.selectedIndex];
-    const estimate = choice?.estimate;
-    const profile = choice?.profile;
-    const pending = pendingPurchase();
-    confirm.disabled = !pending;
-    subtotal.textContent = pending ? '小計 ' + money(pending.amount) + '（' + money(choice.unitPrice) + ' × ' + pending.quantity + '）' :
-      choice?.price.includes('售完') ? '此品項標示售完。' :
-      choice?.price === '含在份價' ? '此選項已含在份價內。' :
-      choice?.unitPrice == null ? '此品項無可計算的單價。' : '請輸入 1–99 份整數。';
+    const pending = selected();
+    add.disabled = !done && !pending;
+    finish.disabled = done || (!pending && !cart.size) || km == null;
+    reset.disabled = !cart.size && !purchases.has(item.id);
+    reset.hidden = reset.disabled;
+    subtotal.hidden = done;
+    selectedItem.hidden = done;
+    subtotal.textContent = !choice || choice.disabled ? '此項目不能單獨點選' :
+      !pending ? '請輸入 1–99 份整數' : choice.unitPrice == null ? choice.price :
+      '小計 ' + money(choice.unitPrice * pending.quantity);
     selectedItem.replaceChildren();
     if (choice) {
-      const displayPrice = choice.source ? link(choice.price,choice.source) : el('span',choice.price);
-      if (choice.source) {
-        displayPrice.classList.remove('button');
-        displayPrice.setAttribute('aria-label',choice.price + '，查看門市價格來源');
-      }
-      selectedItem.append(el('strong',choice.name),' · ',displayPrice);
+      const price = choice.source ? link(choice.price,choice.source) : el('span',choice.price);
+      price.classList.remove('button');
+      selectedItem.append(el('strong',choice.name),' · ',price);
     }
-    if (menuSource) {
-      menuSource.hidden = !estimate;
-      menuSource.href = estimate?.[2] ?? menu.source;
-    }
-    const meal = profile && portions.validity.valid ? estimateMeal(profile,portions.valueAsNumber) : null;
-    assumptions.hidden = !meal;
-    message.hidden = Boolean(meal);
-    message.textContent = !choice ? '請選擇餐點。' :
-      !profile ? '菜單資訊不足，這個品項目前無法估算餐點碳排。' : meal ? '' : '請輸入 1–99 份整數。';
-    const factor = modes[mode.value][1];
-    const traffic = km == null || factor == null ? null : km * factor;
-    rows.hidden = !meal && traffic == null;
-    const result = {ingredients:meal?.ingredients,cooking:meal?.cooking,meal:meal?.total,
-      traffic,total:meal && traffic != null ? meal.total + traffic : null};
-    for (const [key,value] of Object.entries(result)) {
-      values.get(key).textContent = value == null ? (meal ? '僅提供餐點估算' : '—') : mealAmount(value);
-    }
-    if (meal) {
-      ingredients.replaceChildren(el('li','選擇的品項：' + choice.name));
-      for (const note of profile.notes ?? []) ingredients.append(el('li',note));
-      ingredients.append(...profile.ingredients.map(([name,grams,factor]) =>
-        el('li',name + ' ' + grams + ' g × ' + factor + ' kg CO₂e／kg')),
-        el('li','每份分攤用電 ' + profile.kwh + ' kWh × ' + electricityFactor + ' kg CO₂e／kWh'));
-    }
+    note.textContent = km == null ? '往返路線未取得，請稍候或切換回校區距離。' :
+      cart.size ? '只結算清單內的品項。想加點，請先按「加入清單」。' :
+      '單點可直接完成點餐。多樣餐點請先逐項加入清單。';
+    note.hidden = done && km != null;
+    finish.textContent = done ? '已完成點餐' : '完成點餐';
+    add.textContent = done ? '繼續加點' : '加入清單';
+    result.hidden = !done || km == null;
+    if (!done) result.replaceChildren();
   }
-  fields.addEventListener('input',calculate);
-  fields.addEventListener('change',calculate);
-  panel.append(el('h3','餐點碳足跡'),el('p','餐點碳排依菜單品項、假設份量及備製用電估算，可展開查看配方假設。','muted'),
-    fields,selectedItem,distance,summary,purchasePanel,assumptions,comparison);
-  if (menu.modeled) panel.prepend(el('p','同店型餐點情境 · 僅供碳排估算，實際供應以門市為準。','muted'));
-  if (menuSource) panel.append(menuSource);
+  function addItem() {
+    const line = selected();
+    if (!line) return;
+    const key = pick.value;
+    line.quantity += cart.get(key)?.quantity ?? 0;
+    cart.set(key,line);
+    drafts.set(item.id,cart);
+    done = false;
+    feedback.textContent = '';
+    portions.value = '1';
+    drawList();
+    refresh();
+  }
+  function receipt(store) {
+    result.replaceChildren(
+      el('p',store.quantity + ' 份 · ' + storePrice(store) + ' · ' + modes[store.mode][0] + '往返一次'),
+      el('strong','本店總碳排放約 ' + mealAmount(store.carbon)),
+      el('p',[...store.lines.values()].map(line => line.name + ' × ' + line.quantity).join('、'),'receipt-items')
+    );
+    if (store.unpriced) result.append(el('small','未定價品項已計入總碳排，金額只加總標價品項。'));
+  }
+  add.addEventListener('click',() => {
+    if (done) { edit(); return; }
+    addItem();
+  });
+  finish.addEventListener('click',() => {
+    if (finish.disabled || done || km == null) return;
+    if (!cart.size) addItem();
+    if (!cart.size) return;
+    const store = purchases.get(item.id) ?? {count:0,quantity:0,total:0,meal:0,unpriced:false,lines:new Map()};
+    for (const [key,line] of cart) {
+      const {name,unitPrice,quantity,profile} = line;
+      const recorded = store.lines.get(key) ?? {name,quantity:0};
+      recorded.quantity += quantity;
+      store.lines.set(key,recorded);
+      store.quantity += quantity;
+      if (unitPrice == null) store.unpriced = true;
+      else store.total += quantity * unitPrice;
+      store.meal += estimateMeal(profile,1).total * quantity;
+    }
+    store.mode = mode.value;
+    store.carbon = store.meal + km * modes[store.mode][1];
+    store.count++;
+    // 重新加入同一間店時，把最新完成的訂單移到 Map 尾端。
+    purchases.delete(item.id);
+    purchases.set(item.id,store);
+    trip.completed = true;
+    cart.clear();
+    drafts.delete(item.id);
+    done = true;
+    feedback.textContent = '已完成點餐';
+    drawList();
+    refresh();
+    receipt(store);
+    renderCards(true);
+  });
+  reset.addEventListener('click',() => {
+    cart.clear();
+    drafts.delete(item.id);
+    purchases.delete(item.id);
+    trip.completed = false;
+    done = false;
+    feedback.textContent = '已清空本店紀錄';
+    drawList();
+    refresh();
+    renderCards(true);
+  });
+  function edit() {
+    done = false;
+    feedback.textContent = '';
+    refresh();
+  }
+  for (const control of [pick,portions]) {
+    control.addEventListener('input',edit);
+    control.addEventListener('change',edit);
+  }
+  function updateTripTotal() {
+    refresh();
+    if (!done || km == null) return;
+    const store = purchases.get(item.id);
+    store.mode = mode.value;
+    store.carbon = store.meal + km * modes[store.mode][1];
+    receipt(store);
+    renderCards();
+  }
   mode.addEventListener('change',() => {
     trip.mode = mode.value;
     trip.refresh?.();
+    if (!trip.located) updateTripTotal();
   });
-  trip.update = (meters, description) => {
+  trip.update = (meters,description) => {
     km = trip.located ? (meters == null ? null : meters / 1000) : campusKm;
     distance.textContent = description;
-    updateComparison();
-    calculate();
+    distance.hidden = !trip.located;
+    updateTripTotal();
   };
-  updateComparison();
-  showPurchases();
-  calculate();
+  drawList();
+  refresh();
+  if (done) receipt(previous);
   return panel;
 }
 
@@ -458,7 +479,6 @@ function buildStoreMap(item, trip) {
   let controller;
   let trackingClose = false;
 
-
   trip.refresh = async () => {
     const start = trip.located ? origin : undefined;
     const embed = googleDirectionsEmbedUrl(item,trip.mode,start);
@@ -478,12 +498,14 @@ function buildStoreMap(item, trip) {
     const label = modes[mode][0];
     if (mode === 'transit') {
       status.textContent = '下方地圖顯示從你的位置出發的大眾運輸路線。';
-      trip.update(null,'大眾運輸路線與距離由 Google 地圖提供。');
+      const meters = destination ? straightDistance(origin,destination) * 2000 : null;
+      trip.update(meters, meters == null ? '無門市座標，請恢復校區距離再完成點餐。' :
+        '公車情境，往返直線距離約 ' + (meters/1000).toFixed(2) + ' km，未計繞路與轉乘。');
       return;
     }
     if (!destination) {
       status.textContent = 'Google 地圖以店名搜尋，請確認門市。';
-      trip.update(null,'門市沒有可用座標，暫以餐點估算。');
+      trip.update(null,'門市沒有可用座標，請恢復校區距離再完成點餐。');
       return;
     }
     const loading = '正在查詢' + label + '往返路線…';
@@ -560,7 +582,13 @@ function buildStoreMap(item, trip) {
 function buildWordMenu(item) {
   const section=el('details','','word-menu');
   const menu=storefrontMenus[item.id];
-  section.append(el('summary',menu?.sourceText ? '完整菜單及優惠說明（使用者提供 Word）' : '菜單資料來源說明'));
+  section.append(el('summary',menu?.sourceText ? '菜單及優惠說明' : '菜單資料來源說明'));
+  if(item.menuURL){
+    section.append(el('p','依公開菜單整理，平台參考價與門市售價可能不同，實際供應依現場為準。','muted'));
+    section.append(link('查看平台菜單 ↗',item.menuURL));
+    if(item.offerSource) section.append(' ',link('飲品參考資料 ↗',item.offerSource));
+    if(item.extraMenu) section.append(' ',link('同址飲品參考 ↗',item.extraMenu));
+  }
   if(menu?.sourceText){
     for(const line of menu.sourceText) { const row=el('p',line); row.style.whiteSpace='pre-line'; section.append(row); }
   } else section.append(el('p','本次 Word 檔未提供此店菜單，暫保留網站原有資料。','muted'));
@@ -578,6 +606,20 @@ function openDetail(item) {
     const available = item.amenities[key] === true;
     statuses.append(el('dt',label),el('dd',available ? '有' : item.amenities[key] === false ? '無' : '待確認'));
   }
+  if(item.checkedOn){
+    const details=el('details','','word-menu');
+    details.append(el('summary','店家資料來源'),el('p','線上查核 '+item.checkedOn + (item.phone ? ' · '+item.phone : '')),el('p',item.review));
+    if(item.reviewSource) details.append(link('查核參考 ↗',item.reviewSource));
+    for(const [key,label] of Object.entries(features)){
+      const [value,url,info]=item.facilityEvidence[key];
+      if(value == null)continue;
+      const row=el('p',label+' · '+info+' ');
+      if(url)row.append(link('來源 ↗',url));
+      details.append(row);
+    }
+    details.append(el('p','待確認表示公開資料不足。營業與設施依現場公告。','muted'));
+    facilities.append(details);
+  }
   const actions = el('div','','actions');
 
   $('detail-body').replaceChildren(
@@ -591,6 +633,8 @@ function openDetail(item) {
   );
   if (item.source) {
     actions.append(link(item.sourceName + ' ↗', item.source));
+    if(item.photoSource) actions.append(link('照片來源 ↗',item.photoSource));
+    if(item.phone) actions.append(link('撥打電話','tel:'+item.phone.replaceAll('-','')));
     $('detail-body').append(actions);
   }
   const map = buildStoreMap(item,trip);
@@ -608,6 +652,11 @@ function openDetail(item) {
   }
   $('detail-body').append(map);
   if (item.seatSource) actions.append(link('內用座位來源 ↗',item.seatSource));
+  dialog.addEventListener('close', () => {
+    if (trip.completed && $('cards').firstElementChild?.dataset.store === item.id) {
+      $('purchase-total').scrollIntoView({block:'start'});
+    }
+  }, {once:true});
   dialog.showModal();
   $('detail-body').scrollTop = 0;
 }
@@ -632,20 +681,27 @@ function renderCards(animate = false) {
   $('reset').hidden = matches.length !== 0;
   if (sortMode === 'location') {
     matches.sort((a,b) => (recommendedDistance(a) ?? Infinity) - (recommendedDistance(b) ?? Infinity));
-  } else if (purchases.size) {
-    const purchaseOrder = new Map([...purchases.keys()].reverse().map((id,index) => [id,index]));
-    matches.sort((a,b) => (purchaseOrder.get(a.id) ?? purchases.size) - (purchaseOrder.get(b.id) ?? purchases.size));
+  }
+  // 在目前的篩選結果內置頂已點餐店家，其餘保留使用者選擇的排序。
+  if (purchases.size) {
+    const rank = new Map([...purchases.keys()].reverse().map((id, index) => [id, index]));
+    matches.sort((a, b) => (rank.get(a.id) ?? rank.size) - (rank.get(b.id) ?? rank.size));
   }
   const purchaseTotal = $('purchase-total');
   purchaseTotal.hidden = purchases.size === 0;
-  purchaseTotal.textContent = purchases.size ? '本次總花費 ' + money([...purchases.values()].reduce((sum,store) => sum + store.total,0)) +
-    ' · 已購買 ' + purchases.size + ' 家 · 重新整理後清除' : '';
+  const bought = [...purchases.values()];
+  const amount = bought.reduce((sum,store) => sum + store.total,0);
+  const carbon = bought.reduce((sum,store) => sum + store.carbon,0);
+  const hasUnknown = bought.some(store => store.unpriced);
+  purchaseTotal.textContent = !bought.length ? '' :
+    '已點餐 ' + bought.length + ' 家 · ' + storePrice({total:amount,unpriced:hasUnknown}) +
+    ' · 總碳排放約 ' + mealAmount(carbon) + '（每店各計一次往返）';
   function updateCardPurchase(card, item) {
     const purchase = purchases.get(item.id);
     const details = card.querySelector('.card-purchase');
     details.hidden = !purchase;
     if (!purchase) return;
-    details.firstElementChild.textContent = '已購買 · ' + purchase.count + ' 次／' + purchase.quantity + ' 份 · 累計 ' + money(purchase.total);
+    details.firstElementChild.textContent = '已點餐 · ' + purchase.quantity + ' 份 · ' + storePrice(purchase);
     details.lastElementChild.textContent = [...purchase.lines.values()].map(({name,quantity}) => name + ' × ' + quantity).join('、');
   }
   const cards = matches.map(item => {
@@ -663,13 +719,19 @@ function renderCards(animate = false) {
     const card = el('article','','card');
     card.dataset.store = item.id;
     const photo = el('img','','food');
-    const shopPhotos = {"fried": "assets/shops/shop-01.jpg", "ice": "assets/shops/shop-02.jpg", "half": "assets/shops/shop-03.jpg", "mung": "assets/shops/shop-04.jpg", "tea": "assets/shops/shop-05.jpg", "bean": "assets/shops/shop-06.jpg", "directory-一心古早味蛋餅": "assets/shops/shop-07.jpg", "directory-OT蛋餅": "assets/shops/shop-08.jpg", "directory-一中街打餅舖烙餅": "assets/shops/shop-09.jpg", "directory-朝氣美濃商行": "assets/shops/shop-10.jpg", "directory-晨家": "assets/shops/shop-11.jpg", "directory-阿如早餐店": "assets/shops/shop-12.jpg", "directory-再睡5分鐘": "assets/shops/shop-13.jpg", "directory-多多茶坊": "assets/shops/shop-14.jpg", "directory-金色魔法紅茶": "assets/shops/shop-15.jpg", "directory-阿里山鐵道紅茶冰": "assets/shops/shop-16.jpg", "directory-戰豆冰": "assets/shops/shop-17.jpg?v=cb213bf8", "directory-Q弟紅豆餅一中店": "assets/shops/shop-18.jpg", "directory-王子神谷日式厚鬆餅": "assets/shops/shop-19.jpg", "directory-法國道地吉拿棒": "assets/shops/shop-20.jpg", "directory-第一名地瓜球": "assets/shops/shop-21.jpg", "directory-艾德咖啡": "assets/shops/shop-22.jpg", "directory-和記傻瓜麵": "assets/shops/shop-23.jpg", "directory-王印製麵": "assets/shops/shop-24.jpg", "directory-九州拉麵": "assets/shops/shop-25.jpg", "directory-好吃河粉": "assets/shops/shop-26.jpg", "directory-好犀利麻辣燙 愛廣場店": "assets/shops/shop-27.jpg", "directory-泰丘鍋物": "assets/shops/shop-28.jpg", "directory-那個鍋": "assets/shops/shop-29.jpg", "directory-全方位自助餐": "assets/shops/shop-30.jpg", "directory-古早味便當": "assets/shops/shop-31.jpg", "directory-阿六飯筒": "assets/shops/shop-32.jpg", "directory-求求辣年糕": "assets/shops/shop-33.jpg", "directory-日船章魚燒": "assets/shops/shop-34.jpg", "directory-品香滷味燙": "assets/shops/shop-35.jpg", "directory-微滷": "assets/shops/shop-36.jpg", "directory-日嚐拉麵館": "assets/shops/shop-37.jpg", "directory-日日利海盜飯糰": "assets/shops/shop-38.jpg", "directory-桐生日式可麗餅": "assets/shops/shop-39.jpg", "directory-滷王滷味": "assets/shops/shop-40.jpg", "directory-JT燉飯": "assets/shops/shop-41.jpg", "directory-海底撈火鍋 中友店": "assets/shops/shop-42.jpg", "directory-single-place-coffee-lab": "assets/shops/shop-43.jpg?v=2de44c40"};
     const fallbackPhoto = 'assets/fallback.jpg';
     const customPhoto = shopPhotos[item.id];
     photo.alt = customPhoto ? item.name : '';
-    if (customPhoto) {
+    if (item.photo) {
       photo.referrerPolicy = 'no-referrer';
-      photo.addEventListener('error', () => { photo.src = fallbackPhoto; photo.alt = ''; card.querySelector('.eyebrow').textContent = [item.location, item.kind, '圖片暫缺'].filter(Boolean).join(' · '); }, {once:true});
+      photo.addEventListener('error', () => {
+        const poster = el('div','','food shop-poster');
+        poster.append(el('span',item.kind),el('strong',item.name),el('small',item.address.replace('臺中市北區','')));
+        photo.replaceWith(poster);
+      },{once:true});
+    } else if (customPhoto) {
+      photo.referrerPolicy = 'no-referrer';
+      photo.addEventListener('error', () => { photo.src = fallbackPhoto; photo.alt = ''; card.querySelector('.eyebrow').textContent = [item.location, item.kind].filter(Boolean).join(' · '); }, {once:true});
     }
     photo.src = customPhoto || fallbackPhoto;
     photo.loading = 'lazy';
@@ -693,7 +755,7 @@ function renderCards(animate = false) {
       el('p','營業時間：' + (schedule?.hours ?? '待確認')),
       el('p',schedule?.closed ?? '公休日待確認','hours-closed'));
     if (schedule?.note) hours.append(el('p',schedule.note,'hours-note'));
-    body.append(el('span',[item.location, item.kind, customPhoto ? '店家圖片' : '圖片暫缺'].filter(Boolean).join(' · '),'eyebrow'), title, el('p',meta,'muted card-meta'),el('p',[seatLabel,...known].join(' · '),'tag'),hours,orderDetails,detail);
+    body.append(el('span',[item.location, item.kind].filter(Boolean).join(' · '),'eyebrow'), title, el('p',meta,'muted card-meta'),el('p',[seatLabel,...known].join(' · '),'tag'),hours,orderDetails,detail);
     card.append(photo,body);
     updateCardPurchase(card,item);
     return card;
@@ -733,7 +795,6 @@ function initializeFilters() {
 }
 function refreshCards() { renderCards(); }
 $('status').tabIndex = -1;
-
 
 $('query').addEventListener('input',refreshCards);
 $('features').addEventListener('change',refreshCards);
