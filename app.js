@@ -131,9 +131,7 @@ function stopLocationRecommendation(message, sort = 'near', animate = true) {
   locationWatch = null;
   if (watch?.id != null) watch.geolocation.clearWatch(watch.id);
   originPoint = null;
-
   $('sort').value = sort;
-  $('location-option').disabled = true;
   setLocationStatus(message);
   renderCards(animate);
 }
@@ -143,36 +141,48 @@ $('campus-origin').addEventListener('click',() => {
 $('reset-origin').addEventListener('click',() => {
   stopLocationRecommendation('已停止定位，恢復校區距離排序。');
 });
-$('my-location').addEventListener('click',() => {
+function startLocationRecommendation() {
   if (locationWatch) return;
-  const geolocation = navigator.geolocation;
-  if (typeof geolocation?.watchPosition !== 'function') {
-    setLocationStatus('瀏覽器無法取得裝置位置，可改用三民校區推薦。');
+  const fallback = '已改用三民校區步行距離排序。';
+  if (typeof navigator.geolocation?.watchPosition !== 'function') {
+    stopLocationRecommendation('裝置不支援定位，' + fallback);
     return;
   }
-  const watch = {geolocation,id:null};
+  $('sort').value = 'location';
+  const watch = {geolocation:navigator.geolocation, id:null};
   locationWatch = watch;
-  setLocationStatus('正在取得定位。請在瀏覽器允許位置存取。');
-  watch.id = geolocation.watchPosition(({coords:{latitude,longitude}}) => {
-    if (locationWatch !== watch) return;
-    setLocationStatus('定位更新中 · 依你的位置按直線距離排序。');
-    if (originPoint?.[0] === latitude && originPoint[1] === longitude) return;
-    const firstLocation = originPoint === null;
+  setLocationStatus('正在取得目前位置。定位完成前先依三民校區步行距離排序。');
+  renderCards();
 
-    originPoint = [latitude,longitude];
-    $('location-option').disabled = false;
-    $('sort').value = 'location';
-    renderCards(firstLocation);
-  }, error => {
+  function update({coords}) {
     if (locationWatch !== watch) return;
-    if (error.code === 1) {
-      const sort = $('sort').value;
-      stopLocationRecommendation('請在瀏覽器允許定位後再試。',sort === 'location' ? 'near' : sort);
+    const {latitude, longitude} = coords;
+    if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return failed({});
+    setLocationStatus('依目前位置的直線距離由近到遠排序。可隨時停止定位。');
+    if (originPoint?.[0] === latitude && originPoint[1] === longitude) return;
+    const firstLocation = !originPoint;
+    originPoint = [latitude, longitude];
+    renderCards(firstLocation);
+  }
+  function failed(error) {
+    if (locationWatch !== watch) return;
+    if (originPoint && error.code !== 1) {
+      setLocationStatus('暫時無法更新定位，先依上次位置排序。');
       return;
     }
-    setLocationStatus(originPoint ? '暫時無法更新定位，先依上次位置排序。' : '暫時無法取得定位，正在等候新位置。');
-  },{timeout:15000,maximumAge:0,enableHighAccuracy:true});
-});
+    const reason = error.code === 1 ? '未允許定位，' : '無法取得位置，';
+    stopLocationRecommendation(reason + fallback);
+  }
+  try {
+    watch.id = watch.geolocation.watchPosition(update, failed, {
+      timeout: 15000, maximumAge: 0, enableHighAccuracy: true
+    });
+    if (locationWatch !== watch) watch.geolocation.clearWatch(watch.id);
+  } catch (error) {
+    failed(error);
+  }
+}
+$('my-location').addEventListener('click', startLocationRecommendation);
 window.addEventListener('pagehide',() => {
   if (locationWatch) stopLocationRecommendation('已停止定位，恢復校區距離排序。');
 });
@@ -681,7 +691,8 @@ function renderCards(animate = false) {
   }
   const selected = [...$('features').querySelectorAll('input:checked')].map(control => control.value);
   const pool = restaurants.filter(item => !$('kind').value || item.kind === $('kind').value);
-  const sortMode = $('sort').value;
+  const selectedSort = $('sort').value;
+  const sortMode = selectedSort === 'location' && !originPoint ? 'near' : selectedSort;
   const matches = selectRestaurants(pool, $('query').value, selected, sortMode);
   $('status').textContent = matches.length ? '目前顯示 ' + matches.length + ' 間 · 共 ' + restaurants.length + ' 間' : '找不到符合條件的店家。可清除搜尋與篩選。';
   $('reset').hidden = matches.length !== 0;
@@ -800,21 +811,18 @@ function initializeFilters() {
   resetFilters();
   const kinds = [...new Set(restaurants.map(item => item.kind))].sort((a,b) => a.localeCompare(b,'zh-Hant'));
   $('kind').replaceChildren(new Option('所有類型',''), ...kinds.map(kind => new Option(kind,kind)));
-  renderCards();
+  startLocationRecommendation();
 }
 function refreshCards() { renderCards(); }
 $('status').tabIndex = -1;
 
 $('query').addEventListener('input',refreshCards);
 $('features').addEventListener('change',refreshCards);
-$('sort').addEventListener('change',() => {
-
+$('sort').addEventListener('change', () => {
   const sort = $('sort').value;
-  if (locationWatch && sort !== 'location') {
-    stopLocationRecommendation('已停止定位，使用所選排序。',sort);
-    return;
-  }
-  renderCards(true);
+  if (sort === 'location') return startLocationRecommendation();
+  const message = sort === 'near' ? '以三民校區站為起點，按步行去程距離排序。' : '依店家收錄順序排列。';
+  stopLocationRecommendation(message, sort);
 });
 $('kind').addEventListener('change',refreshCards);
 $('reset').addEventListener('click',() => { resetFilters(); refreshCards(); $('query').focus(); });

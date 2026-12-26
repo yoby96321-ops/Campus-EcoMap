@@ -28,7 +28,7 @@ const restaurants = [
   {"id":"directory-戰豆冰","name":"戰豆冰","kind":"冰品","address":"台中市北區三民路三段134巷16之3號","location":"一中商圈","art":"category-dessert","amenities":{"power":false,"air":true,"wifi":false,"drink":false,"seats":true},"facilityEvidence":{"power":[false,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"seats":[true,null,"使用者提供的店家服務資料"]},"note":"步行距離與座位為估算；餐點碳足跡為教學配方估算。","walking":{"address":"台中市北區三民路三段134巷16之3號","source":"https://www.taichung.io/yizhong/yz-018","point":[24.1505,120.6848929],"pointSource":"公開商圈座標","note":"以既有求求辣年糕路線126.3公尺加兩店直線約33公尺及巷道路徑餘量估算。","outMeters":180,"backMeters":180,"estimated":true}},
   {"id":"directory-Q弟紅豆餅一中店","name":"Q弟紅豆餅一中店","kind":"甜點","address":"臺中市北區一中街96號","art":"category-dessert","amenities":{"seats":false,"air":false,"drink":true,"wifi":false,"power":false},"location":"三民校區周邊","budget":"NT$45–150（同類餐點預算示意）","facilityEvidence":{"seats":[false,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區一中街96號","source":"https://supertaste.tvbs.com.tw/amp/food/319294","point":[24.149338,120.685251],"pointSource":"臺中門牌 GIS","note":"商場門牌","outMeters":126.3,"backMeters":126.3}},
   {"id":"directory-王子神谷日式厚鬆餅","name":"王子神谷日式厚鬆餅","kind":"甜點","address":"臺中市北區一中街6號","art":"category-dessert","amenities":{"seats":true,"air":true,"drink":true,"wifi":false,"power":false},"location":"三民校區周邊","budget":"NT$45–150（同類餐點預算示意）","facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區一中街6號","source":"https://www.youtube.com/watch?v=dqZ9LseJ5dU","point":[24.1465566,120.6840037],"pointSource":"臺中門牌 GIS","note":"","outMeters":437.2,"backMeters":437.2}},
-  {"id":"directory-法國道地吉拿棒","name":"法國道地吉拿棒 一中店","kind":"甜點","address":"臺中市北區新北里尊賢街 8 號","location":"一中商圈","art":"category-dessert","amenities":{"power":false,"air":false,"wifi":false,"drink":false,"seats":false},"facilityEvidence":{"power":[false,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"seats":[false,null,"使用者提供的店家服務資料"]},"note":"步行距離為估算；餐點碳足跡為教學配方估算。","walking":{"address":"臺中市北區新北里尊賢街 8 號","source":"https://feliz.tw/snack202302/","point":null,"pointSource":"未取得精確座標","note":"以尊賢街7號既有路線242.4公尺作鄰近門牌參考，取整約250公尺；未核得8號精確座標。","outMeters":250,"backMeters":250,"estimated":true}},
+  {"id":"directory-法國道地吉拿棒","name":"法國道地吉拿棒 一中店","kind":"甜點","address":"臺中市北區新北里尊賢街 8 號","location":"一中商圈","art":"category-dessert","amenities":{"power":false,"air":false,"wifi":false,"drink":false,"seats":false},"facilityEvidence":{"power":[false,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"seats":[false,null,"使用者提供的店家服務資料"]},"note":"步行距離為估算；餐點碳足跡為教學配方估算。","walking":{"address":"臺中市北區新北里尊賢街 8 號","source":"https://feliz.tw/snack202302/","point":[24.1480065,120.6854993],"pointSource":"https://goo.gl/maps/eUh4BFt9CPghKaNUA","note":"校區步行距離參考尊賢街 7 號的既有路線，定位排序採用尊賢街 8 號店家地圖標記。","outMeters":250,"backMeters":250,"estimated":true}},
   {"id":"directory-第一名地瓜球","name":"第一名地瓜球","kind":"甜點","address":"臺中市北區一中街22號","art":"category-dessert","amenities":{"seats":false,"air":false,"drink":false,"wifi":false,"power":false},"location":"三民校區周邊","budget":"NT$45–150（同類餐點預算示意）","facilityEvidence":{"seats":[false,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區一中街22號","source":"https://lyes.tw/33455317-%E7%AC%AC%E4%B8%80%E5%90%8D%E5%9C%B0%E7%93%9C%E7%90%83/","point":[24.1470234,120.6841975],"pointSource":"臺中門牌 GIS","note":"","outMeters":379.4,"backMeters":379.4}},
   {"id":"directory-艾德咖啡","name":"艾得咖啡一中店","kind":"咖啡與輕食","address":"臺中市北區太平路81號之1","art":"category-cafe","amenities":{"seats":false,"air":false,"drink":true,"wifi":false,"power":false},"location":"三民校區周邊","budget":"NT$100–300（同類餐點預算示意）","facilityEvidence":{"seats":[false,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區太平路81號之1","source":"https://shin.tw/add-coffee/","point":[24.1479905,120.6838984],"pointSource":"臺中門牌 GIS","note":"","outMeters":289.4,"backMeters":289.4}},
   {"id":"directory-和記傻瓜麵","name":"和記傻瓜麵","kind":"麵食","address":"臺中市北區太平路119號","art":"category-noodles","amenities":{"seats":true,"air":false,"drink":false,"wifi":false,"power":false},"location":"三民校區周邊","budget":"NT$75–200（同類餐點預算示意）","facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區太平路119號","source":"https://taiwan17go.com/taipingroad/","point":[24.1483887,120.6826475],"pointSource":"臺中門牌 GIS","note":"","outMeters":262,"backMeters":262}},
@@ -51,7 +51,7 @@ const restaurants = [
   {"id":"directory-滷王滷味","name":"一中滷味王","kind":"小吃","address":"臺中市北區一中街83號之3","art":"category-snack","amenities":{"seats":true,"air":false,"drink":false,"wifi":false,"power":false},"location":"三民校區周邊","source":"https://yizhong.taiwan-hong.com/contact.php","sourceName":"一中商圈店家名單","note":"收錄自一中商圈店家名單。出發前請確認門市地址與當日營業狀態。","budget":"NT$40–130（同類餐點預算示意）","facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[false,null,"使用者提供的店家服務資料"],"drink":[false,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區一中街83號之3","source":"https://yizhong.taiwan-hong.com/store_detail.php?id=46","point":[24.1492995,120.6849292],"pointSource":"臺中門牌 GIS（相鄰點）","note":"支號無獨立 GIS 點位，以同側一中街83號近似","outMeters":148.4,"backMeters":148.4}},
   {"id":"directory-JT燉飯","name":"JT燉飯-台中一中街","kind":"飯類","address":"臺中市北區一中街97號","art":"category-rice","amenities":{"seats":true,"air":true,"drink":true,"wifi":false,"power":false},"location":"三民校區周邊","source":"https://yizhong.taiwan-hong.com/contact.php","sourceName":"一中商圈店家名單","note":"收錄自一中商圈店家名單。出發前請確認門市地址與當日營業狀態。","budget":"NT$75–200（同類餐點預算示意）","facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[false,null,"使用者提供的店家服務資料"],"power":[false,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區一中街97號","source":"https://www.taichung.io/yizhong/yz-036","point":[24.1501809,120.6853392],"pointSource":"公開地圖座標","note":"門市座標","outMeters":187.2,"backMeters":187.2}},
   {"id":"directory-海底撈火鍋 中友店","name":"海底撈火鍋 台中中友店","kind":"鍋物","address":"臺中市北區三民路三段161號","art":"category-hotpot","amenities":{"seats":true,"air":true,"drink":true,"wifi":true,"power":true},"seatSource":"https://dining.inline.app/zh-tw/region/tw/taichung/hot-pot/","location":"中友百貨 14F","source":"https://www.chungyo.com.tw/floor","sourceName":"中友百貨樓層導覽","note":"收錄自中友百貨樓層導覽。出發前請確認門市地址與當日營業狀態。","budget":"NT$600–1,000／人（多人共鍋預算示意）","priceSource":"https://inline.app/order/-LamXb5SAQN7JcJfyRKi%3Ainline-live-2a466/-LfvyxgdSElc1INrAwIM?language=zh-tw","facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[true,null,"使用者提供的店家服務資料"],"power":[true,null,"使用者提供的店家服務資料"]},"walking":{"address":"臺中市北區三民路三段161號","source":"https://www.chungyo.com.tw/floor","point":[24.1522,120.6847],"pointSource":"公開地圖座標","note":"中友百貨 14F，算到百貨建物點位","outMeters":482.8,"backMeters":482.8}},
-  {"id":"directory-single-place-coffee-lab","name":"Single Place Coffee Lab","kind":"咖啡與輕食","address":"臺中市北區新北里一中街167巷3號","art":"category-cafe","location":"一中商圈","amenities":{"seats":true,"air":true,"drink":true,"wifi":true,"power":true},"facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[true,null,"使用者提供的店家服務資料"],"power":[true,null,"使用者提供的店家服務資料"]},"note":"主打單一產區的精品咖啡店；13:00開始供應菜單。步行距離以鄰近一中街179巷店家既有路線作粗估代理，非實際導航。","walking":{"address":"臺中市北區新北里一中街167巷3號","outMeters":395,"backMeters":395,"estimated":true,"note":"以鄰近一中街179巷既有步行距離作粗估代理，非實際導航；精確點位待核對。"}}
+  {"id":"directory-single-place-coffee-lab","name":"Single Place Coffee Lab","kind":"咖啡與輕食","address":"臺中市北區新北里一中街167巷3號","art":"category-cafe","location":"一中商圈","amenities":{"seats":true,"air":true,"drink":true,"wifi":true,"power":true},"facilityEvidence":{"seats":[true,null,"使用者提供的店家服務資料"],"air":[true,null,"使用者提供的店家服務資料"],"drink":[true,null,"使用者提供的店家服務資料"],"wifi":[true,null,"使用者提供的店家服務資料"],"power":[true,null,"使用者提供的店家服務資料"]},"note":"主打單一產區的精品咖啡店；13:00開始供應菜單。步行距離以鄰近一中街179巷店家既有路線作粗估代理，非實際導航。","walking":{"address":"臺中市北區新北里一中街167巷3號","outMeters":395,"backMeters":395,"estimated":true,"note":"校區步行距離參考一中街 179 巷的既有路線，定位排序採用一中街 167 巷 3 號店家地圖標記。","point":[24.1514913,120.6856795],"pointSource":"https://footinder.app/places/64511ae9c4d1698e1a0fea04"}}
 ];
 
 const businessHours = {
@@ -229,7 +229,7 @@ function estimateSeats(capacity, day, time, peaks = [['11:30','13:30'],['17:30',
 
 
 // 食材係數單位為 kg CO₂e／kg，電力係數單位為 kg CO₂e／kWh。
-// 詳見 index.html「資料與方法」。沒有實測用量時，按每份的示例配方計算。
+// 詳見 README.txt。沒有實測用量時，按每份的示例配方計算。
 const electricityFactor = 0.466;
 const foodFactors = {
   "豬肉": 12.31,
@@ -4924,7 +4924,12 @@ restaurants.push({
     "backMeters": 395,
     "source": "https://ifoodie.tw/restaurant/5d498cdd2756dd5f45837fa1-川牛木石亭-一中店",
     "note": "沿用同巷 3 號的 395 公尺估值，原路線參考一中街 179 巷 1 號。 距離為推估，實際步行請參考導航。",
-    "estimated": true
+    "estimated": true,
+    "point": [
+      24.1513965,
+      120.6859928
+    ],
+    "pointSource": "分店餐單的公開座標（menuURL）"
   },
   "seatSource": "https://chuan-niu.com/news/details.php?group_id=8551&id=43932"
 });
@@ -4995,7 +5000,12 @@ restaurants.push({
     "outMeters": 225,
     "backMeters": 225,
     "estimated": true,
-    "note": "一中街 49 號到 22 號的既有路程相差約 218 公尺，依 41 號在兩者之間的位置線性推估，門牌間距可能不等。 實際距離依步行路線而異。"
+    "note": "一中街 49 號到 22 號的既有路程相差約 218 公尺，依 41 號在兩者之間的位置線性推估，門牌間距可能不等。 實際距離依步行路線而異。",
+    "point": [
+      24.1486679,
+      120.684939
+    ],
+    "pointSource": "分店餐單的公開座標（menuURL）"
   },
   "capacityNote": "外帶攤位按 0 席推估，未計公共座位。",
   "amenities": {
@@ -5069,7 +5079,12 @@ restaurants.push({
     "outMeters": 275,
     "backMeters": 275,
     "estimated": true,
-    "note": "一中街 49 號到 22 號的既有路程相差約 218 公尺，依 35 號在兩者之間的位置線性推估，門牌間距可能不等。 實際距離依步行路線而異。"
+    "note": "一中街 49 號到 22 號的既有路程相差約 218 公尺，依 35 號在兩者之間的位置線性推估，門牌間距可能不等。 實際距離依步行路線而異。",
+    "point": [
+      24.1483738,
+      120.6847383
+    ],
+    "pointSource": "分店餐單的公開座標（menuURL）"
   },
   "capacityNote": "外帶攤位按 0 席推估，未計公共座位。",
   "amenities": {
@@ -5386,7 +5401,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://shop.ichefpos.com/store/qwzOSlIG/ordering",
     note: "水煮餐盒可選雞腿、松阪豬、鮭魚或台灣鯛，另有蔬食選擇。",
-    walking: {"address": "臺中市北區太平路19巷5弄40號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "outMeters": 480.0, "backMeters": 480.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路19巷5弄40號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "outMeters": 480.0, "backMeters": 480.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.147117, 120.6842833], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5445,7 +5460,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.blackteabus.com.tw/locations/category/12",
     note: "以紅茶為主，也有豆漿紅茶、粉角牛奶和檸檬果茶。",
-    walking: {"address": "臺中市北區一中街19號", "source": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "outMeters": 390.0, "backMeters": 390.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街19號", "source": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "outMeters": 390.0, "backMeters": 390.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.147016, 120.6841375], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5523,7 +5538,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.enseki.org/store",
     note: "茉香綠茶與文山青茶搭配鮮果，可比較一般杯和 XL 瓶。",
-    walking: {"address": "臺中市北區太平路101號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "outMeters": 255.0, "backMeters": 255.0, "estimated": true, "note": "參考太平路109號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路101號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "outMeters": 255.0, "backMeters": 255.0, "estimated": true, "note": "參考太平路109號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1484884, 120.683198], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5644,7 +5659,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ramenradar.tw/shop/tc-x7oris",
     note: "傍晚開始供應雞白湯拉麵，有蒜味、味噌、松露和青花椒等湯頭。",
-    walking: {"address": "臺中市北區三民路三段148之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8", "outMeters": 245.0, "backMeters": 245.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段148之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8", "outMeters": 245.0, "backMeters": 245.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1515044, 120.6850872], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8", "商家或用餐紀錄提到內用座位。"],
@@ -5745,7 +5760,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A",
     note: "脆皮雞排可搭配飲品或點心，也有鮮魷、柳葉魚和蔬菜炸物。",
-    walking: {"address": "臺中市北區一中街217號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "outMeters": 505.0, "backMeters": 505.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街217號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "outMeters": 505.0, "backMeters": 505.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1528622, 120.6866096], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5798,7 +5813,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://tw.openrice.com/zh/taichung/r-%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%A3%AF%E6%8D%B2%E4%BE%BF%E7%95%B6-north-district-korean-sushi-sashimi-r443863",
     note: "海苔飯捲之外，還可選韓式烤肉定食、辛拉麵及部隊鍋。",
-    walking: {"address": "臺中市北區育才街6巷15號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "outMeters": 155.0, "backMeters": 155.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街6巷15號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "outMeters": 155.0, "backMeters": 155.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1503924, 120.6852434], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "商家或用餐紀錄提到內用座位。"],
@@ -5855,7 +5870,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.foodpanda.com.tw/restaurant/a1c1/jiu-feng-zha-wu-zhuan-mai-zhi-ren-hou-qie-zhong-dian",
     note: "主打厚切雞排與青花椒口味，配餐有杏鮑菇、甜不辣和脆薯。",
-    walking: {"address": "臺中市北區一中街90號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "outMeters": 132.0, "backMeters": 132.0, "estimated": true, "note": "參考一中街86號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街90號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "outMeters": 132.0, "backMeters": 132.0, "estimated": true, "note": "參考一中街86號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1491294, 120.6849833], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5898,7 +5913,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/634d5860658aba09eea16030-%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97",
     note: "可選濃韻厚乳、焙茶和果香烏龍，另有咖啡牛乳與蕎麥拿鐵。",
-    walking: {"address": "臺中市北區一中街25之6號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "outMeters": 350.0, "backMeters": 350.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街25之6號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "outMeters": 350.0, "backMeters": 350.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1476705, 120.6842869], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -5955,7 +5970,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ",
     note: "以當季水果製作糖葫蘆、鮮果杯和水果牛奶，品種依當日供貨調整。",
-    walking: {"address": "臺中市北區一中街235號旁（益民商圈入口）", "source": "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "outMeters": 545.0, "backMeters": 545.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街235號旁（益民商圈入口）", "source": "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "outMeters": 545.0, "backMeters": 545.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1533082, 120.6866783], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -6002,7 +6017,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/68e9ce85eb74c43f7d390621-%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C",
     note: "販售水果雪花冰與手作冰棒，也能選布丁、珍珠和抹茶口味。",
-    walking: {"address": "臺中市北區一中街35號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9735%E8%99%9F&query_place_id=ChIJSzWECg49aTQRSaJi0gRKzaY", "outMeters": 275.0, "backMeters": 275.0, "estimated": true, "note": "參考一中街35號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街35號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9735%E8%99%9F&query_place_id=ChIJSzWECg49aTQRSaJi0gRKzaY", "outMeters": 275.0, "backMeters": 275.0, "estimated": true, "note": "參考一中街35號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1483593, 120.6846814], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": null, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [null, null, "未查到此分店的明確資料。"],
@@ -6056,7 +6071,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.tripadvisor.com.hk/Restaurant_Review-g13806775-d19453191-Reviews-San_Tsai_Hot_Pot_Shop-North_District_Taichung.html",
     note: "石頭火鍋有肉品、海鮮、鮮菇與雞腿雙拼等選擇。",
-    walking: {"address": "臺中市北區一中街131號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "outMeters": 290.0, "backMeters": 290.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街131號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "outMeters": 290.0, "backMeters": 290.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1509921, 120.6858336], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
@@ -6111,7 +6126,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/66a250eb927f8070e74291a9-%E9%8D%8B%E6%B9%AF%E6%BB%99-H-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD-",
     note: "個人火鍋有梅花豬、霜降牛、味噌魚片和各式臭臭鍋。",
-    walking: {"address": "臺中市北區育才北路30號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "outMeters": 447.0, "backMeters": 447.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才北路30號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "outMeters": 447.0, "backMeters": 447.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.15222, 120.68725], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
@@ -6161,7 +6176,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.jhujian.com.tw/jhujianshabu/tw/store/detail/%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD",
     note: "內用有蔬食自助吧。平台提供煮好的個人鍋和需自行烹煮的生鮮鍋物。",
-    walking: {"address": "臺中市北區育才街3號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "outMeters": 116.0, "backMeters": 116.0, "estimated": true, "note": "參考育才街27號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街3號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "outMeters": 116.0, "backMeters": 116.0, "estimated": true, "note": "參考育才街27號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1489959, 120.6865947], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "商家或用餐紀錄提到內用座位。"],
@@ -6213,7 +6228,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/e46a7y3PRbWfC2F60uF1Ag",
     note: "以大腸臭臭鍋、海鮮豆腐鍋和泡菜鍋為主，也可加點油條或鴨血。",
-    walking: {"address": "臺中市北區錦南街37號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "outMeters": 570.0, "backMeters": 570.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區錦南街37號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "outMeters": 570.0, "backMeters": 570.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1544515, 120.6863633], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "商家或用餐紀錄提到內用座位。"],
@@ -6263,7 +6278,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.maoxiangxiang.com/zh/branch/yizhong-store",
     note: "冒菜有麻辣紅油和酸爽金湯等口味，部分品項可選乾拌或不同份量。",
-    walking: {"address": "臺中市北區一中街25號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M", "outMeters": 355.0, "backMeters": 355.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街25號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M", "outMeters": 355.0, "backMeters": 355.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1474212, 120.6842777], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M", "商家或用餐紀錄提到內用座位。"],
@@ -6316,7 +6331,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.findglocal.com/TW/Taichung/181032045094961/%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97",
     note: "早午餐有蛋炒麵、蘿蔔糕、蛋餅和招牌艾福堡，飲品可選拿鐵或果汁。",
-    walking: {"address": "臺中市北區太平路159號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "outMeters": 410.0, "backMeters": 410.0, "estimated": true, "note": "參考太平路133號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路159號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "outMeters": 410.0, "backMeters": 410.0, "estimated": true, "note": "參考太平路133號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.149077, 120.6809884], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "商家或用餐紀錄提到內用座位。"],
@@ -6381,7 +6396,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/626935fd8282876bf75f59c8-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90-OMU-Brunch-%E9%9B%99%E5%8D%81",
     note: "歐姆蛋搭配乳酪、玉米、培根或洋蔥蘑菇，另有蛋餅與鐵板麵。",
-    walking: {"address": "臺中市北區雙十路二段47之6號", "source": "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8", "outMeters": 535.0, "backMeters": 535.0, "estimated": true, "note": "參考育才北路42號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區雙十路二段47之6號", "source": "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8", "outMeters": 535.0, "backMeters": 535.0, "estimated": true, "note": "參考育才北路42號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1532802, 120.6888903], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8", "商家或用餐紀錄提到內用座位。"],
@@ -6440,7 +6455,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.findglocal.com/TW/Taichung/1105241936016544/%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%E4%B8%80%E4%B8%AD%E5%BA%97",
     note: "帕尼尼與丹麥吐司可搭配豬排或花生醬，另供應漢堡和板麵。",
-    walking: {"address": "臺中市北區錦南街21號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA", "outMeters": 530.0, "backMeters": 530.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區錦南街21號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA", "outMeters": 530.0, "backMeters": 530.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1544333, 120.6867267], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA", "商家或用餐紀錄提到內用座位。"],
@@ -6498,7 +6513,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/pjrvC4URUmWwQ14R8cWJMw",
     note: "以義大利麵、焗烤飯為主，可選奶油雞肉、蒜香海鮮或青醬蛤蜊。",
-    walking: {"address": "臺中市北區育才北路16號", "source": "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ", "outMeters": 380.0, "backMeters": 380.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才北路16號", "source": "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ", "outMeters": 380.0, "backMeters": 380.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1520873, 120.6875868], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ", "商家或用餐紀錄提到內用座位。"],
@@ -6557,7 +6572,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97-%E5%8C%97%E5%8D%80-%E5%AE%9A%E9%A3%9F-r674817",
     note: "便當主菜包括烤五花、雞柳與排骨，有燒烤、香酥和黑胡椒口味。",
-    walking: {"address": "臺中市北區育才街6巷3之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街6巷3之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1498873, 120.6849865], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "商家或用餐紀錄提到內用座位。"],
@@ -6606,7 +6621,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://fun.taichung.gov.tw/shop/view/38829",
     note: "主食可選石鍋拌飯或豆腐鍋，也有海鮮煎餅、韓式蒸蛋和炸雞。",
-    walking: {"address": "臺中市北區育才街6巷9號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA", "outMeters": 135.0, "backMeters": 135.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街6巷9號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA", "outMeters": 135.0, "backMeters": 135.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1502643, 120.685125], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA", "商家或用餐紀錄提到內用座位。"],
@@ -6666,7 +6681,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/60015b5a02935e094b4bde6e-%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E",
     note: "無骨蛋包雞可單點或搭配手工脆薯，也有甘梅地瓜、洋芋片和冬瓜玉露。",
-    walking: {"address": "臺中市北區尊賢街9號（育才南街37號對面）", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "outMeters": 250.0, "backMeters": 250.0, "estimated": true, "note": "參考尊賢街7號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區尊賢街9號（育才南街37號對面）", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "outMeters": 250.0, "backMeters": 250.0, "estimated": true, "note": "參考尊賢街7號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1485053, 120.6851829], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -6717,7 +6732,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://tw.openrice.com/zh/taichung/r-%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95-%E5%8C%97%E5%8D%80-%E5%8F%B0%E7%81%A3%E8%8F%9C-%E5%8F%B0%E5%BC%8F%E5%B0%8F%E5%90%83-r439568",
     note: "包餡雞蛋糕有卡士達、起司、椰香奶酥和花生巧克力等口味。",
-    walking: {"address": "臺中市北區一中街146號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "outMeters": 337.0, "backMeters": 337.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街146號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "outMeters": 337.0, "backMeters": 337.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1535035, 120.6866871], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -6765,7 +6780,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://liumouth.tw/zhuang-ba/",
     note: "魯肉飯可搭配炸雞或炸魚，另有貢丸湯、魚丸湯及小菜。",
-    walking: {"address": "臺中市北區太平路31巷1號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "outMeters": 383.0, "backMeters": 383.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路31巷1號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "outMeters": 383.0, "backMeters": 383.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1474876, 120.6851631], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -6821,7 +6836,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E5%85%88%E5%90%83%E8%82%89-meat-first%E6%BC%A2%E5%A0%A1-%E5%8C%97%E5%8D%80-%E7%BE%8E%E5%9C%8B%E6%96%99%E7%90%86-%E5%85%B6%E4%BB%96%E5%90%83%E5%88%B0%E9%A3%BD-r534088",
     note: "二樓漢堡店，主餐有厚肉排和脆雞漢堡，也有起士通心粉與雞翅。",
-    walking: {"address": "臺中市北區一中街112號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "outMeters": 225.0, "backMeters": 225.0, "estimated": true, "note": "參考一中街97號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街112號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "outMeters": 225.0, "backMeters": 225.0, "estimated": true, "note": "參考一中街97號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1527102, 120.6866303], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "商家或用餐紀錄提到內用座位。"],
@@ -6871,7 +6886,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。電話為品牌服務專線。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.sukiya-jp.com.tw/shoplist/taichung.html",
     note: "牛丼有原味、蔥溫玉、泡菜口味，唐揚雞提供不同份量。",
-    walking: {"address": "臺中市北區雙十路一段105號1至2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM", "outMeters": 470.0, "backMeters": 470.0, "estimated": true, "note": "參考太平路21號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區雙十路一段105號1至2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM", "outMeters": 470.0, "backMeters": 470.0, "estimated": true, "note": "參考太平路21號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1474091, 120.6863673], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM", "依餐廳店型及分店資訊推估有內用區。", "estimated"],
@@ -6917,7 +6932,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ",
     note: "早餐可選炒泡麵、鍋燒意麵和蛋餅，也有奶酥厚片與鮮奶茶。",
-    walking: {"address": "臺中市北區育才北路9號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE", "outMeters": 346.0, "backMeters": 346.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才北路9號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE", "outMeters": 346.0, "backMeters": 346.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1519947, 120.687799], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE", "商家或用餐紀錄提到內用座位。"],
@@ -6979,7 +6994,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://inline.app/booking/-Mebsh0cw0cdASVEl_l7%3Ainline-live-2/-MebshB-2JRF0mEqVQYr",
     note: "義式套餐有鮮蝦、蛤蠣、舒肥雞胸和鴨胸等主菜，也能單點炸雞。",
-    walking: {"address": "臺中市北區三民路三段142之1號", "source": "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "outMeters": 190.0, "backMeters": 190.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段142之1號", "source": "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "outMeters": 190.0, "backMeters": 190.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1512089, 120.6849147], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
@@ -7030,7 +7045,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/57a0e0332756dd47bec3e94c-%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B-%E4%B8%80%E4%B8%AD%E5%BA%97",
     note: "義大利麵可選松子青醬、橘醬或奶油醬，部分品項另有焗烤版本。",
-    walking: {"address": "臺中市北區三民路三段126巷6號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "outMeters": 133.0, "backMeters": 133.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段126巷6號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "outMeters": 133.0, "backMeters": 133.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1503058, 120.6847282], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "商家或用餐紀錄提到內用座位。"],
@@ -7088,7 +7103,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://sipspot.wisplu.com.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/%E5%BE%A1%E7%A7%81%E8%97%8F/",
     note: "鮮奶茶可搭配奶粿和布蕾，也提供水果冰沙、檸檬系列與純茶。",
-    walking: {"address": "臺中市北區太平路50號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "outMeters": 340.0, "backMeters": 340.0, "estimated": true, "note": "參考太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路50號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "outMeters": 340.0, "backMeters": 340.0, "estimated": true, "note": "參考太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.148298, 120.6837202], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7151,7 +7166,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.chiyuantea.com/store/Middle/",
     note: "以產區茶為主，有阿里山金萱、杉林溪烏龍和日月潭紅玉，可選鮮乳茶。",
-    walking: {"address": "臺中市北區三民路三段114號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段114號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1498492, 120.6843371], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7213,7 +7228,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g",
     note: "以春青、夏青為茶底，搭配水梨、芭樂、白甘蔗或海鹽奶蓋。",
-    walking: {"address": "臺中市北區太平路36之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "outMeters": 365.0, "backMeters": 365.0, "estimated": true, "note": "參考太平路21號、太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區太平路36之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "outMeters": 365.0, "backMeters": 365.0, "estimated": true, "note": "參考太平路21號、太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1479519, 120.6841698], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7276,7 +7291,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.aniceholiday.com.tw/news/article/29",
     note: "茶飲可搭配粉粿、芝麻或仙草，也有蕎麥和糯香鮮奶茶。",
-    walking: {"address": "臺中市北區尊賢街32號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "outMeters": 265.0, "backMeters": 265.0, "estimated": true, "note": "參考尊賢街38號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區尊賢街32號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "outMeters": 265.0, "backMeters": 265.0, "estimated": true, "note": "參考尊賢街38號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1487059, 120.6859201], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7338,7 +7353,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw",
     note: "招牌手打檸檬茶之外，另有鳳梨、白桃、青瓜和蜂蜜等口味。",
-    walking: {"address": "臺中市北區一中街27號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "outMeters": 338.0, "backMeters": 338.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區一中街27號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "outMeters": 338.0, "backMeters": 338.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1476486, 120.6843719], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7451,7 +7466,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://inline.app/booking/-MyqLsCwhSNatFMaPll7%3Ainline-live-2/-MyqLsRwkxI3mfXXTuS5",
     note: "二樓義式餐廳以橘醬搭配雞腿、脆皮豬與蛤蜊，另有麻奶和白醬選擇。",
-    walking: {"address": "臺中市北區三民路三段114號2樓", "source": "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段114號2樓", "source": "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1498586, 120.6844291], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "商家或用餐紀錄提到內用座位。"],
@@ -7508,7 +7523,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA",
     note: "雞肉飯可選雙倍肉量、咖哩或獅子頭，套餐可搭配時蔬、丸湯或果醋。",
-    walking: {"address": "臺中市北區三民路三段178號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA", "outMeters": 515.0, "backMeters": 515.0, "estimated": true, "note": "參考三民路三段161號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段178號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA", "outMeters": 515.0, "backMeters": 515.0, "estimated": true, "note": "參考三民路三段161號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1525232, 120.6854074], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA", "商家或用餐紀錄提到內用座位。"],
@@ -7569,7 +7584,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://inline.app/booking/-MRz-0f5qNkB6q-cZvur%3Ainline-live-2/-MWTBsd6nPPeELIcLaOw",
     note: "義大利麵和燉飯可搭配松阪豬、烤雞腿或蛤蜊，也有鮮蔬野菇麵。",
-    walking: {"address": "臺中市北區三民路三段125號2樓", "source": "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "outMeters": 115.0, "backMeters": 115.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段125號2樓", "source": "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "outMeters": 115.0, "backMeters": 115.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1487673, 120.6834684], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "商家或用餐紀錄提到內用座位。"],
@@ -7639,7 +7654,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E9%90%B5%E4%BA%BA%E9%BA%B5%E5%80%89-%E5%8C%97%E5%8D%80-%E6%97%A5%E5%BC%8F%E6%96%99%E7%90%86-%E6%97%A5%E5%BC%8F%E6%8B%89%E9%BA%B5-r427987",
     note: "有南洋、椒麻、番茄湯麵與乾拌麵，另供應馬告肉燥飯和餛飩湯。",
-    walking: {"address": "臺中市北區育才北路18號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F", "outMeters": 388.0, "backMeters": 388.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才北路18號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F", "outMeters": 388.0, "backMeters": 388.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1521525, 120.6874724], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
@@ -7692,7 +7707,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/63174b5b7cc7fc3f1f52db99-%E6%A9%99-%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5",
     note: "義大利麵有奶油檸檬雞肉、羅勒松子雞肉和白酒蛤蜊等搭配。",
-    walking: {"address": "臺中市北區三民路三段120巷7號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "outMeters": 96.0, "backMeters": 96.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段120巷7號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "outMeters": 96.0, "backMeters": 96.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1501441, 120.6845399], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "商家或用餐紀錄提到內用座位。"],
@@ -7749,7 +7764,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "時段以分店點餐頁為準。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://shop.ichefpos.com/store/M9C4v1jZ/information",
     note: "燒肉、雞腿、牛五花可選單主菜或雙拼，也有青花魚飯和茶碗蒸。",
-    walking: {"address": "臺中市北區育才南街1號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F", "outMeters": 157.0, "backMeters": 157.0, "estimated": true, "note": "參考育才街27號之1、育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才南街1號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F", "outMeters": 157.0, "backMeters": 157.0, "estimated": true, "note": "參考育才街27號之1、育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1479516, 120.6863985], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
@@ -7798,7 +7813,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://inline.app/booking/-NtEIX_aks1QjhuS6FI8%3Ainline-live-3/-NtEIXm9w8VJERxlcnkZ",
     note: "義式主餐可選嫩肩牛、嫩雞、蛤蜊或野菇，另有排餐與沙拉。",
-    walking: {"address": "臺中市北區育才街6巷3之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街6巷3之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1499465, 120.6849961], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "商家或用餐紀錄提到內用座位。"],
@@ -7859,7 +7874,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://www.findglocal.com/TW/Taichung/214539795254272/饕饌小食堂-烤肉飯糰(燒餅)",
     note: "烤肉可選飯糰或燒餅，提供牛、豬、雞和泡菜等口味。",
-    walking: {"address": "臺中市北區育才南街33號 F2 攤位", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "outMeters": 293.0, "backMeters": 293.0, "estimated": true, "note": "參考育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才南街33號 F2 攤位", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "outMeters": 293.0, "backMeters": 293.0, "estimated": true, "note": "參考育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1484333, 120.6853475], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
@@ -7906,7 +7921,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。一中商圈名錄亦作「食的初職人雞魯飯」，未查得可核實的分店專線。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://yizhong.taiwan-hong.com/store_detail.php",
     note: "半熟炸蛋搭配蔥油雞肉飯、雞滷飯或椒麻滷肉飯，另有冷泡青茶和果露飲。",
-    walking: {"address": "臺中市北區三民路三段126巷3號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ", "outMeters": 122.0, "backMeters": 122.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段126巷3號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ", "outMeters": 122.0, "backMeters": 122.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.150379, 120.6846887], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ", "商家或用餐紀錄提到內用座位。"],
@@ -7958,7 +7973,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "時段以分店點餐頁為準。電話採用分店線上點餐頁的號碼。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://shop.ichefpos.com/store/KKN2GTTA/information",
     note: "滷肉飯或打拋豬便當可搭配雞翅、無骨雞塊或大豬排。",
-    walking: {"address": "臺中市北區三民路三段114號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F&query_place_id=ChIJh6ousgU9aTQRKUv_prPb1SQ", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區三民路三段114號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F&query_place_id=ChIJh6ousgU9aTQRKUv_prPb1SQ", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1498737, 120.6842879], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": null, "air": null, "drink": null, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [null, null, "未查到此分店的明確資料。"],
@@ -8009,7 +8024,7 @@ storefrontMenus["directory-frogcoming"] = {
     review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
     reviewSource: "https://ifoodie.tw/restaurant/652e39d2eb74c4a956e871c8-%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97",
     note: "韓式海苔飯捲有招牌和辣豬肉口味，另有炒年糕、魚板湯及豆腐鍋。",
-    walking: {"address": "臺中市北區育才街3巷2號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "outMeters": 260.0, "backMeters": 260.0, "estimated": true, "note": "參考育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    walking: {"address": "臺中市北區育才街3巷2號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "outMeters": 260.0, "backMeters": 260.0, "estimated": true, "note": "參考育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。", "point": [24.1487277, 120.6864568], "pointSource": "分店餐單的公開座標（menuURL）"},
     amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
     facilityEvidence: {
       seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "商家或用餐紀錄提到內用座位。"],
