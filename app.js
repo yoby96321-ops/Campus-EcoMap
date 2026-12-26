@@ -1,8 +1,9 @@
 'use strict';
 // 圖片依原始店家順序編號，搜尋與排序不會改變圖片對應。
-const shopPhotos = Object.fromEntries(restaurants.map((shop, index) => [
-  shop.id, shop.photo || `assets/shops/shop-${String(index + 1).padStart(2, '0')}.jpg`
-]));
+const shopPhotos = Object.fromEntries(
+  Array.from(document.querySelectorAll('#cards article'), card => [card.dataset.store, card.querySelector('img').src])
+);
+const shopNumbers = new Map(restaurants.map((shop,i) => [shop.id,String(i+1).padStart(3,'0')]));
 const $ = id => document.getElementById(id);
 const el = (tag, label, className) => {
   const item = document.createElement(tag);
@@ -582,9 +583,9 @@ function buildStoreMap(item, trip) {
 function buildWordMenu(item) {
   const section=el('details','','word-menu');
   const menu=storefrontMenus[item.id];
-  section.append(el('summary',menu?.sourceText ? '菜單及優惠說明' : '菜單資料來源說明'));
+  section.append(el('summary',menu?.sourceText ? (item.id.startsWith('yizhong-') ? '菜單與平台參考價' : '菜單及優惠說明') : '菜單資料來源說明'));
   if(item.menuURL){
-    section.append(el('p','依公開菜單整理，平台參考價與門市售價可能不同，實際供應依現場為準。','muted'));
+    section.append(el('p','節錄公開菜單，平台參考價可能含促銷，與門市售價不同。贈品不自動計入，實際供應依現場為準。','muted'));
     section.append(link('查看平台菜單 ↗',item.menuURL));
     if(item.offerSource) section.append(' ',link('飲品參考資料 ↗',item.offerSource));
     if(item.extraMenu) section.append(' ',link('同址飲品參考 ↗',item.extraMenu));
@@ -604,7 +605,10 @@ function openDetail(item) {
   facilities.append(el('h3','店家設施'),statuses);
   for (const [key,label] of Object.entries(features)) {
     const available = item.amenities[key] === true;
-    statuses.append(el('dt',label),el('dd',available ? '有' : item.amenities[key] === false ? '無' : '待確認'));
+    const scope = item.facilityEvidence[key]?.[3];
+    const suffix = scope === 'shared' ? '（共用）' : scope === 'estimated' ? '（推估）' : '';
+    const status = available ? '有' : item.amenities[key] === false ? '無' : '待確認';
+    statuses.append(el('dt',label),el('dd',status + suffix));
   }
   if(item.checkedOn){
     const details=el('details','','word-menu');
@@ -626,6 +630,8 @@ function openDetail(item) {
     title,
     ...(item.note ? [el('p',item.note)] : []),
     el('p',[item.address,distanceText(item)].filter(Boolean).join(' · ')),
+    el('p', [businessHours[item.id]?.hours?.includes('週') ? null : businessHours[item.id]?.days, businessHours[item.id]?.hours,
+      businessHours[item.id]?.closed, businessHours[item.id]?.note].filter(Boolean).join(' · ')),
     buildWordMenu(item),
     buildOrder(item,trip),
     facilities,
@@ -663,7 +669,7 @@ function openDetail(item) {
 
 function renderCards(animate = false) {
   const grid = $('cards');
-  const previous = new Map([...grid.children].map(card => [card.dataset.store,card]));
+  const previous = new Map([...grid.children].filter(card => !card.querySelector('.static-address')).map(card => [card.dataset.store,card]));
   const canAnimate = animate === true && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const oldPositions = new Map();
   if (canAnimate) {
@@ -677,7 +683,7 @@ function renderCards(animate = false) {
   const pool = restaurants.filter(item => !$('kind').value || item.kind === $('kind').value);
   const sortMode = $('sort').value;
   const matches = selectRestaurants(pool, $('query').value, selected, sortMode);
-  $('status').textContent = matches.length ? '公開店家 · ' + matches.length + ' 間' : '找不到符合條件的店家。可清除搜尋與篩選。';
+  $('status').textContent = matches.length ? '目前顯示 ' + matches.length + ' 間 · 共 ' + restaurants.length + ' 間' : '找不到符合條件的店家。可清除搜尋與篩選。';
   $('reset').hidden = matches.length !== 0;
   if (sortMode === 'location') {
     matches.sort((a,b) => (recommendedDistance(a) ?? Infinity) - (recommendedDistance(b) ?? Infinity));
@@ -718,9 +724,11 @@ function renderCards(animate = false) {
     }
     const card = el('article','','card');
     card.dataset.store = item.id;
+    card.id = 'shop-'+shopNumbers.get(item.id);
     const photo = el('img','','food');
     const fallbackPhoto = 'assets/fallback.jpg';
     const customPhoto = shopPhotos[item.id];
+    if (item.photoFit === 'contain') photo.classList.add('brand-image');
     photo.alt = customPhoto ? item.name : '';
     if (item.photo) {
       photo.referrerPolicy = 'no-referrer';
@@ -739,13 +747,14 @@ function renderCards(animate = false) {
     const body = el('div','','card-body');
     const title = el('h3',item.name);
     const known = Object.entries(item.amenities).filter(([key,value]) => key !== 'seats' && value === true)
-      .map(([key]) => features[key] + (item.facilityEvidence[key][3] === 'shared' ? '（共用）' : ''));
+      .map(([key]) => features[key] + (item.facilityEvidence[key][3] === 'shared' ? '（共用）' : item.facilityEvidence[key][3] === 'estimated' ? '（推估）' : ''));
     const detail = el('button','查看店家','outline');
     detail.setAttribute('aria-label','查看店家 ' + item.name);
     detail.addEventListener('click',() => openDetail(item));
     const seats = item.amenities.seats;
     const seatLabel = item.facilityEvidence.seats?.[3] === 'shared' ? '商場共用座位' :
       seats === true ? '有座位' : seats === false ? '無內用座位' : '座位待確認';
+    const seatSuffix = item.facilityEvidence.seats?.[3] === 'estimated' ? '（推估）' : '';
     const orderDetails = el('div','','card-purchase');
     orderDetails.append(el('strong'),el('p'));
     const schedule = businessHours[item.id];
@@ -755,7 +764,7 @@ function renderCards(animate = false) {
       el('p','營業時間：' + (schedule?.hours ?? '待確認')),
       el('p',schedule?.closed ?? '公休日待確認','hours-closed'));
     if (schedule?.note) hours.append(el('p',schedule.note,'hours-note'));
-    body.append(el('span',[item.location, item.kind].filter(Boolean).join(' · '),'eyebrow'), title, el('p',meta,'muted card-meta'),el('p',[seatLabel,...known].join(' · '),'tag'),hours,orderDetails,detail);
+    body.append(el('span',['No. '+shopNumbers.get(item.id),item.location, item.kind].filter(Boolean).join(' · '),'eyebrow'), title, el('p',meta,'muted card-meta'),el('p',[seatLabel + seatSuffix,...known].join(' · '),'tag'),hours,orderDetails,detail);
     card.append(photo,body);
     updateCardPurchase(card,item);
     return card;
@@ -810,3 +819,11 @@ $('sort').addEventListener('change',() => {
 $('kind').addEventListener('change',refreshCards);
 $('reset').addEventListener('click',() => { resetFilters(); refreshCards(); $('query').focus(); });
 initializeFilters();
+
+for (const jump of document.querySelectorAll('.jump a')) {
+  jump.addEventListener('click', () => {
+    resetFilters();
+    stopLocationRecommendation('已切換為資料原始順序，已點餐的店家仍會置頂。','default');
+    document.getElementById(jump.hash.slice(1)).scrollIntoView({block:'start'});
+  });
+}

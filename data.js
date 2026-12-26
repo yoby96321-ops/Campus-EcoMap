@@ -5370,6 +5370,2811 @@ storefrontMenus["directory-frogcoming"] = {
     ]],
   ]
 };
+// 第 51 至 100 家。每個品項的食材單位為克，用電單位為度。
+{
+  // 51. 隨主飡法式水煮專賣 台中一中店
+  restaurants.push({
+    id: "yizhong-051",
+    name: "隨主飡法式水煮專賣 台中一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區太平路19巷5弄40號",
+    phone: "0968-811-729",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://shop.ichefpos.com/store/qwzOSlIG/ordering",
+    note: "水煮餐盒可選雞腿、松阪豬、鮭魚或台灣鯛，另有蔬食選擇。",
+    walking: {"address": "臺中市北區太平路19巷5弄40號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "outMeters": 480.0, "backMeters": 480.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF19%E5%B7%B75%E5%BC%8440%E8%99%9F&query_place_id=ChIJLU3-gMI9aTQRiL2q3WoNoWE", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/tJz-72bhQcGELTYcMEDD-Q",
+    photo: "assets/shops/shop-51.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/tJz-72bhQcGELTYcMEDD-Q",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-051"] = {"days": "週一至週五、週日", "hours": "週一至週五 11:00–14:15、17:00–19:30，週日 11:00–13:30、17:00–19:30", "closed": "週六未列營業時段，請先電話確認"};
+  storefrontMenus["yizhong-051"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/tJz-72bhQcGELTYcMEDD-Q",
+    originalCount: 19, count: 19,
+    categories: [
+      ["餐盒", [
+        {"line": 1, "name": "重量級肌肉餐", "price": "231 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 190}, "kwh": 0.225},
+        {"line": 2, "name": "黑椒鹽烤嫩牛肋", "price": "187 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "辣椒": 6, "牛肉": 120}, "kwh": 0.225},
+        {"line": 3, "name": "香檸炙烤嫩雞腿", "price": "161 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 120}, "kwh": 0.225},
+        {"line": 4, "name": "炙焰檸香鮭魚菲力", "price": "206 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "魚肉": 120}, "kwh": 0.225},
+        {"line": 5, "name": "匈牙利嫩烤松阪豬", "price": "177 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 120}, "kwh": 0.225},
+        {"line": 6, "name": "香檸椒鹽台灣鯛", "price": "153 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "辣椒": 6, "魚肉": 120}, "kwh": 0.225},
+        {"line": 7, "name": "日式照燒嫩雞腿", "price": "163 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 120}, "kwh": 0.225},
+        {"line": 8, "name": "蒜香椒鹽牛五花", "price": "168 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "蔥蒜": 9, "辣椒": 6, "牛肉": 120}, "kwh": 0.225},
+        {"line": 9, "name": "岩漿起司烤嫩雞", "price": "158 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "起司": 25, "雞肉": 120}, "kwh": 0.225},
+        {"line": 10, "name": "韓式泡菜梅花豬", "price": "155 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "泡菜": 40, "豬肉": 120}, "kwh": 0.225},
+        {"line": 11, "name": "香蒜嫩雞胸", "price": "144 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "蔥蒜": 9, "雞肉": 120}, "kwh": 0.225},
+        {"line": 13, "name": "金沙炙烤嫩雞腿", "price": "176 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 120, "蛋": 25}, "kwh": 0.225},
+        {"line": 14, "name": "青花椒麻烤棒腿", "price": "170 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "辣椒": 6, "雞肉": 120}, "kwh": 0.225},
+        {"line": 15, "name": "義式茄汁嫩雞腿", "price": "162 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "番茄": 72, "雞肉": 120}, "kwh": 0.225},
+        {"line": 16, "name": "(素)田園舒活", "price": "125 元", "grams": {"乾米": 85, "蔬菜": 145, "植物油": 6, "醬料": 14, "豆腐": 90}, "kwh": 0.225},
+        {"line": 17, "name": "金沙炙烤拌菇菇", "price": "156 元", "grams": {"乾米": 85, "蔬菜": 145, "植物油": 6, "醬料": 14, "菇類": 45, "豆腐": 90, "蛋": 25}, "kwh": 0.225},
+        {"line": 18, "name": "塔香三杯雞菲力", "price": "169 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "香草": 4, "雞肉": 120}, "kwh": 0.225},
+        {"line": 19, "name": "厚切湖鹽嫩雞胸", "price": "173 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 120}, "kwh": 0.225},
+      ]],
+      ["湯品", [
+        {"line": 12, "name": "經典香菇煲雞湯", "price": "129 元", "grams": {"高湯": 350, "雞肉": 100, "菇類": 45}, "kwh": 0.26},
+      ]],
+    ]
+  };
+
+  // 52. 紅茶巴士 一中街站
+  restaurants.push({
+    id: "yizhong-052",
+    name: "紅茶巴士 一中街站",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區一中街19號",
+    phone: "0984-199-884",
+    source: "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.blackteabus.com.tw/locations/category/12",
+    note: "以紅茶為主，也有豆漿紅茶、粉角牛奶和檸檬果茶。",
+    walking: {"address": "臺中市北區一中街19號", "source": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "outMeters": 390.0, "backMeters": 390.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB%20%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9719%E8%99%9F&query_place_id=ChIJJWPUC1I9aTQR1kKA_VzkKq8", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB-black-tea-bus-%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99/YLkoOZX7XXuQnuYMjmyPkg", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB-black-tea-bus-%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99/YLkoOZX7XXuQnuYMjmyPkg",
+    photo: "assets/shops/shop-52.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB-black-tea-bus-%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99/YLkoOZX7XXuQnuYMjmyPkg",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-052"] = {"days": "週一至週日", "hours": "週一至週四 11:30–22:00，週五 11:30–22:30，週六 12:00–23:00，週日 12:00–22:30", "closed": "無公休"};
+  storefrontMenus["yizhong-052"] = {
+    source: "https://www.ubereats.com/tw/store/%E7%B4%85%E8%8C%B6%E5%B7%B4%E5%A3%AB-black-tea-bus-%E4%B8%80%E4%B8%AD%E8%A1%97%E7%AB%99/YLkoOZX7XXuQnuYMjmyPkg",
+    originalCount: 34, count: 34,
+    categories: [
+      ["調味茶飲", [
+        {"line": 1, "name": "阿嬤豆漿紅茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "豆漿": 210, "冰水": 312}, "kwh": 0.043},
+        {"line": 3, "name": "甘蔗青茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "果汁": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 6, "name": "冰淇淋伯爵茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "牛奶冰淇淋": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 9, "name": "黑糖粉角奶綠", "price": "65 元", "grams": {"糖": 12, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "糖漿": 32, "冰水": 395}, "kwh": 0.074},
+        {"line": 11, "name": "金萱雙Q", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "珍珠粉角": 70, "果凍配料": 60, "冰水": 392}, "kwh": 0.043},
+        {"line": 12, "name": "養樂多綠", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "發酵乳飲": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 14, "name": "冰淇淋復刻紅茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "牛奶冰淇淋": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 17, "name": "招牌巴士奶茶", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+        {"line": 19, "name": "豪華巴士奶茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+        {"line": 23, "name": "黃金麥茶", "price": "40 元", "grams": {"糖": 21, "乾茶葉": 7, "穀物": 12, "冰水": 510}, "kwh": 0.043},
+        {"line": 34, "name": "珍珠奶茶", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.074},
+      ]],
+      ["茶飲", [
+        {"line": 2, "name": "胭脂紅茶", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 21, "name": "招牌巴士紅茶", "price": "40 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 22, "name": "復刻古早味紅茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 24, "name": "茉香綠茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 25, "name": "英式伯爵紅茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 26, "name": "高山金萱青茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 27, "name": "梨山冬片青茶", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 28, "name": "原味冬瓜茶", "price": "45 元", "grams": {"糖": 12, "糖漿": 32, "冰水": 506}, "kwh": 0.043},
+      ]],
+      ["果茶與果飲", [
+        {"line": 4, "name": "爆打檸檬柳橙綠", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 147, "冰水": 375}, "kwh": 0.043},
+        {"line": 5, "name": "爆打檸檬多多", "price": "80 元", "grams": {"糖": 21, "發酵乳飲": 110, "柑橘": 52, "冰水": 367}, "kwh": 0.043},
+        {"line": 7, "name": "香橙綠茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 10, "name": "爆打檸檬紅", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 13, "name": "柚見梨山", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 15, "name": "荔枝冰綠", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 20, "name": "爆打檸檬綠", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 8, "name": "嫩仙草牛奶", "price": "65 元", "grams": {"糖": 21, "鮮奶": 260, "仙草凍": 95, "冰水": 174}, "kwh": 0.043},
+        {"line": 16, "name": "復刻紅茶那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 18, "name": "胭脂那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 29, "name": "招牌巴士那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 30, "name": "英式伯爵那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 31, "name": "粉角紅茶牛奶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 260, "珍珠粉角": 70, "冰水": 192}, "kwh": 0.074},
+        {"line": 32, "name": "冬瓜那堤", "price": "65 元", "grams": {"糖": 12, "鮮奶": 215, "糖漿": 32, "冰水": 291}, "kwh": 0.043},
+        {"line": 33, "name": "輕烏龍那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 53. 圓石 Teabar 台中一中店
+  restaurants.push({
+    id: "yizhong-053",
+    name: "圓石 Teabar 台中一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區太平路101號",
+    phone: "04-2229-0880",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.enseki.org/store",
+    note: "茉香綠茶與文山青茶搭配鮮果，可比較一般杯和 XL 瓶。",
+    walking: {"address": "臺中市北區太平路101號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "outMeters": 255.0, "backMeters": 255.0, "estimated": true, "note": "參考太平路109號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%9F%B3%20Teabar%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF101%E8%99%9F&query_place_id=ChIJr-7ouZs9aTQRAWiyLkCbKzM", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E5%9C%93%E7%9F%B3teabar-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/ySCcWhy1SealQTTuLY0llA", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%9F%B3teabar-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/ySCcWhy1SealQTTuLY0llA",
+    photo: "assets/shops/shop-53.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%9F%B3teabar-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/ySCcWhy1SealQTTuLY0llA",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-053"] = {"days": "週一、週三至週日", "hours": "11:00–22:00", "closed": "週二公休"};
+  storefrontMenus["yizhong-053"] = {
+    source: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%9F%B3teabar-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/ySCcWhy1SealQTTuLY0llA",
+    originalCount: 19, count: 19,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "柚香茉香綠", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 2, "name": "柚香茉香綠XL瓶", "price": "120 元", "grams": {"糖": 35.7, "乾茶葉": 11.9, "柑橘": 161.5, "冰水": 725.9}, "kwh": 0.073},
+        {"line": 3, "name": "柳橙綠茶", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 4, "name": "柳橙綠茶XL瓶", "price": "110 元", "grams": {"糖": 35.7, "乾茶葉": 11.9, "柑橘": 161.5, "冰水": 725.9}, "kwh": 0.073},
+        {"line": 5, "name": "鳳梨文山青果茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 6, "name": "鳳梨文山青果茶XL瓶", "price": "115 元", "grams": {"糖": 35.7, "乾茶葉": 11.9, "其他水果": 136, "冰水": 751.4}, "kwh": 0.073},
+        {"line": 7, "name": "鳳梨茉香綠果茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 8, "name": "鳳梨茉香綠果茶XL瓶", "price": "115 元", "grams": {"糖": 35.7, "乾茶葉": 11.9, "其他水果": 136, "冰水": 751.4}, "kwh": 0.073},
+        {"line": 9, "name": "檸檬水", "price": "45 元", "grams": {"糖": 21, "柑橘": 52, "冰水": 477}, "kwh": 0.043},
+        {"line": 10, "name": "檸檬水XL瓶", "price": "85 元", "grams": {"糖": 35.7, "柑橘": 88.4, "冰水": 810.9}, "kwh": 0.073},
+        {"line": 11, "name": "檸檬紅茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 12, "name": "檸檬紅茶XL瓶", "price": "100 元", "grams": {"糖": 35.7, "乾茶葉": 11.9, "柑橘": 88.4, "冰水": 799}, "kwh": 0.073},
+        {"line": 13, "name": "檸檬冬瓜", "price": "55 元", "grams": {"糖": 12, "糖漿": 32, "柑橘": 52, "冰水": 454}, "kwh": 0.043},
+        {"line": 14, "name": "檸檬冬瓜XL瓶", "price": "105 元", "grams": {"糖": 20.4, "糖漿": 54.4, "柑橘": 88.4, "冰水": 771.8}, "kwh": 0.073},
+        {"line": 15, "name": "蜂狂愛檸", "price": "60 元", "grams": {"糖": 12, "蜂蜜": 25, "柑橘": 52, "冰水": 461}, "kwh": 0.043},
+        {"line": 16, "name": "蜂狂愛檸XL瓶", "price": "110 元", "grams": {"糖": 20.4, "蜂蜜": 42.5, "柑橘": 88.4, "冰水": 783.7}, "kwh": 0.073},
+        {"line": 17, "name": "蜜戀檸冬", "price": "60 元", "grams": {"糖": 12, "蜂蜜": 25, "柑橘": 52, "冰水": 461}, "kwh": 0.043},
+        {"line": 18, "name": "蜜戀檸冬XL瓶", "price": "110 元", "grams": {"糖": 20.4, "蜂蜜": 42.5, "柑橘": 88.4, "冰水": 783.7}, "kwh": 0.073},
+        {"line": 19, "name": "蜜戀檸檬綠", "price": "60 元", "grams": {"糖": 12, "乾茶葉": 7, "蜂蜜": 25, "柑橘": 52, "冰水": 454}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 54. 拾汣茶屋 台中一中店
+  restaurants.push({
+    id: "yizhong-054",
+    name: "拾汣茶屋 台中一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區一中街96號1樓11、12櫃（愛廣場）",
+    phone: "04-2229-0072",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9311%E3%80%8112%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJqdILvZQ9aTQRBrR4aKthQ30",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.19teahouse.com/works/detail/Store12",
+    note: "愛廣場一樓的茶飲櫃，供應靜岡抹茶、岩韻烏龍和水果茶。",
+    walking: {"address": "臺中市北區一中街96號1樓11、12櫃（愛廣場）", "source": "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9311%E3%80%8112%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJqdILvZQ9aTQRBrR4aKthQ30", "outMeters": 126.3, "backMeters": 126.3, "estimated": true, "note": "沿用同址商場的路程與參考點，不含櫃位間或樓層移動。", "point": [24.1493425, 120.6852026], "pointSource": "專案同址商場參考點"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9311%E3%80%8112%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJqdILvZQ9aTQRBrR4aKthQ30", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9311%E3%80%8112%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJqdILvZQ9aTQRBrR4aKthQ30", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/r-Ac4oiVXICKpn2VuTxNmw", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/r-Ac4oiVXICKpn2VuTxNmw",
+    photo: "assets/shops/shop-54.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/r-Ac4oiVXICKpn2VuTxNmw",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-054"] = {"days": "週一至週日", "hours": "11:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-054"] = {
+    source: "https://www.ubereats.com/tw/store/%E6%8B%BE%E6%B1%A3%E8%8C%B6%E5%B1%8B-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/r-Ac4oiVXICKpn2VuTxNmw",
+    originalCount: 20, count: 20,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "蜜桃桂花烏", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 4, "name": "迎二十．橙光", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 170, "冰水": 352}, "kwh": 0.043},
+        {"line": 5, "name": "梅露青", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 8, "name": "綠茶凍梅露", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "果凍配料": 60, "其他水果": 80, "冰水": 382}, "kwh": 0.043},
+        {"line": 9, "name": "青梅翠綠", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 12, "name": "覓蜜檸檬蘆薈", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "果凍配料": 60, "柑橘": 52, "冰水": 410}, "kwh": 0.043},
+        {"line": 13, "name": "百香翠綠", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 14, "name": "檸檬黑糖粉粿", "price": "75 元", "grams": {"糖": 12, "乾茶葉": 7, "珍珠粉角": 70, "糖漿": 32, "柑橘": 52, "冰水": 377}, "kwh": 0.074},
+        {"line": 15, "name": "靜岡抹茶香檸", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 18, "name": "柳橙岩韻烏", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 2, "name": "靜岡抹茶生乳", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 10, "name": "抹茶玄米蕎麥拿鐵", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "穀物": 12, "冰水": 295}, "kwh": 0.043},
+        {"line": 20, "name": "岩韻鮮奶烏", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+      ["調味茶飲", [
+        {"line": 3, "name": "靜岡抹茶厚奶", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+        {"line": 6, "name": "甘蔗青茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "果汁": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 7, "name": "養樂多綠茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "發酵乳飲": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 19, "name": "岩韻厚奶烏", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+      ]],
+      ["茶飲", [
+        {"line": 11, "name": "覓蜜紅茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 16, "name": "靜岡一番抹茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 17, "name": "岩韻烏龍", "price": "35 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 55. 云居雞白湯製麵所 一中店
+  restaurants.push({
+    id: "yizhong-055",
+    name: "云居雞白湯製麵所 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段148之3號",
+    phone: "0910-343-662",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ramenradar.tw/shop/tc-x7oris",
+    note: "傍晚開始供應雞白湯拉麵，有蒜味、味噌、松露和青花椒等湯頭。",
+    walking: {"address": "臺中市北區三民路三段148之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8", "outMeters": 245.0, "backMeters": 245.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E8%A3%BD%E9%BA%B5%E6%89%80%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5148%E4%B9%8B3%E8%99%9F&query_place_id=ChIJU_twhyU9aTQRLG1mU9hQBi8", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E6%8B%89%E9%BA%B5/BNqTv0NOUTKbPfWMAvzduQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E6%8B%89%E9%BA%B5/BNqTv0NOUTKbPfWMAvzduQ",
+    photo: "assets/shops/shop-55.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E6%8B%89%E9%BA%B5/BNqTv0NOUTKbPfWMAvzduQ",
+  });
+  businessHours["yizhong-055"] = {"days": "週二至週日", "hours": "週二至週六 17:00–23:00，週日 17:00–22:00", "closed": "週一公休"};
+  storefrontMenus["yizhong-055"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E4%BA%91%E5%B1%85%E9%9B%9E%E7%99%BD%E6%B9%AF%E6%8B%89%E9%BA%B5/BNqTv0NOUTKbPfWMAvzduQ",
+    originalCount: 8, count: 8,
+    categories: [
+      ["雞白湯拉麵", [
+        {"line": 1, "name": "醇濃雞白湯拉麵", "price": "220 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 15}, "kwh": 0.31},
+        {"line": 2, "name": "辛味雞白湯拉麵", "price": "230 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 15, "辣椒": 6}, "kwh": 0.31},
+        {"line": 3, "name": "蒜味雞白湯拉麵", "price": "230 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 15, "蔥蒜": 9}, "kwh": 0.31},
+        {"line": 4, "name": "松露雞白湯拉麵", "price": "260 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 15, "菇類": 45}, "kwh": 0.31},
+        {"line": 5, "name": "味噌雞白湯拉麵", "price": "230 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 33}, "kwh": 0.31},
+        {"line": 6, "name": "赤味噌雞白湯拉麵", "price": "240 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 33}, "kwh": 0.31},
+        {"line": 7, "name": "青花椒雞白湯拉麵", "price": "230 元", "grams": {"鮮麵": 165, "高湯": 380, "雞肉": 90, "蛋": 28, "蔬菜": 40, "植物油": 10, "醬料": 15, "辣椒": 6}, "kwh": 0.31},
+      ]],
+      ["飲料", [
+        {"line": 8, "name": "可樂", "price": "30 元", "grams": {"汽水": 330}, "kwh": 0.018},
+      ]],
+    ]
+  };
+
+  // 56. 麵小姐 Pasta 一中店
+  restaurants.push({
+    id: "yizhong-056",
+    name: "麵小姐 Pasta 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區一中街96號1樓18櫃（愛廣場）",
+    phone: "0979-993-519",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B0%8F%E5%A7%90%20Pasta%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9318%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJ2cBN7Wg9aTQR2tIDwO1TXc0",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/5acaf0fa226139053b70acc3-%E9%BA%B5%E5%B0%8F%E5%A7%90-%E4%B8%80%E4%B8%AD%E5%BA%97",
+    note: "義大利麵可選青醬、白醬、紅醬或橘醬，另有焗烤和蔬食口味。",
+    walking: {"address": "臺中市北區一中街96號1樓18櫃（愛廣場）", "source": "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B0%8F%E5%A7%90%20Pasta%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9318%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJ2cBN7Wg9aTQR2tIDwO1TXc0", "outMeters": 126.3, "backMeters": 126.3, "estimated": true, "note": "沿用同址商場的路程與參考點，不含櫃位間或樓層移動。", "point": [24.1493425, 120.6852026], "pointSource": "專案同址商場參考點"},
+    amenities: {"seats": true, "air": true, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B0%8F%E5%A7%90%20Pasta%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9318%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJ2cBN7Wg9aTQR2tIDwO1TXc0", "以愛廣場美食區共用座位估算，依商場開放情況而定。", "shared"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B0%8F%E5%A7%90%20Pasta%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9318%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJ2cBN7Wg9aTQR2tIDwO1TXc0", "以美食區共用空調推估。", "shared"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%BA%B5%E5%B0%8F%E5%A7%90pasta-%E4%B8%80%E4%B8%AD%E5%BA%97/fhGyYp2UTq-T35woKacowg",
+    photo: "assets/shops/shop-56.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%BA%B5%E5%B0%8F%E5%A7%90pasta-%E4%B8%80%E4%B8%AD%E5%BA%97/fhGyYp2UTq-T35woKacowg",
+  });
+  businessHours["yizhong-056"] = {"days": "週一至週日", "hours": "11:00–20:00", "closed": "無公休"};
+  storefrontMenus["yizhong-056"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%BA%B5%E5%B0%8F%E5%A7%90pasta-%E4%B8%80%E4%B8%AD%E5%BA%97/fhGyYp2UTq-T35woKacowg",
+    originalCount: 17, count: 17,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "特調橘醬德腸加焗烤", "price": "175 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105, "起司": 48, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.355},
+        {"line": 2, "name": "羅勒青醬雞肉", "price": "160 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "香草": 14, "雞肉": 105, "堅果": 10}, "kwh": 0.24},
+        {"line": 3, "name": "羅勒青醬蛤蠣", "price": "160 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "香草": 14, "貝類": 105, "堅果": 10}, "kwh": 0.24},
+        {"line": 4, "name": "特調橘醬海鮮", "price": "170 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 5, "name": "蒜香清炒嫩煎里肌義大利麵", "price": "155 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "豬肉": 105}, "kwh": 0.24},
+        {"line": 6, "name": "奶濃白醬嫩煎里肌", "price": "155 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 7, "name": "奶濃白醬培根", "price": "135 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 8, "name": "蕃茄紅醬雞肉", "price": "145 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "雞肉": 105}, "kwh": 0.24},
+        {"line": 9, "name": "蘑菇肉醬牛肉", "price": "155 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "牛肉": 105}, "kwh": 0.24},
+        {"line": 10, "name": "蕃茄紅醬海鮮", "price": "160 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "綜合海鮮": 105}, "kwh": 0.24},
+        {"line": 11, "name": "蕃茄紅醬杏鮑菇", "price": "125 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "菇類": 45, "番茄": 72}, "kwh": 0.24},
+        {"line": 12, "name": "蕃茄紅醬時蔬", "price": "125 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "番茄": 72}, "kwh": 0.24},
+        {"line": 13, "name": "蕃茄紅醬德腸", "price": "130 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 14, "name": "蕃茄紅醬培根", "price": "125 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 15, "name": "奶濃白醬杏鮑菇", "price": "135 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "菇類": 45, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 16, "name": "奶濃白醬時蔬", "price": "135 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 17, "name": "奶濃白醬德腸", "price": "140 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+      ]],
+    ]
+  };
+
+  // 57. 派克脆皮雞排 一中店
+  restaurants.push({
+    id: "yizhong-057",
+    name: "派克脆皮雞排 一中店",
+    kind: "炸物",
+    location: "一中商圈",
+    address: "臺中市北區一中街217號",
+    phone: "04-2223-4583",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A",
+    note: "脆皮雞排可搭配飲品或點心，也有鮮魷、柳葉魚和蔬菜炸物。",
+    walking: {"address": "臺中市北區一中街217號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "outMeters": 505.0, "backMeters": 505.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97217%E8%99%9F&query_place_id=ChIJM7GOfHI9aTQRIZXVlxpYO7o", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A",
+    photo: "assets/shops/shop-57.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-057"] = {"days": "週一至週日", "hours": "14:30–23:00", "closed": "無公休"};
+  storefrontMenus["yizhong-057"] = {
+    source: "https://www.ubereats.com/tw/store/%E6%B4%BE%E5%85%8B%E8%84%86%E7%9A%AE%E9%9B%9E%E6%8E%92-%E4%B8%80%E4%B8%AD%E5%BA%97/ZpiJl8eqTe6vaglwKGyz2A",
+    originalCount: 13, count: 13,
+    categories: [
+      ["炸物", [
+        {"line": 1, "name": "脆皮甜不辣", "price": "50 元", "grams": {"魚漿製品": 110, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.164},
+        {"line": 4, "name": "酥炸芋頭餅", "price": "50 元", "grams": {"芋頭": 80, "餅乾": 24, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.16},
+        {"line": 5, "name": "脆皮金針菇", "price": "50 元", "grams": {"菇類": 120, "澱粉": 13, "植物油": 14, "香料": 2}, "kwh": 0.171},
+        {"line": 6, "name": "脆皮茄子", "price": "50 元", "grams": {"蔬菜": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.179},
+        {"line": 7, "name": "脆皮鮮魷", "price": "120 元", "grams": {"魷魚章魚": 110, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.164},
+        {"line": 8, "name": "爆蛋柳葉魚", "price": "70 元", "grams": {"魚肉": 110, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.164},
+        {"line": 11, "name": "脆皮雞排", "price": "130 元", "grams": {"雞肉": 185, "澱粉": 20, "植物油": 22, "香料": 2}, "kwh": 0.218},
+        {"line": 12, "name": "脆皮雞翅", "price": "60 元", "grams": {"雞肉": 110, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.164},
+        {"line": 13, "name": "脆皮青椒", "price": "50 元", "grams": {"蔬菜": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.179},
+      ]],
+      ["套餐", [
+        {"line": 2, "name": "雪碧雞塊套餐", "price": "182 元", "grams": {"雞肉": 110, "汽水": 330, "魚漿製品": 100, "澱粉": 23, "植物油": 25, "香料": 2}, "kwh": 0.236},
+        {"line": 3, "name": "可樂雞塊套餐", "price": "182 元", "grams": {"雞肉": 110, "汽水": 330, "魚漿製品": 100, "澱粉": 23, "植物油": 25, "香料": 2}, "kwh": 0.236},
+        {"line": 9, "name": "止渴解餓(雞排)", "price": "155 元", "grams": {"雞肉": 185, "汽水": 330, "澱粉": 20, "植物油": 22, "香料": 2}, "kwh": 0.218},
+        {"line": 10, "name": "6號。雞排點心配", "price": "175 元", "grams": {"雞肉": 185, "魚漿製品": 100, "澱粉": 31, "植物油": 34, "香料": 2}, "kwh": 0.29},
+      ]],
+    ]
+  };
+
+  // 58. 忠武海苔韓式飯捲
+  restaurants.push({
+    id: "yizhong-058",
+    name: "忠武海苔韓式飯捲",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區育才街6巷15號",
+    phone: "0989-796-483",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://tw.openrice.com/zh/taichung/r-%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%A3%AF%E6%8D%B2%E4%BE%BF%E7%95%B6-north-district-korean-sushi-sashimi-r443863",
+    note: "海苔飯捲之外，還可選韓式烤肉定食、辛拉麵及部隊鍋。",
+    walking: {"address": "臺中市北區育才街6巷15號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "outMeters": 155.0, "backMeters": 155.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B715%E8%99%9F&query_place_id=ChIJ68_nk2g9aTQRRfUIt1Fukes", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2/mwOcePLBWxmYp9PntJYjVQ",
+    photo: "assets/shops/shop-58.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2/mwOcePLBWxmYp9PntJYjVQ",
+  });
+  businessHours["yizhong-058"] = {"days": "週一至週四、週六、週日", "hours": "11:00–21:00", "closed": "週五公休"};
+  storefrontMenus["yizhong-058"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%BF%A0%E6%AD%A6%E6%B5%B7%E8%8B%94%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2/mwOcePLBWxmYp9PntJYjVQ",
+    originalCount: 18, count: 18,
+    categories: [
+      ["韓式料理", [
+        {"line": 1, "name": "飯捲套餐", "price": "140 元", "grams": {"乾米": 75, "蔬菜": 65, "蛋": 24, "海苔": 5, "醬料": 14, "豬肉": 24}, "kwh": 0.18},
+        {"line": 2, "name": "韓式烤肉定食", "price": "230 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 100}, "kwh": 0.18},
+        {"line": 3, "name": "韓式泡菜豬肉定食", "price": "230 元", "grams": {"泡菜": 40, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 100}, "kwh": 0.18},
+        {"line": 5, "name": "美式茄汁牛肉定食", "price": "270 元", "grams": {"番茄": 72, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 100}, "kwh": 0.18},
+        {"line": 6, "name": "辛拉麵綜合(豬肉.年糕.青菜.海苔)", "price": "190 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "年糕": 120, "魚漿製品": 55, "豬肉": 105}, "kwh": 0.18},
+        {"line": 7, "name": "辛拉麵海陸(豬肉,蛤蜊,蝦子,魷魚,青菜)", "price": "200 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "豬肉": 26, "貝類": 26, "蝦仁": 26, "魷魚章魚": 26}, "kwh": 0.18},
+        {"line": 8, "name": "辛拉麵牛肉", "price": "230 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "牛肉": 105}, "kwh": 0.18},
+        {"line": 9, "name": "海鮮拉麵(魷魚,蝦子,蛤蜊,豆腐,黑輪,青菜)", "price": "190 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "魚漿製品": 55, "豆腐": 55, "貝類": 26, "蝦仁": 26, "魷魚章魚": 26, "綜合海鮮": 26}, "kwh": 0.18},
+        {"line": 10, "name": "味噌拉麵(蛤蜊,豬肉,黑輪,豆腐,青菜)", "price": "190 元", "grams": {"醬料": 43, "高湯": 320, "蔬菜": 65, "油炸麵": 95, "魚漿製品": 55, "豆腐": 55, "豬肉": 52, "貝類": 52}, "kwh": 0.18},
+        {"line": 11, "name": "香酥雞排飯", "price": "170 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 100, "澱粉": 11, "香料": 2}, "kwh": 0.18},
+        {"line": 12, "name": "美式午餐肉定食", "price": "185 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "加工豬肉": 100}, "kwh": 0.18},
+        {"line": 14, "name": "韓式鯖魚定食", "price": "185 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "魚肉": 100}, "kwh": 0.18},
+        {"line": 15, "name": "琥珀蛋定食", "price": "180 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "蛋": 55}, "kwh": 0.18},
+        {"line": 18, "name": "炒年糕加王子麵（辣）", "price": "160 元", "grams": {"辣椒": 6, "高湯": 100, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "年糕": 120, "魚漿製品": 55}, "kwh": 0.18},
+      ]],
+      ["鍋物與湯品", [
+        {"line": 4, "name": "部隊鍋", "price": "220 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "加工豬肉": 75, "油炸麵": 80}, "kwh": 0.28},
+        {"line": 13, "name": "辣鯖魚湯定食", "price": "185 元", "grams": {"辣椒": 6, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "魚肉": 100, "高湯": 275}, "kwh": 0.28},
+        {"line": 16, "name": "年糕湯", "price": "180 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "年糕": 120, "魚漿製品": 55}, "kwh": 0.28},
+        {"line": 17, "name": "泡菜鍋", "price": "195 元", "grams": {"泡菜": 40, "高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 60}, "kwh": 0.28},
+      ]],
+    ]
+  };
+
+  // 59. 九丰炸物專賣 職人厚切 一中店
+  restaurants.push({
+    id: "yizhong-059",
+    name: "九丰炸物專賣 職人厚切 一中店",
+    kind: "炸物",
+    location: "一中商圈",
+    address: "臺中市北區一中街90號",
+    phone: "0910-312-367",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.foodpanda.com.tw/restaurant/a1c1/jiu-feng-zha-wu-zhuan-mai-zhi-ren-hou-qie-zhong-dian",
+    note: "主打厚切雞排與青花椒口味，配餐有杏鮑菇、甜不辣和脆薯。",
+    walking: {"address": "臺中市北區一中街90號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "outMeters": 132.0, "backMeters": 132.0, "estimated": true, "note": "參考一中街86號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3%20%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9790%E8%99%9F&query_place_id=ChIJ6x9hMCU9aTQR-MOzjJKdMrQ", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3-%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87-%E4%B8%80%E4%B8%AD%E5%BA%97/64fEQ55cVoSGFygWkvnTyg",
+    photo: "assets/shops/shop-59.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3-%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87-%E4%B8%80%E4%B8%AD%E5%BA%97/64fEQ55cVoSGFygWkvnTyg",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-059"] = {"days": "週一至週日", "hours": "13:30–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-059"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B9%9D%E4%B8%B0%E7%82%B8%E7%89%A9%E5%B0%88%E8%B3%A3-%E8%81%B7%E4%BA%BA%E5%8E%9A%E5%88%87-%E4%B8%80%E4%B8%AD%E5%BA%97/64fEQ55cVoSGFygWkvnTyg",
+    originalCount: 5, count: 5,
+    categories: [
+      ["炸物", [
+        {"line": 1, "name": "厚切雞排", "price": "125 元", "grams": {"雞肉": 185, "澱粉": 20, "植物油": 22, "香料": 2}, "kwh": 0.218},
+        {"line": 2, "name": "鹽酥杏鮑菇", "price": "95 元", "grams": {"菇類": 120, "澱粉": 13, "植物油": 14, "香料": 2}, "kwh": 0.171},
+        {"line": 3, "name": "青花椒厚切雞排", "price": "125 元", "grams": {"雞肉": 185, "辣椒": 4, "澱粉": 21, "植物油": 23, "香料": 2}, "kwh": 0.221},
+        {"line": 4, "name": "經典脆薯", "price": "65 元", "grams": {"馬鈴薯": 135, "澱粉": 15, "植物油": 16, "香料": 2}, "kwh": 0.182},
+        {"line": 5, "name": "懷舊甜不辣", "price": "65 元", "grams": {"魚漿製品": 110, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.164},
+      ]],
+    ]
+  };
+
+  // 60. 顏太煮奶茶 台中一中總店
+  restaurants.push({
+    id: "yizhong-060",
+    name: "顏太煮奶茶 台中一中總店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區一中街25之6號",
+    phone: "04-2229-8866",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/634d5860658aba09eea16030-%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97",
+    note: "可選濃韻厚乳、焙茶和果香烏龍，另有咖啡牛乳與蕎麥拿鐵。",
+    walking: {"address": "臺中市北區一中街25之6號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "outMeters": 350.0, "backMeters": 350.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E4%B9%8B6%E8%99%9F&query_place_id=ChIJD9eB5oA9aTQRl-Gu-p8ImF0", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/oTAGZsyGW3aC7g5o79Catg", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/oTAGZsyGW3aC7g5o79Catg",
+    photo: "assets/shops/shop-60.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/oTAGZsyGW3aC7g5o79Catg",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-060"] = {"days": "週一至週日", "hours": "週一至週四 10:30–21:00，週五 10:30–22:00，週六、週日 11:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-060"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%A1%8F%E5%A4%AA%E7%85%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/oTAGZsyGW3aC7g5o79Catg",
+    originalCount: 17, count: 17,
+    categories: [
+      ["鮮乳飲品", [
+        {"line": 1, "name": "極致濃韻太煮厚乳", "price": "89 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 260, "冰水": 262}, "kwh": 0.043},
+        {"line": 4, "name": "茉花韻綠輕乳", "price": "99 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 5, "name": "山嵐咖啡牛乳", "price": "85 元", "grams": {"糖": 21, "咖啡豆": 15, "鮮奶": 215, "冰水": 299}, "kwh": 0.074},
+        {"line": 7, "name": "蜜香韻紅輕乳", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 10, "name": "三盛濃韻厚乳", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 260, "冰水": 262}, "kwh": 0.043},
+        {"line": 11, "name": "日和蕎麥拿鐵(無咖啡因)", "price": "75 元", "grams": {"糖": 21, "咖啡豆": 15, "鮮奶": 215, "穀物": 12, "冰水": 287}, "kwh": 0.074},
+        {"line": 12, "name": "茶嶼粉條拿鐵", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "珍珠粉角": 70, "冰水": 237}, "kwh": 0.043},
+        {"line": 13, "name": "經典錫蘭拿鐵", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 15, "name": "茶嶼粉條厚乳", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 260, "珍珠粉角": 70, "冰水": 192}, "kwh": 0.043},
+        {"line": 17, "name": "糖潤薑汁厚乳熱飲(無咖啡因)", "price": "75 元", "grams": {"糖": 21, "咖啡豆": 15, "鮮奶": 260, "根菜": 12, "冰水": 242}, "kwh": 0.074},
+      ]],
+      ["果茶與果飲", [
+        {"line": 2, "name": "巨峰葡萄冰茶", "price": "99 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 3, "name": "麝香葡萄烏龍", "price": "99 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 6, "name": "水梨春茶", "price": "79 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 8, "name": "蜜香白桃焙紅", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 9, "name": "高山白桃焙青", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 14, "name": "水梨絲絨奶蓋春烏龍", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "其他水果": 80, "冰水": 382}, "kwh": 0.043},
+        {"line": 16, "name": "柳橙春烏龍", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 61. 甜過初戀
+  restaurants.push({
+    id: "yizhong-061",
+    name: "甜過初戀",
+    kind: "甜點",
+    location: "一中商圈",
+    address: "臺中市北區一中街235號旁（益民商圈入口）",
+    phone: "0925-780-619",
+    source: "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ",
+    note: "以當季水果製作糖葫蘆、鮮果杯和水果牛奶，品種依當日供貨調整。",
+    walking: {"address": "臺中市北區一中街235號旁（益民商圈入口）", "source": "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "outMeters": 545.0, "backMeters": 545.0, "estimated": true, "note": "參考一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97235%E8%99%9F%E6%97%81%EF%BC%88%E7%9B%8A%E6%B0%91%E5%95%86%E5%9C%88%E5%85%A5%E5%8F%A3%EF%BC%89&query_place_id=ChIJsTl70uU9aTQRzmqu8riChnU", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ",
+    photo: "assets/shops/shop-61.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-061"] = {"days": "週一至週日", "hours": "週一至週四 18:50–翌日00:30，週五 18:50–翌日01:00，週六 16:00–翌日01:00，週日 15:30–翌日00:30", "closed": "無公休"};
+  storefrontMenus["yizhong-061"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E7%94%9C%E9%81%8E%E5%88%9D%E6%88%80/OZrAc64hVdqrSwdsm7uRkQ",
+    originalCount: 7, count: 7,
+    categories: [
+      ["水果與糖葫蘆", [
+        {"line": 1, "name": "大湖草莓（中大果）", "price": "240 元", "grams": {"莓果": 220}, "kwh": 0.035},
+        {"line": 3, "name": "糖葫蘆・紐西蘭蘋果（切塊）", "price": "120 元", "grams": {"蘋果": 130, "糖": 45}, "kwh": 0.06},
+        {"line": 5, "name": "糖葫蘆・三拼（小番茄.砂糖橘.無籽葡萄）", "price": "240 元", "grams": {"柑橘": 55, "番茄": 55, "其他水果": 55, "糖": 45}, "kwh": 0.06},
+        {"line": 7, "name": "糖葫蘆・加州櫻桃", "price": "90 元", "grams": {"莓果": 130, "糖": 45}, "kwh": 0.06},
+      ]],
+      ["鮮果牛奶", [
+        {"line": 2, "name": "美濃木瓜牛奶", "price": "95 元", "grams": {"其他水果": 130, "鮮奶": 260, "糖": 15, "冰水": 100}, "kwh": 0.035},
+        {"line": 4, "name": "南投香蕉牛奶", "price": "95 元", "grams": {"香蕉": 130, "鮮奶": 260, "糖": 15, "冰水": 100}, "kwh": 0.035},
+        {"line": 6, "name": "酪梨牛奶", "price": "110 元", "grams": {"其他水果": 130, "鮮奶": 260, "糖": 15, "冰水": 100}, "kwh": 0.035},
+      ]],
+    ]
+  };
+
+  // 62. 双利冰饌雪花冰 台中一中店
+  restaurants.push({
+    id: "yizhong-062",
+    name: "双利冰饌雪花冰 台中一中店",
+    kind: "冰品",
+    location: "一中商圈",
+    address: "臺中市北區一中街35號",
+    phone: "0981-778-550",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9735%E8%99%9F&query_place_id=ChIJSzWECg49aTQRSaJi0gRKzaY",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/68e9ce85eb74c43f7d390621-%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C",
+    note: "販售水果雪花冰與手作冰棒，也能選布丁、珍珠和抹茶口味。",
+    walking: {"address": "臺中市北區一中街35號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9735%E8%99%9F&query_place_id=ChIJSzWECg49aTQRSaJi0gRKzaY", "outMeters": 275.0, "backMeters": 275.0, "estimated": true, "note": "參考一中街35號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": null, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [null, null, "未查到此分店的明確資料。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/sZwFMXKBX6W2DW3lPiIadw",
+    photo: "assets/shops/shop-62.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/sZwFMXKBX6W2DW3lPiIadw",
+  });
+  businessHours["yizhong-062"] = {"days": "週一至週日", "hours": "13:00–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-062"] = {
+    source: "https://www.ubereats.com/tw/store/%E5%8F%8C%E5%88%A9%E5%86%B0%E9%A5%8C%E9%9B%AA%E8%8A%B1%E5%86%B0-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/sZwFMXKBX6W2DW3lPiIadw",
+    originalCount: 15, count: 15,
+    categories: [
+      ["雪花冰", [
+        {"line": 1, "name": "草莓朵朵", "price": "200 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "莓果": 100}, "kwh": 0.14},
+        {"line": 2, "name": "哈密瓜瓜呦", "price": "170 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "其他水果": 120}, "kwh": 0.14},
+        {"line": 3, "name": "西瓜開無雙雪花冰", "price": "140 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "其他水果": 120}, "kwh": 0.14},
+        {"line": 4, "name": "巧克 OREO 雪花冰", "price": "120 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "巧克力": 25, "餅乾": 30}, "kwh": 0.14},
+        {"line": 5, "name": "泰泰的泰奶雪花冰", "price": "120 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "乾茶葉": 7, "煉乳": 25}, "kwh": 0.14},
+        {"line": 6, "name": "草莓布丁", "price": "210 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "莓果": 100, "布丁": 90}, "kwh": 0.14},
+        {"line": 7, "name": "綠葡萄布丁", "price": "180 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "其他水果": 120, "布丁": 90}, "kwh": 0.14},
+        {"line": 8, "name": "肉麻一下雪花冰", "price": "120 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "芝麻": 25}, "kwh": 0.14},
+        {"line": 9, "name": "哈密瓜布丁", "price": "180 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "其他水果": 120, "布丁": 90}, "kwh": 0.14},
+        {"line": 10, "name": "綠葡萄珍珠", "price": "170 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "其他水果": 120, "珍珠粉角": 60}, "kwh": 0.14},
+        {"line": 11, "name": "提拉米蘇雪花冰", "price": "140 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "巧克力": 25, "餅乾": 30}, "kwh": 0.14},
+        {"line": 12, "name": "抹茶富士山雪花冰", "price": "120 元", "grams": {"鮮奶": 165, "糖": 32, "冰水": 110, "乾茶葉": 7, "煉乳": 25}, "kwh": 0.14},
+      ]],
+      ["冰棒", [
+        {"line": 13, "name": "芒果的人生 冰棒", "price": "75 元", "grams": {"鮮奶": 56.1, "糖": 10.9, "冰水": 37.4, "其他水果": 40.8}, "kwh": 0.048},
+        {"line": 14, "name": "泰式奶茶冰棒", "price": "75 元", "grams": {"鮮奶": 56.1, "糖": 10.9, "冰水": 37.4, "乾茶葉": 2.4, "煉乳": 8.5}, "kwh": 0.048},
+        {"line": 15, "name": "香蕉牛奶冰棒", "price": "75 元", "grams": {"鮮奶": 56.1, "糖": 10.9, "冰水": 37.4, "香蕉": 28.9}, "kwh": 0.048},
+      ]],
+    ]
+  };
+
+  // 63. 三蔡一湯 石頭火鍋
+  restaurants.push({
+    id: "yizhong-063",
+    name: "三蔡一湯 石頭火鍋",
+    kind: "鍋物",
+    location: "一中商圈",
+    address: "臺中市北區一中街131號",
+    phone: "04-2226-1131",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.tripadvisor.com.hk/Restaurant_Review-g13806775-d19453191-Reviews-San_Tsai_Hot_Pot_Shop-North_District_Taichung.html",
+    note: "石頭火鍋有肉品、海鮮、鮮菇與雞腿雙拼等選擇。",
+    walking: {"address": "臺中市北區一中街131號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "outMeters": 290.0, "backMeters": 290.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF%20%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97131%E8%99%9F", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF-%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B/TYlKEeyVW7KvFbNNpUx_yw",
+    photo: "assets/shops/shop-63.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF-%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B/TYlKEeyVW7KvFbNNpUx_yw",
+  });
+  businessHours["yizhong-063"] = {"days": "週一至週日", "hours": "週一至週五 16:00–22:00，週六、週日 11:30–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-063"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%89%E8%94%A1%E4%B8%80%E6%B9%AF-%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B/TYlKEeyVW7KvFbNNpUx_yw",
+    originalCount: 18, count: 18,
+    categories: [
+      ["鍋物", [
+        {"line": 1, "name": "小資獨享豬肉鍋", "price": "199 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.425},
+        {"line": 2, "name": "小羔羊肉鍋", "price": "398 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "羊肉": 155}, "kwh": 0.425},
+        {"line": 3, "name": "去骨雞腿拼蛤蜊鍋", "price": "468 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "雞肉": 78, "貝類": 78}, "kwh": 0.425},
+        {"line": 4, "name": "嚴選三鮮盛合鍋", "price": "498 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "綜合海鮮": 155}, "kwh": 0.425},
+        {"line": 5, "name": "霜降牛肉鍋", "price": "498 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.425},
+        {"line": 6, "name": "嫩雞柳鍋", "price": "298 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "雞肉": 155}, "kwh": 0.425},
+        {"line": 7, "name": "培根豬肉鍋", "price": "398 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.425},
+        {"line": 8, "name": "雪花牛肉鍋", "price": "398 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.425},
+        {"line": 9, "name": "板腱牛肉鍋", "price": "398 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.425},
+        {"line": 10, "name": "生鮮鯛魚鍋", "price": "468 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "魚肉": 155}, "kwh": 0.425},
+        {"line": 11, "name": "深海鱸魚鍋", "price": "468 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "魚肉": 155}, "kwh": 0.425},
+        {"line": 12, "name": "特級海鮮船鍋", "price": "568 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "綜合海鮮": 155}, "kwh": 0.425},
+        {"line": 13, "name": "梅花豬肉鍋", "price": "298 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.425},
+        {"line": 14, "name": "初一十五鮮菇鍋", "price": "380 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 145, "豆腐": 120, "綜合鍋料": 70, "醬料": 24, "乾米": 58}, "kwh": 0.425},
+        {"line": 15, "name": "去骨雞腿拼鯛魚鍋", "price": "468 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "雞肉": 78, "魚肉": 78}, "kwh": 0.425},
+        {"line": 16, "name": "蛤蜊鮮蝦鍋", "price": "468 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "貝類": 78, "蝦仁": 78}, "kwh": 0.425},
+        {"line": 17, "name": "剝皮辣椒雞鍋", "price": "498 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "雞肉": 155}, "kwh": 0.425},
+        {"line": 18, "name": "祖傳花雕雞鍋", "price": "498 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "雞肉": 155}, "kwh": 0.425},
+      ]],
+    ]
+  };
+
+  // 64. 鍋湯滙 24H 台中一中店
+  restaurants.push({
+    id: "yizhong-064",
+    name: "鍋湯滙 24H 台中一中店",
+    kind: "鍋物",
+    location: "一中商圈",
+    address: "臺中市北區育才北路30號",
+    phone: "04-2226-5522",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/66a250eb927f8070e74291a9-%E9%8D%8B%E6%B9%AF%E6%BB%99-H-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD-",
+    note: "個人火鍋有梅花豬、霜降牛、味噌魚片和各式臭臭鍋。",
+    walking: {"address": "臺中市北區育才北路30號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "outMeters": 447.0, "backMeters": 447.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E6%B9%AF%E6%BB%99%2024H%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF30%E8%99%9F", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%8D%8B%E6%B9%AF%E5%8C%AF24h-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XuPUByEZVomEsgD3DfW7dQ",
+    photo: "assets/shops/shop-64.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%8D%8B%E6%B9%AF%E5%8C%AF24h-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XuPUByEZVomEsgD3DfW7dQ",
+  });
+  businessHours["yizhong-064"] = {"days": "週一至週日", "hours": "24 小時營業", "closed": "無公休"};
+  storefrontMenus["yizhong-064"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%8D%8B%E6%B9%AF%E5%8C%AF24h-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XuPUByEZVomEsgD3DfW7dQ",
+    originalCount: 13, count: 13,
+    categories: [
+      ["鍋物", [
+        {"line": 1, "name": "梅花豬肉鍋", "price": "220 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 90}, "kwh": 0.425},
+        {"line": 2, "name": "霜降牛肉鍋", "price": "260 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 90}, "kwh": 0.425},
+        {"line": 3, "name": "起司牛奶鍋", "price": "220 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "起司": 25, "豬肉": 75, "鮮奶": 130}, "kwh": 0.425},
+        {"line": 4, "name": "原味牛肉鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 90}, "kwh": 0.425},
+        {"line": 5, "name": "海鮮鍋", "price": "200 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "綜合海鮮": 90}, "kwh": 0.425},
+        {"line": 6, "name": "泡菜臭臭鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 125, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "泡菜": 40, "豬肉": 75}, "kwh": 0.425},
+        {"line": 7, "name": "鴨血臭臭鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 125, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "血製品": 100}, "kwh": 0.425},
+        {"line": 8, "name": "味噌魚片鍋", "price": "200 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 42, "乾米": 58, "魚肉": 90}, "kwh": 0.425},
+        {"line": 9, "name": "大腸臭臭鍋", "price": "200 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 125, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬內臟": 90}, "kwh": 0.425},
+        {"line": 10, "name": "原味羊肉鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "羊肉": 90}, "kwh": 0.425},
+        {"line": 11, "name": "鮮蔬蕃茄鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 100, "豆腐": 120, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "番茄": 72}, "kwh": 0.425},
+        {"line": 12, "name": "咖哩鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "咖哩醬": 62, "豬肉": 75}, "kwh": 0.425},
+        {"line": 13, "name": "原味豬肉鍋", "price": "180 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 90}, "kwh": 0.425},
+      ]],
+    ]
+  };
+
+  // 65. 築間幸福鍋物 台中一中店
+  restaurants.push({
+    id: "yizhong-065",
+    name: "築間幸福鍋物 台中一中店",
+    kind: "鍋物",
+    location: "一中商圈",
+    address: "臺中市北區育才街3號2樓",
+    phone: "04-2221-1199",
+    source: "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.jhujian.com.tw/jhujianshabu/tw/store/detail/%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD",
+    note: "內用有蔬食自助吧。平台提供煮好的個人鍋和需自行烹煮的生鮮鍋物。",
+    walking: {"address": "臺中市北區育才街3號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "outMeters": 116.0, "backMeters": 116.0, "estimated": true, "note": "參考育才街27號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E8%99%9F2%E6%A8%93&query_place_id=ChIJHSDflRA9aTQRoVbdU2vuGl4", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/0xgF_GcCQzq-vG36N7fDBA",
+    photo: "assets/shops/shop-65.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/0xgF_GcCQzq-vG36N7fDBA",
+  });
+  businessHours["yizhong-065"] = {"days": "週一至週日", "hours": "11:00–翌日03:00", "closed": "無公休"};
+  storefrontMenus["yizhong-065"] = {
+    source: "https://www.ubereats.com/tw/store/%E7%AF%89%E9%96%93%E5%B9%B8%E7%A6%8F%E9%8D%8B%E7%89%A9-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/0xgF_GcCQzq-vG36N7fDBA",
+    originalCount: 11, count: 11,
+    categories: [
+      ["鍋物", [
+        {"line": 1, "name": "熟食個人鍋・濃醇奶香鍋套餐", "price": "242 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 75, "鮮奶": 130}, "kwh": 0.425},
+        {"line": 2, "name": "熟食個人鍋・粵式胡椒豚骨鍋套餐", "price": "242 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.425},
+        {"line": 3, "name": "熟食個人鍋・川味麻辣鍋套餐", "price": "242 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "豬肉": 75}, "kwh": 0.425},
+        {"line": 11, "name": "熟食個人鍋・潮汕功夫鍋套餐", "price": "233 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 75}, "kwh": 0.425},
+      ]],
+      ["生鮮鍋物", [
+        {"line": 4, "name": "生食鍋物・美國 Prime 霜降牛肉套餐", "price": "637 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.061, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+        {"line": 5, "name": "生食鍋物・美國低脂牛肉套餐", "price": "527 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.061, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+        {"line": 6, "name": "生食鍋物・美國牛五花套餐", "price": "493 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 155}, "kwh": 0.061, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+        {"line": 7, "name": "生食鍋物・梅花豚肉套餐", "price": "476 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.061, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+        {"line": 10, "name": "生食鍋物・台灣嚴選雪花豚肉套餐", "price": "510 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 155}, "kwh": 0.061, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+      ]],
+      ["生鮮單點", [
+        {"line": 8, "name": "生食肉品單點・松坂豚肉", "price": "510 元", "grams": {"豬肉": 180}, "kwh": 0.022, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+        {"line": 9, "name": "生食肉品單點・美國低脂牛肉", "price": "510 元", "grams": {"牛肉": 180}, "kwh": 0.022, "note": "僅計備料與冷藏用電，不含消費者自行烹煮。"},
+      ]],
+    ]
+  };
+
+  // 66. 三媽臭臭鍋 一中店
+  restaurants.push({
+    id: "yizhong-066",
+    name: "三媽臭臭鍋 一中店",
+    kind: "鍋物",
+    location: "一中商圈",
+    address: "臺中市北區錦南街37號",
+    phone: "04-2225-8181",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/e46a7y3PRbWfC2F60uF1Ag",
+    note: "以大腸臭臭鍋、海鮮豆腐鍋和泡菜鍋為主，也可加點油條或鴨血。",
+    walking: {"address": "臺中市北區錦南街37號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "outMeters": 570.0, "backMeters": 570.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9737%E8%99%9F&query_place_id=ChIJyQRTTl89aTQRByEcW_f5_ME", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/e46a7y3PRbWfC2F60uF1Ag",
+    photo: "assets/shops/shop-66.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/e46a7y3PRbWfC2F60uF1Ag",
+  });
+  businessHours["yizhong-066"] = {"days": "週一至週日", "hours": "11:00–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-066"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%89%E5%AA%BD%E8%87%AD%E8%87%AD%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/e46a7y3PRbWfC2F60uF1Ag",
+    originalCount: 11, count: 11,
+    categories: [
+      ["鍋物", [
+        {"line": 1, "name": "大腸臭臭鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 125, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬內臟": 90}, "kwh": 0.425},
+        {"line": 2, "name": "海鮮豆腐鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "綜合海鮮": 90}, "kwh": 0.425},
+        {"line": 3, "name": "泡菜鍋", "price": "190 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "泡菜": 40, "豬肉": 75}, "kwh": 0.425},
+        {"line": 4, "name": "麻辣鍋", "price": "210 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "豬肉": 75}, "kwh": 0.425},
+        {"line": 5, "name": "茄紅番茄鍋", "price": "230 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "番茄": 72, "豬肉": 75}, "kwh": 0.425},
+        {"line": 6, "name": "南瓜鍋", "price": "220 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "根菜": 55, "豬肉": 75}, "kwh": 0.425},
+        {"line": 7, "name": "沙茶魚頭鍋", "price": "210 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 42, "乾米": 58, "魚肉": 90}, "kwh": 0.425},
+        {"line": 8, "name": "香茅咖哩鍋", "price": "220 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "咖哩醬": 62, "豬肉": 75}, "kwh": 0.425},
+      ]],
+      ["加點", [
+        {"line": 9, "name": "老油條", "price": "35 元", "grams": {"油條": 65}, "kwh": 0.05},
+        {"line": 10, "name": "滷鴨血", "price": "55 元", "grams": {"血製品": 125}, "kwh": 0.05},
+        {"line": 11, "name": "泡麵", "price": "30 元", "grams": {"油炸麵": 75}, "kwh": 0.05},
+      ]],
+    ]
+  };
+
+  // 67. 冒香香冒菜鍋 一中店
+  restaurants.push({
+    id: "yizhong-067",
+    name: "冒香香冒菜鍋 一中店",
+    kind: "鍋物",
+    location: "一中商圈",
+    address: "臺中市北區一中街25號",
+    phone: "04-2380-1779",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.maoxiangxiang.com/zh/branch/yizhong-store",
+    note: "冒菜有麻辣紅油和酸爽金湯等口味，部分品項可選乾拌或不同份量。",
+    walking: {"address": "臺中市北區一中街25號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M", "outMeters": 355.0, "backMeters": 355.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9725%E8%99%9F&query_place_id=ChIJEUv3J4k9aTQRMoD5l2pJ08M", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/5_xrwYioVRWEhtgOGJ8tOw",
+    photo: "assets/shops/shop-67.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/5_xrwYioVRWEhtgOGJ8tOw",
+  });
+  businessHours["yizhong-067"] = {"days": "週一至週日", "hours": "11:30–23:30", "closed": "無公休", "note": "供餐至 23:00"};
+  storefrontMenus["yizhong-067"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E5%86%92%E9%A6%99%E9%A6%99%E5%86%92%E8%8F%9C%E9%8D%8B-%E4%B8%80%E4%B8%AD%E5%BA%97/5_xrwYioVRWEhtgOGJ8tOw",
+    originalCount: 16, count: 16,
+    categories: [
+      ["冒菜", [
+        {"line": 1, "name": "麻辣紅油冒菜-小盛", "price": "258 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "豬肉": 75, "植物油": 18}, "kwh": 0.305},
+        {"line": 2, "name": "老饕牛百葉乾拌麻辣紅油鍋", "price": "358 元", "grams": {"高湯": 50, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "牛內臟": 90, "植物油": 18}, "kwh": 0.305},
+        {"line": 3, "name": "乾拌紅油冒菜-小盛", "price": "258 元", "grams": {"高湯": 50, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 75, "植物油": 18}, "kwh": 0.305},
+        {"line": 4, "name": "鮮香金湯冒菜-中盛", "price": "512 元", "grams": {"高湯": 496.8, "蔬菜": 193.2, "菇類": 41.4, "豆腐": 75.9, "綜合鍋料": 96.6, "醬料": 33.1, "乾米": 80, "豬肉": 103.5, "根菜": 62.1}, "kwh": 0.421},
+        {"line": 5, "name": "老饕鴨腸麻辣紅油鍋", "price": "346 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "禽內臟": 90, "植物油": 18}, "kwh": 0.305},
+        {"line": 6, "name": "鮮香金湯冒菜-小盛", "price": "258 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 75, "根菜": 45}, "kwh": 0.305},
+        {"line": 7, "name": "酸爽金湯冒菜-小盛", "price": "258 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 75, "根菜": 45, "泡菜": 35}, "kwh": 0.305},
+        {"line": 8, "name": "特選豬肉乾拌麻辣紅油鍋", "price": "346 元", "grams": {"高湯": 50, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "辣椒": 6, "豬肉": 90, "植物油": 18}, "kwh": 0.305},
+        {"line": 9, "name": "老饕牛百葉金湯鍋", "price": "358 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛內臟": 90, "根菜": 45}, "kwh": 0.305},
+        {"line": 10, "name": "特選豬肉金湯鍋", "price": "346 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 90, "根菜": 45}, "kwh": 0.305},
+        {"line": 11, "name": "老饕牛百葉酸爽鍋", "price": "358 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛內臟": 90, "泡菜": 35}, "kwh": 0.305},
+        {"line": 12, "name": "特選豬肉酸爽鍋", "price": "346 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 90, "泡菜": 35}, "kwh": 0.305},
+        {"line": 13, "name": "麻辣紅油冒菜-中盛", "price": "512 元", "grams": {"高湯": 496.8, "蔬菜": 193.2, "菇類": 41.4, "豆腐": 75.9, "綜合鍋料": 96.6, "醬料": 33.1, "乾米": 80, "辣椒": 8.3, "豬肉": 103.5, "植物油": 24.8}, "kwh": 0.421},
+        {"line": 14, "name": "好運白果雞湯-小盛", "price": "258 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "雞肉": 90}, "kwh": 0.305},
+        {"line": 15, "name": "好運白果雞湯-中盛", "price": "512 元", "grams": {"高湯": 496.8, "蔬菜": 193.2, "菇類": 41.4, "豆腐": 75.9, "綜合鍋料": 96.6, "醬料": 33.1, "乾米": 80, "雞肉": 124.2}, "kwh": 0.421},
+        {"line": 16, "name": "老饕鴨腸金湯鍋", "price": "346 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "禽內臟": 90, "根菜": 45}, "kwh": 0.305},
+      ]],
+    ]
+  };
+
+  // 68. 艾初早餐 一中太平店
+  restaurants.push({
+    id: "yizhong-068",
+    name: "艾初早餐 一中太平店",
+    kind: "早餐",
+    location: "一中商圈",
+    address: "臺中市北區太平路159號",
+    phone: "04-2206-6677",
+    source: "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.findglocal.com/TW/Taichung/181032045094961/%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97",
+    note: "早午餐有蛋炒麵、蘿蔔糕、蛋餅和招牌艾福堡，飲品可選拿鐵或果汁。",
+    walking: {"address": "臺中市北區太平路159號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "outMeters": 410.0, "backMeters": 410.0, "estimated": true, "note": "參考太平路133號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "商家或用餐紀錄提到內用座位。"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E5%88%9D%E6%97%A9%E9%A4%90%20%E4%B8%80%E4%B8%AD%E5%A4%AA%E5%B9%B3%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF159%E8%99%9F&query_place_id=ChIJQ92yHzw9aTQRade6TW-Bt-w", "分店用餐紀錄提到室內空調。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E8%89%BE%E5%88%9D%E6%97%A9%E5%8D%88%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%BA%97/AzojErFCUIGzhv6-pSExdg", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E8%89%BE%E5%88%9D%E6%97%A9%E5%8D%88%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%BA%97/AzojErFCUIGzhv6-pSExdg",
+    photo: "assets/shops/shop-68.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E8%89%BE%E5%88%9D%E6%97%A9%E5%8D%88%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%BA%97/AzojErFCUIGzhv6-pSExdg",
+  });
+  businessHours["yizhong-068"] = {"days": "週一至週日", "hours": "週一至週五 05:30–14:00，週六、週日 06:30–15:00", "closed": "無公休"};
+  storefrontMenus["yizhong-068"] = {
+    source: "https://www.ubereats.com/tw/store/%E8%89%BE%E5%88%9D%E6%97%A9%E5%8D%88%E9%A4%90-%E4%B8%80%E4%B8%AD%E5%BA%97/AzojErFCUIGzhv6-pSExdg",
+    originalCount: 20, count: 20,
+    categories: [
+      ["麵類", [
+        {"line": 1, "name": "艾初蛋炒麵", "price": "95 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+        {"line": 2, "name": "蒙豬蛋炒麵", "price": "115 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "豬肉": 75}, "kwh": 0.225},
+        {"line": 19, "name": "蒙腿蛋炒麵", "price": "145 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "雞肉": 85}, "kwh": 0.225},
+      ]],
+      ["漢堡與吐司", [
+        {"line": 3, "name": "蒙特利嫩煎腿排", "price": "125 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "雞肉": 92}, "kwh": 0.138},
+        {"line": 5, "name": "BBQ燒烤牛肉", "price": "115 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 82}, "kwh": 0.138},
+        {"line": 6, "name": "豬肉艾福堡", "price": "115 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "豬肉": 82}, "kwh": 0.138},
+        {"line": 7, "name": "雪花牛艾福堡", "price": "130 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 82}, "kwh": 0.138},
+        {"line": 8, "name": "原味(純)鮪魚蛋", "price": "85 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50, "魚肉": 82}, "kwh": 0.138},
+        {"line": 9, "name": "蒙特利嫩煎豬排", "price": "85 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "豬肉": 82}, "kwh": 0.138},
+        {"line": 10, "name": "雙層牛肉", "price": "150 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 145}, "kwh": 0.138},
+        {"line": 13, "name": "艾初經典牛肉", "price": "115 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 82}, "kwh": 0.138},
+        {"line": 17, "name": "蜂蜜芥末咔啦雞", "price": "135 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "澱粉": 11, "香料": 2, "雞肉": 82}, "kwh": 0.138},
+        {"line": 18, "name": "哈斯酪梨雞腿排", "price": "180 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "澱粉": 11, "香料": 2, "雞肉": 82}, "kwh": 0.138},
+      ]],
+      ["蛋料理與點心", [
+        {"line": 4, "name": "三代蘿蔔糕加蛋", "price": "95 元", "grams": {"蘿蔔糕": 160, "蛋": 50, "植物油": 8}, "kwh": 0.138},
+        {"line": 11, "name": "玉米濃湯", "price": "85 元", "grams": {"玉米": 35, "鮮奶": 85, "高湯": 115, "澱粉": 12}, "kwh": 0.138},
+        {"line": 12, "name": "菇菇嫩厚蛋蛋餅", "price": "95 元", "grams": {"菇類": 45, "餅皮": 85, "蛋": 100, "植物油": 7}, "kwh": 0.138},
+        {"line": 14, "name": "金磚花生麻糬", "price": "95 元", "grams": {"花生醬": 18, "麻糬": 100, "糖": 10}, "kwh": 0.138},
+        {"line": 15, "name": "紐約雞翅(x5)", "price": "120 元", "grams": {"雞肉": 200, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 16, "name": "100%阿拉比卡拿鐵咖啡", "price": "95 元", "grams": {"糖": 21, "咖啡豆": 15, "鮮奶": 215, "冰水": 149}, "kwh": 0.074},
+      ]],
+      ["果茶與果飲", [
+        {"line": 20, "name": "柳橙汁", "price": "85 元", "grams": {"糖": 21, "果汁": 320, "冰水": 59}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 69. OMU Brunch 歐姆薯薯 雙十店
+  restaurants.push({
+    id: "yizhong-069",
+    name: "OMU Brunch 歐姆薯薯 雙十店",
+    kind: "早餐",
+    location: "一中商圈",
+    address: "臺中市北區雙十路二段47之6號",
+    phone: "04-2229-0503",
+    source: "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/626935fd8282876bf75f59c8-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90-OMU-Brunch-%E9%9B%99%E5%8D%81",
+    note: "歐姆蛋搭配乳酪、玉米、培根或洋蔥蘑菇，另有蛋餅與鐵板麵。",
+    walking: {"address": "臺中市北區雙十路二段47之6號", "source": "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8", "outMeters": 535.0, "backMeters": 535.0, "estimated": true, "note": "參考育才北路42號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=OMU%20Brunch%20%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%20%E9%9B%99%E5%8D%81%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B547%E4%B9%8B6%E8%99%9F&query_place_id=ChIJKyrSQx09aTQR_mSfPFQzNa8", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90omu-brunch/XhpRgDRQUICbTUO7iSPCiQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90omu-brunch/XhpRgDRQUICbTUO7iSPCiQ",
+    photo: "assets/shops/shop-69.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90omu-brunch/XhpRgDRQUICbTUO7iSPCiQ",
+  });
+  businessHours["yizhong-069"] = {"days": "週一至週日", "hours": "週一至週五 06:30–13:30，週六、週日 07:00–14:00", "closed": "無公休"};
+  storefrontMenus["yizhong-069"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%AD%90%E5%A7%86%E8%96%AF%E8%96%AF%E6%97%A9%E9%A4%90omu-brunch/XhpRgDRQUICbTUO7iSPCiQ",
+    originalCount: 18, count: 18,
+    categories: [
+      ["蛋料理與點心", [
+        {"line": 1, "name": "打啵起司蛋餅", "price": "85 元", "grams": {"起司": 49, "餅皮": 85, "蛋": 50, "植物油": 7}, "kwh": 0.138},
+        {"line": 3, "name": "搖咧薯條", "price": "68 元", "grams": {"馬鈴薯": 135, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+        {"line": 5, "name": "板烤雞乳酪歐姆蛋", "price": "85 元", "grams": {"起司": 25, "蛋": 100, "雞肉": 45, "植物油": 7}, "kwh": 0.138},
+        {"line": 6, "name": "搖咧雞球", "price": "68 元", "grams": {"雞肉": 120, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+        {"line": 7, "name": "雙倍乳酪歐姆蛋", "price": "75 元", "grams": {"起司": 49, "蛋": 100, "植物油": 7}, "kwh": 0.138},
+        {"line": 8, "name": "起司玉米歐姆蛋", "price": "75 元", "grams": {"起司": 25, "玉米": 35, "蛋": 100, "植物油": 7}, "kwh": 0.138},
+        {"line": 9, "name": "起司肉鬆歐姆蛋", "price": "75 元", "grams": {"起司": 25, "蛋": 100, "加工豬肉": 45, "植物油": 7}, "kwh": 0.138},
+        {"line": 10, "name": "洋蔥蘑菇歐姆蛋", "price": "80 元", "grams": {"蔥蒜": 9, "菇類": 45, "蛋": 100, "植物油": 7}, "kwh": 0.138},
+        {"line": 11, "name": "培根乳酪歐姆蛋", "price": "80 元", "grams": {"起司": 25, "蛋": 100, "加工豬肉": 45, "植物油": 7}, "kwh": 0.138},
+        {"line": 12, "name": "薯薯招牌滿盛歐姆蛋燒", "price": "99 元", "grams": {"蛋": 100, "馬鈴薯": 65, "起司": 20, "植物油": 7}, "kwh": 0.138},
+      ]],
+      ["麵類", [
+        {"line": 2, "name": "秘製炒雞絲麵", "price": "90 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+        {"line": 13, "name": "黑胡椒鐵板麵", "price": "80 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25}, "kwh": 0.225},
+        {"line": 14, "name": "蘑菇鐵板麵", "price": "80 元", "grams": {"菇類": 45, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25}, "kwh": 0.225},
+        {"line": 15, "name": "蘑麻麵(麻辣蘑菇)", "price": "90 元", "grams": {"辣椒": 6, "菇類": 45, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25}, "kwh": 0.225},
+        {"line": 16, "name": "肉麻麵(麻辣肉燥)", "price": "90 元", "grams": {"辣椒": 6, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "豬肉": 75}, "kwh": 0.225},
+        {"line": 17, "name": "手炒肉燥鐵板麵", "price": "90 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "豬肉": 75}, "kwh": 0.225},
+        {"line": 18, "name": "麻辣炒麵", "price": "95 元", "grams": {"辣椒": 6, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 4, "name": "紅茶拿鐵", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 157}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 70. 早餐好樂 一中店
+  restaurants.push({
+    id: "yizhong-070",
+    name: "早餐好樂 一中店",
+    kind: "早餐",
+    location: "一中商圈",
+    address: "臺中市北區錦南街21號",
+    phone: "04-2225-7033",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.findglocal.com/TW/Taichung/1105241936016544/%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%E4%B8%80%E4%B8%AD%E5%BA%97",
+    note: "帕尼尼與丹麥吐司可搭配豬排或花生醬，另供應漢堡和板麵。",
+    walking: {"address": "臺中市北區錦南街21號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA", "outMeters": 530.0, "backMeters": 530.0, "estimated": true, "note": "參考一中街179巷1號、錦中街90號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%8C%A6%E5%8D%97%E8%A1%9721%E8%99%9F&query_place_id=ChIJQUT9ufc9aTQR5Z8AG7TUatA", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82-%E4%B8%80%E4%B8%AD%E5%BA%97/mQ7C6iKIVVGbcCZyMghxzA",
+    photo: "assets/shops/shop-70.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82-%E4%B8%80%E4%B8%AD%E5%BA%97/mQ7C6iKIVVGbcCZyMghxzA",
+  });
+  businessHours["yizhong-070"] = {"days": "週一、週三至週日", "hours": "06:30–14:00", "closed": "週二公休"};
+  storefrontMenus["yizhong-070"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E6%97%A9%E9%A4%90%E5%A5%BD%E6%A8%82-%E4%B8%80%E4%B8%AD%E5%BA%97/mQ7C6iKIVVGbcCZyMghxzA",
+    originalCount: 17, count: 17,
+    categories: [
+      ["漢堡與吐司", [
+        {"line": 1, "name": "花生醬培根牛肉帕尼尼", "price": "105 元", "grams": {"花生醬": 18, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 41, "加工豬肉": 41}, "kwh": 0.138},
+        {"line": 2, "name": "花生醬豬排蛋丹麥吐司", "price": "100 元", "grams": {"花生醬": 18, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50, "豬肉": 82}, "kwh": 0.138},
+        {"line": 4, "name": "九層塔豬排蛋帕尼尼", "price": "105 元", "grams": {"香草": 4, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50, "豬肉": 82}, "kwh": 0.138},
+        {"line": 8, "name": "花生醬培根蛋漢堡", "price": "85 元", "grams": {"花生醬": 18, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50, "加工豬肉": 82}, "kwh": 0.138},
+        {"line": 9, "name": "鄉村蘑菇歐姆蛋漢堡", "price": "90 元", "grams": {"菇類": 45, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50}, "kwh": 0.138},
+        {"line": 10, "name": "黃金薯餅起司蛋漢堡", "price": "95 元", "grams": {"起司": 25, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50, "薯餅": 70}, "kwh": 0.138},
+        {"line": 11, "name": "香濃起司牛肉漢堡", "price": "95 元", "grams": {"起司": 25, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 82}, "kwh": 0.138},
+        {"line": 12, "name": "墨西哥蝦排漢堡", "price": "95 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蝦仁": 82}, "kwh": 0.138},
+        {"line": 13, "name": "蜂蜜千島魚排漢堡", "price": "95 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "魚肉": 82}, "kwh": 0.138},
+        {"line": 14, "name": "法式藍帶豬排漢堡", "price": "100 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "豬肉": 82}, "kwh": 0.138},
+        {"line": 15, "name": "花生醬培根牛肉漢堡", "price": "100 元", "grams": {"花生醬": 18, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "牛肉": 41, "加工豬肉": 41}, "kwh": 0.138},
+        {"line": 16, "name": "泰式卡啦雞腿漢堡", "price": "105 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "澱粉": 11, "香料": 2, "雞肉": 82}, "kwh": 0.138},
+        {"line": 17, "name": "老闆 の 早餐漢堡", "price": "140 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 7, "蛋": 50}, "kwh": 0.138},
+      ]],
+      ["麵類", [
+        {"line": 3, "name": "好樂打抛豬板麵", "price": "90 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "豬肉": 75}, "kwh": 0.225},
+        {"line": 5, "name": "好樂蘑菇板麵", "price": "90 元", "grams": {"菇類": 45, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25}, "kwh": 0.225},
+        {"line": 7, "name": "好樂黑胡椒板麵", "price": "90 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25}, "kwh": 0.225},
+      ]],
+      ["蛋料理與點心", [
+        {"line": 6, "name": "日式炸餃", "price": "90 元", "grams": {"餃類": 145, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+      ]],
+    ]
+  };
+
+  // 71. 235巷義大利麵 台中一中店
+  restaurants.push({
+    id: "yizhong-071",
+    name: "235巷義大利麵 台中一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區育才北路16號",
+    phone: "04-2225-9235",
+    source: "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/pjrvC4URUmWwQ14R8cWJMw",
+    note: "以義大利麵、焗烤飯為主，可選奶油雞肉、蒜香海鮮或青醬蛤蜊。",
+    walking: {"address": "臺中市北區育才北路16號", "source": "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ", "outMeters": 380.0, "backMeters": 380.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF16%E8%99%9F&query_place_id=ChIJlT59v8Y9aTQRGXqJUkQGSOQ", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/pjrvC4URUmWwQ14R8cWJMw",
+    photo: "assets/shops/shop-71.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/pjrvC4URUmWwQ14R8cWJMw",
+  });
+  businessHours["yizhong-071"] = {"days": "週一至週日", "hours": "11:00–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-071"] = {
+    source: "https://www.ubereats.com/tw/store/235%E5%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/pjrvC4URUmWwQ14R8cWJMw",
+    originalCount: 20, count: 20,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "奶油香草雞肉義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "香草": 4, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 2, "name": "茄汁香草雞肉義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "香草": 4, "番茄": 72, "雞肉": 105}, "kwh": 0.24},
+        {"line": 3, "name": "蒜香培根義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 4, "name": "茄汁辣味培根義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "番茄": 72, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 6, "name": "青醬雞肉義大利麵", "price": "155 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "雞肉": 105, "香草": 10, "堅果": 10}, "kwh": 0.24},
+        {"line": 8, "name": "波隆那肉醬義大利麵", "price": "125 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "牛肉": 35, "豬肉": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 9, "name": "蒜香培根雞肉義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "雞肉": 52, "加工豬肉": 52}, "kwh": 0.24},
+        {"line": 10, "name": "奶油蛤蜊義大利麵", "price": "160 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 11, "name": "白酒蛤蜊義大利麵", "price": "160 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105}, "kwh": 0.24},
+        {"line": 12, "name": "蒜香鮮蝦蛤蜊義大利麵", "price": "180 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "貝類": 52, "蝦仁": 52}, "kwh": 0.24},
+        {"line": 13, "name": "青醬蛤蜊義大利麵", "price": "160 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "貝類": 105, "香草": 10, "堅果": 10}, "kwh": 0.24},
+        {"line": 15, "name": "蒜辣野菇櫻桃鴨義大利麵", "price": "200 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "辣椒": 6, "菇類": 45, "鴨肉": 105}, "kwh": 0.24},
+        {"line": 16, "name": "辣味雞肉義大利麵", "price": "165 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105}, "kwh": 0.24},
+        {"line": 18, "name": "辣蝦米雞肉義大利麵", "price": "175 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "蝦仁": 10}, "kwh": 0.24},
+        {"line": 19, "name": "泰式雞肉義大利麵", "price": "170 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105}, "kwh": 0.24},
+        {"line": 20, "name": "奶油煙燻香腸義大利麵", "price": "170 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+      ]],
+      ["燉飯與焗烤飯", [
+        {"line": 5, "name": "奶油雞肉焗烤飯", "price": "185 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "起司": 48, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.355},
+        {"line": 7, "name": "波隆那肉醬焗烤飯", "price": "155 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "牛肉": 35, "豬肉": 35, "起司": 48, "番茄": 58}, "kwh": 0.355},
+        {"line": 14, "name": "咖哩雞肉焗烤飯", "price": "185 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "咖哩醬": 62, "雞肉": 105, "起司": 48}, "kwh": 0.355},
+        {"line": 17, "name": "南瓜雞肉焗烤飯", "price": "195 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "根菜": 55, "雞肉": 105, "起司": 48}, "kwh": 0.355},
+      ]],
+    ]
+  };
+
+  // 72. 鑫吉野烤肉飯 一中店
+  restaurants.push({
+    id: "yizhong-072",
+    name: "鑫吉野烤肉飯 一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區育才街6巷3之1號",
+    phone: "04-2225-8489",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97-%E5%8C%97%E5%8D%80-%E5%AE%9A%E9%A3%9F-r674817",
+    note: "便當主菜包括烤五花、雞柳與排骨，有燒烤、香酥和黑胡椒口味。",
+    walking: {"address": "臺中市北區育才街6巷3之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "商家或用餐紀錄提到內用座位。"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "分店用餐紀錄提到室內空調。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B1%E8%99%9F&query_place_id=ChIJwbp4u2A9aTQRxbM-RsY6BOU", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/vXDKZk1MTeOpwLyiijKGHg",
+    photo: "assets/shops/shop-72.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/vXDKZk1MTeOpwLyiijKGHg",
+  });
+  businessHours["yizhong-072"] = {"days": "週一至週五", "hours": "11:00–19:00", "closed": "週六、週日公休"};
+  storefrontMenus["yizhong-072"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%91%AB%E5%90%89%E9%87%8E%E7%83%A4%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/vXDKZk1MTeOpwLyiijKGHg",
+    originalCount: 12, count: 12,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "烤雞排飯便當", "price": "140 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 115}, "kwh": 0.205},
+        {"line": 2, "name": "香酥排骨飯便當", "price": "130 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 115, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 3, "name": "烤雞柳飯便當", "price": "130 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 115}, "kwh": 0.205},
+        {"line": 4, "name": "烤五花飯便當", "price": "140 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 110}, "kwh": 0.205},
+        {"line": 5, "name": "烤肉飯便當", "price": "130 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 115}, "kwh": 0.205},
+        {"line": 6, "name": "烤排骨飯便當", "price": "130 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 115}, "kwh": 0.205},
+        {"line": 7, "name": "香酥雞排飯便當", "price": "140 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 115, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 8, "name": "香酥雞柳飯便當", "price": "130 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 115, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 9, "name": "黑胡椒排骨飯便當", "price": "135 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 115}, "kwh": 0.205},
+        {"line": 10, "name": "黑胡椒雞柳飯便當", "price": "135 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 115}, "kwh": 0.205},
+        {"line": 11, "name": "黑胡椒雞排飯便當", "price": "145 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 115}, "kwh": 0.205},
+        {"line": 12, "name": "菜飯便當", "price": "70 元", "grams": {"乾米": 85, "蔬菜": 175, "植物油": 6, "醬料": 14, "豆腐": 55}, "kwh": 0.205},
+      ]],
+    ]
+  };
+
+  // 73. 韓珍饌複合式餐飲
+  restaurants.push({
+    id: "yizhong-073",
+    name: "韓珍饌複合式餐飲",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區育才街6巷9號",
+    phone: "0919-307-097",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://fun.taichung.gov.tw/shop/view/38829",
+    note: "主食可選石鍋拌飯或豆腐鍋，也有海鮮煎餅、韓式蒸蛋和炸雞。",
+    walking: {"address": "臺中市北區育才街6巷9號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA", "outMeters": 135.0, "backMeters": 135.0, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B79%E8%99%9F&query_place_id=ChIJ54yn8qs9aTQR0rqCl0nqgcA", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2/yNI2VWdeQd2tC64mFrbHOw",
+    photo: "assets/shops/shop-73.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2/yNI2VWdeQd2tC64mFrbHOw",
+    capacity: 18,
+    capacityNote: "依公開用餐紀錄估算，座位配置依現場為準。",
+  });
+  businessHours["yizhong-073"] = {"days": "週一至週日", "hours": "11:00–14:00、16:00–21:00", "closed": "無公休"};
+  storefrontMenus["yizhong-073"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%9F%93%E7%8F%8D%E9%A5%8C%E8%A4%87%E5%90%88%E5%BC%8F%E9%A4%90%E9%A3%B2/yNI2VWdeQd2tC64mFrbHOw",
+    originalCount: 19, count: 19,
+    categories: [
+      ["韓式料理", [
+        {"line": 1, "name": "牛肉石鍋", "price": "200 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 100, "蛋": 55}, "kwh": 0.28},
+        {"line": 2, "name": "海鮮煎餅", "price": "298 元", "grams": {"麵粉": 100, "蛋": 50, "綜合海鮮": 85, "蔬菜": 70, "植物油": 22}, "kwh": 0.18},
+        {"line": 4, "name": "韓式蒸蛋", "price": "60 元", "grams": {"蛋": 100, "高湯": 100}, "kwh": 0.18},
+        {"line": 6, "name": "蒜味醬油炸雞", "price": "240 元", "grams": {"蔥蒜": 9, "雞肉": 240, "醬料": 35, "澱粉": 26, "植物油": 29, "香料": 2}, "kwh": 0.18},
+        {"line": 7, "name": "韓式辣味炸雞", "price": "240 元", "grams": {"辣椒": 6, "雞肉": 240, "醬料": 35, "澱粉": 26, "植物油": 29, "香料": 2}, "kwh": 0.18},
+        {"line": 8, "name": "豬肉石鍋", "price": "200 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 100, "蛋": 55}, "kwh": 0.28},
+        {"line": 9, "name": "炸雞半半", "price": "480 元", "grams": {"雞肉": 240, "醬料": 35, "澱粉": 26, "植物油": 29, "香料": 2}, "kwh": 0.18},
+        {"line": 11, "name": "鍋邊素石鍋", "price": "200 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "蛋": 55}, "kwh": 0.28},
+        {"line": 13, "name": "雞肉石鍋", "price": "200 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 100, "蛋": 55}, "kwh": 0.28},
+        {"line": 14, "name": "BBQ 醬炸雞", "price": "240 元", "grams": {"雞肉": 240, "醬料": 35, "澱粉": 26, "植物油": 29, "香料": 2}, "kwh": 0.18},
+        {"line": 16, "name": "雜菜炒冬粉", "price": "216 元", "grams": {"冬粉": 85, "蔬菜": 75, "植物油": 15, "醬料": 12}, "kwh": 0.18},
+        {"line": 18, "name": "牛肉煲", "price": "188 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 100}, "kwh": 0.18},
+      ]],
+      ["鍋物與湯品", [
+        {"line": 3, "name": "石鍋拌飯+蒸蛋+大醬湯", "price": "288 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "蛋": 105, "高湯": 475}, "kwh": 0.28},
+        {"line": 5, "name": "豬肉泡菜豆腐鍋", "price": "288 元", "grams": {"泡菜": 40, "高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 100}, "kwh": 0.28},
+        {"line": 10, "name": "牛肉泡菜豆腐鍋", "price": "308 元", "grams": {"泡菜": 40, "高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "牛肉": 100}, "kwh": 0.28},
+        {"line": 12, "name": "辣牛肉湯", "price": "336 元", "grams": {"辣椒": 6, "高湯": 320, "蔬菜": 65, "醬料": 25, "牛肉": 105}, "kwh": 0.28},
+        {"line": 15, "name": "豬肉海鮮大醬豆腐鍋", "price": "360 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 50, "綜合海鮮": 50}, "kwh": 0.28},
+        {"line": 17, "name": "部隊個人鍋(附泡麵)", "price": "380 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "加工豬肉": 75, "油炸麵": 80}, "kwh": 0.28},
+        {"line": 19, "name": "豬肉大醬豆腐鍋", "price": "288 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 100}, "kwh": 0.28},
+      ]],
+    ]
+  };
+
+  // 74. 一中街蛋包雞
+  restaurants.push({
+    id: "yizhong-074",
+    name: "一中街蛋包雞",
+    kind: "炸物",
+    location: "一中商圈",
+    address: "臺中市北區尊賢街9號（育才南街37號對面）",
+    phone: "0910-489-990",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/60015b5a02935e094b4bde6e-%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E",
+    note: "無骨蛋包雞可單點或搭配手工脆薯，也有甘梅地瓜、洋芋片和冬瓜玉露。",
+    walking: {"address": "臺中市北區尊賢街9號（育才南街37號對面）", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "outMeters": 250.0, "backMeters": 250.0, "estimated": true, "note": "參考尊賢街7號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%979%E8%99%9F%EF%BC%88%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9737%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%89&query_place_id=ChIJ1YjJBWk9aTQROzy3wCOy4m4", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E/pJHzG7i4StyqddunROdRbQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E/pJHzG7i4StyqddunROdRbQ",
+    photo: "assets/shops/shop-74.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E/pJHzG7i4StyqddunROdRbQ",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-074"] = {"days": "週一至週日", "hours": "週一至週四 14:00–23:00，週五 13:00–23:00，週六、週日 12:00–23:00", "closed": "無公休"};
+  storefrontMenus["yizhong-074"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E8%A1%97%E8%9B%8B%E5%8C%85%E9%9B%9E/pJHzG7i4StyqddunROdRbQ",
+    originalCount: 9, count: 9,
+    categories: [
+      ["炸物", [
+        {"line": 1, "name": "手工洋芋片", "price": "66 元", "grams": {"馬鈴薯": 135, "澱粉": 15, "植物油": 16, "香料": 2}, "kwh": 0.182},
+        {"line": 2, "name": "綜合薯條", "price": "50 元", "grams": {"馬鈴薯": 135, "澱粉": 15, "植物油": 16, "香料": 2}, "kwh": 0.182},
+        {"line": 3, "name": "無骨蛋包雞", "price": "88 元", "grams": {"雞肉": 120, "蛋": 50, "澱粉": 19, "植物油": 20, "香料": 2}, "kwh": 0.207},
+        {"line": 4, "name": "手工脆薯", "price": "33 元", "grams": {"馬鈴薯": 135, "澱粉": 15, "植物油": 16, "香料": 2}, "kwh": 0.182},
+        {"line": 5, "name": "紅薯甘梅地瓜", "price": "33 元", "grams": {"地瓜": 135, "澱粉": 15, "植物油": 16, "香料": 2}, "kwh": 0.182},
+      ]],
+      ["茶飲", [
+        {"line": 6, "name": "冬瓜玉露", "price": "33 元", "grams": {"糖": 12, "糖漿": 32, "冰水": 356}, "kwh": 0.043},
+      ]],
+      ["套餐", [
+        {"line": 7, "name": "A餐（蛋包雞兩份、脆薯）", "price": "319 元", "grams": {"雞肉": 340, "蛋": 100, "馬鈴薯": 120, "澱粉": 62, "植物油": 67, "香料": 2}, "kwh": 0.488},
+        {"line": 8, "name": "B餐（蛋包雞、甘梅地瓜、脆薯）", "price": "259 元", "grams": {"雞肉": 170, "蛋": 50, "馬鈴薯": 120, "地瓜": 120, "澱粉": 51, "植物油": 55, "香料": 2}, "kwh": 0.416},
+        {"line": 9, "name": "C餐（蛋包雞、脆薯）", "price": "185 元", "grams": {"雞肉": 170, "蛋": 50, "馬鈴薯": 120, "澱粉": 37, "植物油": 41, "香料": 2}, "kwh": 0.33},
+      ]],
+    ]
+  };
+
+  // 75. 又見。雞蛋糕
+  restaurants.push({
+    id: "yizhong-075",
+    name: "又見。雞蛋糕",
+    kind: "甜點",
+    location: "一中商圈",
+    address: "臺中市北區一中街146號",
+    phone: "0982-277-424",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://tw.openrice.com/zh/taichung/r-%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95-%E5%8C%97%E5%8D%80-%E5%8F%B0%E7%81%A3%E8%8F%9C-%E5%8F%B0%E5%BC%8F%E5%B0%8F%E5%90%83-r439568",
+    note: "包餡雞蛋糕有卡士達、起司、椰香奶酥和花生巧克力等口味。",
+    walking: {"address": "臺中市北區一中街146號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "outMeters": 337.0, "backMeters": 337.0, "estimated": true, "note": "參考一中街97號、一中街179巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E5%8F%88%E8%A6%8B%E3%80%82%E9%9B%9E%E8%9B%8B%E7%B3%95%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97146%E8%99%9F&query_place_id=ChIJ26LJsWc9aTQRCZeX0uzfxoo", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E5%8F%88%E8%A6%8B%E9%9B%9E%E8%9B%8B%E7%B3%95/vahUEawmSIungODoU6uS6w",
+    photo: "assets/shops/shop-75.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E5%8F%88%E8%A6%8B%E9%9B%9E%E8%9B%8B%E7%B3%95/vahUEawmSIungODoU6uS6w",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-075"] = {"days": "週二至週日", "hours": "16:00–23:00", "closed": "週一公休"};
+  storefrontMenus["yizhong-075"] = {
+    source: "https://www.ubereats.com/tw/store/%E5%8F%88%E8%A6%8B%E9%9B%9E%E8%9B%8B%E7%B3%95/vahUEawmSIungODoU6uS6w",
+    originalCount: 10, count: 10,
+    categories: [
+      ["雞蛋糕", [
+        {"line": 1, "name": "芝心牽絲起司雞蛋糕", "price": "80 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "起司": 25}, "kwh": 0.142},
+        {"line": 2, "name": "椰香奶酥雞蛋糕", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "奶酥": 25}, "kwh": 0.142},
+        {"line": 3, "name": "濃郁鹹乳酪雞蛋糕", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "乳酪餡": 25}, "kwh": 0.142},
+        {"line": 4, "name": "乳酪巧克力雞蛋糕", "price": "80 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "巧克力": 25, "乳酪餡": 25}, "kwh": 0.142},
+        {"line": 5, "name": "花生巧克力雞蛋糕", "price": "85 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "巧克力": 25, "花生醬": 25}, "kwh": 0.142},
+        {"line": 6, "name": "奶香卡士達雞蛋糕（包餡）", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "卡士達": 25}, "kwh": 0.142},
+        {"line": 7, "name": "經典巧克力雞蛋糕（包餡）", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "巧克力": 25}, "kwh": 0.142},
+        {"line": 8, "name": "焦糖卡士達（特調版）", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "卡士達": 25, "糖漿": 25}, "kwh": 0.142},
+        {"line": 9, "name": "綜合雞蛋糕", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "卡士達": 25}, "kwh": 0.142},
+        {"line": 10, "name": "濃香花生帶顆粒雞蛋糕", "price": "75 元", "grams": {"麵粉": 65, "蛋": 40, "鮮奶": 55, "糖": 18, "奶油": 8, "花生醬": 25}, "kwh": 0.142},
+      ]],
+    ]
+  };
+
+  // 76. 莊爸炸雞魯肉飯
+  restaurants.push({
+    id: "yizhong-076",
+    name: "莊爸炸雞魯肉飯",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區太平路31巷1號",
+    phone: "0970-201-268",
+    source: "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://liumouth.tw/zhuang-ba/",
+    note: "魯肉飯可搭配炸雞或炸魚，另有貢丸湯、魚丸湯及小菜。",
+    walking: {"address": "臺中市北區太平路31巷1號", "source": "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "outMeters": 383.0, "backMeters": 383.0, "estimated": true, "note": "參考太平路21號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B71%E8%99%9F&query_place_id=ChIJ6bLBNe09aTQRpczzzUdNUY8", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E7%88%86%E7%B4%85%E6%8E%92%E9%9A%8A%E7%BE%8E%E9%A3%9F/-TT_IuEoV-i7QzqMftmHLw", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E7%88%86%E7%B4%85%E6%8E%92%E9%9A%8A%E7%BE%8E%E9%A3%9F/-TT_IuEoV-i7QzqMftmHLw",
+    photo: "assets/shops/shop-76.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E7%88%86%E7%B4%85%E6%8E%92%E9%9A%8A%E7%BE%8E%E9%A3%9F/-TT_IuEoV-i7QzqMftmHLw",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-076"] = {"days": "週一至週五", "hours": "11:00–19:00", "closed": "週六、週日公休"};
+  storefrontMenus["yizhong-076"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E8%8E%8A%E7%88%B8%E7%82%B8%E9%9B%9E%E9%AD%AF%E8%82%89%E9%A3%AF-%E4%B8%80%E4%B8%AD%E7%88%86%E7%B4%85%E6%8E%92%E9%9A%8A%E7%BE%8E%E9%A3%9F/-TT_IuEoV-i7QzqMftmHLw",
+    originalCount: 12, count: 12,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "炸雞魯肉飯", "price": "138 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 50, "雞肉": 105, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 2, "name": "炸魚魚魯肉飯", "price": "155 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 50, "魚肉": 105, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 5, "name": "滷肉飯加蛋", "price": "70 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 50, "蛋": 50}, "kwh": 0.205},
+      ]],
+      ["單點與湯品", [
+        {"line": 3, "name": "無刺炸魚魚", "price": "75 元", "grams": {"魚肉": 130, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.11},
+        {"line": 4, "name": "貢丸湯", "price": "45 元", "grams": {"高湯": 260, "肉丸": 70}, "kwh": 0.11},
+        {"line": 6, "name": "無骨炸雞雞", "price": "138 元", "grams": {"雞肉": 130, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.11},
+        {"line": 7, "name": "秘制三角骨", "price": "25 元", "grams": {"雞肉": 130, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.11},
+        {"line": 8, "name": "醃漬小黃瓜", "price": "50 元", "grams": {"蔬菜": 85, "醬料": 12}, "kwh": 0.11},
+        {"line": 12, "name": "魚丸湯", "price": "45 元", "grams": {"高湯": 260, "魚漿製品": 70}, "kwh": 0.11},
+      ]],
+      ["果茶與果飲", [
+        {"line": 9, "name": "香檳葡萄", "price": "35 元", "grams": {"糖": 21, "其他水果": 80, "冰水": 299}, "kwh": 0.043},
+        {"line": 10, "name": "酸梅湯", "price": "35 元", "grams": {"糖": 21, "果汁": 95, "冰水": 284}, "kwh": 0.043},
+      ]],
+      ["茶飲", [
+        {"line": 11, "name": "冬瓜茶", "price": "35 元", "grams": {"糖": 12, "糖漿": 32, "冰水": 356}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 77. 先吃肉 Meat First 漢堡
+  restaurants.push({
+    id: "yizhong-077",
+    name: "先吃肉 Meat First 漢堡",
+    kind: "咖啡與輕食",
+    location: "一中商圈",
+    address: "臺中市北區一中街112號2樓",
+    phone: "0958-246-569",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E5%85%88%E5%90%83%E8%82%89-meat-first%E6%BC%A2%E5%A0%A1-%E5%8C%97%E5%8D%80-%E7%BE%8E%E5%9C%8B%E6%96%99%E7%90%86-%E5%85%B6%E4%BB%96%E5%90%83%E5%88%B0%E9%A3%BD-r534088",
+    note: "二樓漢堡店，主餐有厚肉排和脆雞漢堡，也有起士通心粉與雞翅。",
+    walking: {"address": "臺中市北區一中街112號2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "outMeters": 225.0, "backMeters": 225.0, "estimated": true, "note": "參考一中街97號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E5%85%88%E5%90%83%E8%82%89%20Meat%20First%20%E6%BC%A2%E5%A0%A1%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97112%E8%99%9F2%E6%A8%93&query_place_id=ChIJQzmItmc9aTQRgsATeKE16HY", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%85%88%E5%90%83%E8%82%89i%E6%BC%A2%E5%A0%A1i%E9%BB%9E%E5%BF%83i%E7%82%B8%E7%89%A9/NX_lyn9TUECm-t6BxdQ0UA",
+    photo: "assets/shops/shop-77.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%85%88%E5%90%83%E8%82%89i%E6%BC%A2%E5%A0%A1i%E9%BB%9E%E5%BF%83i%E7%82%B8%E7%89%A9/NX_lyn9TUECm-t6BxdQ0UA",
+  });
+  businessHours["yizhong-077"] = {"days": "週一至週日", "hours": "週一至週五 11:30–15:00、17:30–21:30，週六、週日 11:30–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-077"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E5%85%88%E5%90%83%E8%82%89i%E6%BC%A2%E5%A0%A1i%E9%BB%9E%E5%BF%83i%E7%82%B8%E7%89%A9/NX_lyn9TUECm-t6BxdQ0UA",
+    originalCount: 11, count: 11,
+    categories: [
+      ["漢堡與吐司", [
+        {"line": 1, "name": "經典招牌漢堡", "price": "345 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 105, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 2, "name": "脆雞漢堡", "price": "439 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 31, "澱粉": 11, "香料": 2, "雞肉": 130, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 3, "name": "巨無霸雙層漢堡", "price": "479 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 200, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 5, "name": "乳酪條漢堡", "price": "410 元", "grams": {"起司": 25, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 105, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 6, "name": "雙色起士漢堡", "price": "325 元", "grams": {"起司": 25, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 105, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24},
+        {"line": 7, "name": "通心粉漢堡", "price": "329 元", "grams": {"麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 105, "乾麵": 40, "起司": 25, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24},
+        {"line": 11, "name": "黃金培根起士漢堡", "price": "390 元", "grams": {"起司": 25, "麵包": 82, "蔬菜": 38, "醬料": 18, "植物油": 19, "牛肉": 105, "加工豬肉": 30, "馬鈴薯": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.24, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+      ]],
+      ["蛋料理與點心", [
+        {"line": 4, "name": "辣肉醬起士通心粉", "price": "161 元", "grams": {"起司": 25, "辣椒": 6, "乾麵": 100, "鮮奶油": 30, "牛肉": 40}, "kwh": 0.24},
+        {"line": 8, "name": "炸物拼盤", "price": "299 元", "grams": {"馬鈴薯": 135, "澱粉": 11, "植物油": 12, "香料": 2, "雞肉": 110, "魚漿製品": 95}, "kwh": 0.24},
+        {"line": 9, "name": "辣肉醬起士薯條", "price": "161 元", "grams": {"起司": 25, "辣椒": 6, "馬鈴薯": 135, "澱粉": 11, "植物油": 12, "香料": 2, "牛肉": 40}, "kwh": 0.24},
+        {"line": 10, "name": "騷莎醬辣雞翅", "price": "155 元", "grams": {"辣椒": 6, "雞肉": 120, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.24},
+      ]],
+    ]
+  };
+
+  // 78. すき家 SUKIYA 台中一中店
+  restaurants.push({
+    id: "yizhong-078",
+    name: "すき家 SUKIYA 台中一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區雙十路一段105號1至2樓",
+    phone: "0800-031-131",
+    source: "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。電話為品牌服務專線。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.sukiya-jp.com.tw/shoplist/taichung.html",
+    note: "牛丼有原味、蔥溫玉、泡菜口味，唐揚雞提供不同份量。",
+    walking: {"address": "臺中市北區雙十路一段105號1至2樓", "source": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM", "outMeters": 470.0, "backMeters": 470.0, "estimated": true, "note": "參考太平路21號、育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E5%AE%B6%20SUKIYA%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5105%E8%99%9F1%E8%87%B32%E6%A8%93&query_place_id=ChIJ06f2fZk9aTQRRc0PnOIRTLM", "依餐廳店型及分店資訊推估有內用區。", "estimated"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E3%81%99%E3%81%8D%E5%AE%B6-sukiya-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/3VoB0GNSXfKDwMidZ3Bgcg",
+    photo: "assets/shops/shop-78.png",
+    photoSource: "https://www.sukiya-jp.com.tw/",
+    photoFit: "contain",
+    capacityNote: "依同類餐廳規模推估，未確認實際席次。",
+  });
+  businessHours["yizhong-078"] = {"days": "週一至週日", "hours": "24 小時營業", "closed": "無公休"};
+  storefrontMenus["yizhong-078"] = {
+    source: "https://www.ubereats.com/tw/store/%E3%81%99%E3%81%8D%E5%AE%B6-sukiya-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/3VoB0GNSXfKDwMidZ3Bgcg",
+    originalCount: 5, count: 5,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "牛丼", "price": "82 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 115}, "kwh": 0.205},
+        {"line": 2, "name": "蔥溫玉牛丼", "price": "122 元", "grams": {"蔥蒜": 9, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 115, "蛋": 52}, "kwh": 0.205},
+        {"line": 5, "name": "泡菜牛丼", "price": "133 元", "grams": {"泡菜": 40, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 115}, "kwh": 0.205},
+      ]],
+      ["單點與湯品", [
+        {"line": 3, "name": "唐揚雞 (2塊)", "price": "52 元", "grams": {"雞肉": 75, "澱粉": 8, "植物油": 9, "香料": 2}, "kwh": 0.11},
+        {"line": 4, "name": "唐揚雞 (5塊)", "price": "102 元", "grams": {"雞肉": 185, "澱粉": 20, "植物油": 22, "香料": 2}, "kwh": 0.11},
+      ]],
+    ]
+  };
+
+  // 79. 晨間廚房 台中一中店
+  restaurants.push({
+    id: "yizhong-079",
+    name: "晨間廚房 台中一中店",
+    kind: "早餐",
+    location: "一中商圈",
+    address: "臺中市北區育才北路9號",
+    phone: "04-2228-9018",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ",
+    note: "早餐可選炒泡麵、鍋燒意麵和蛋餅，也有奶酥厚片與鮮奶茶。",
+    walking: {"address": "臺中市北區育才北路9號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE", "outMeters": 346.0, "backMeters": 346.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF9%E8%99%9F&query_place_id=ChIJcTxsS2Q9aTQRxdgNTsvdzsE", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ",
+    photo: "assets/shops/shop-79.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ",
+  });
+  businessHours["yizhong-079"] = {"days": "週一至週日", "hours": "06:30–13:30", "closed": "無公休"};
+  storefrontMenus["yizhong-079"] = {
+    source: "https://www.ubereats.com/tw/store/%E6%99%A8%E9%96%93%E5%BB%9A%E6%88%BF-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/XrwetZvQVbuJ8CqeahLOmQ",
+    originalCount: 19, count: 19,
+    categories: [
+      ["麵類", [
+        {"line": 1, "name": "台式炒泡麵", "price": "135 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+        {"line": 2, "name": "麻辣炒泡麵", "price": "145 元", "grams": {"辣椒": 6, "油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+        {"line": 3, "name": "鍋燒意麵", "price": "130 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "高湯": 300, "魚漿製品": 60}, "kwh": 0.225},
+        {"line": 4, "name": "茄汁肉醬麵", "price": "145 元", "grams": {"番茄": 72, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "豬肉": 60}, "kwh": 0.225},
+        {"line": 5, "name": "鍋燒雞絲", "price": "130 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "高湯": 300, "魚漿製品": 60}, "kwh": 0.225},
+        {"line": 7, "name": "麻辣燙細麵", "price": "135 元", "grams": {"辣椒": 6, "鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "高湯": 300, "魚漿製品": 60}, "kwh": 0.225},
+        {"line": 8, "name": "鍋燒泡麵", "price": "135 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "高湯": 300, "魚漿製品": 60}, "kwh": 0.225},
+        {"line": 10, "name": "日式炒烏龍", "price": "150 元", "grams": {"鮮麵": 155, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50}, "kwh": 0.225},
+        {"line": 11, "name": "燒肉台式炒泡麵", "price": "180 元", "grams": {"油炸麵": 85, "蔬菜": 45, "植物油": 9, "醬料": 25, "蛋": 50, "豬肉": 75}, "kwh": 0.225},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 6, "name": "鮮奶茶", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 157}, "kwh": 0.043},
+      ]],
+      ["蛋料理與點心", [
+        {"line": 9, "name": "雞米花", "price": "85 元", "grams": {"雞肉": 120, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+        {"line": 14, "name": "鮪魚玉米蛋餅", "price": "85 元", "grams": {"玉米": 35, "餅皮": 85, "蛋": 50, "魚肉": 45, "植物油": 7}, "kwh": 0.138},
+        {"line": 16, "name": "蔥抓餅", "price": "60 元", "grams": {"蔥蒜": 9, "餅皮": 85, "植物油": 7}, "kwh": 0.138},
+        {"line": 17, "name": "薯條", "price": "55 元", "grams": {"馬鈴薯": 135, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+        {"line": 19, "name": "脆皮雞腿", "price": "85 元", "grams": {"雞肉": 120, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.138},
+      ]],
+      ["漢堡與吐司", [
+        {"line": 12, "name": "加厚抹茶奶酥厚片", "price": "100 元", "grams": {"麵包": 105, "奶油": 12, "奶酥": 30, "乾茶葉": 4}, "kwh": 0.138},
+        {"line": 13, "name": "香蒜軟法", "price": "90 元", "grams": {"蔥蒜": 9, "麵包": 80, "奶油": 12}, "kwh": 0.138},
+        {"line": 15, "name": "加厚特調奶酥厚片", "price": "85 元", "grams": {"麵包": 105, "奶油": 12, "奶酥": 30}, "kwh": 0.138},
+        {"line": 18, "name": "特調奶酥厚片", "price": "60 元", "grams": {"麵包": 80, "奶油": 12, "奶酥": 30}, "kwh": 0.138},
+      ]],
+    ]
+  };
+
+  // 80. 8德司創意餐館 一中店
+  restaurants.push({
+    id: "yizhong-080",
+    name: "8德司創意餐館 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段142之1號",
+    phone: "0908-778-598",
+    source: "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://inline.app/booking/-Mebsh0cw0cdASVEl_l7%3Ainline-live-2/-MebshB-2JRF0mEqVQYr",
+    note: "義式套餐有鮮蝦、蛤蠣、舒肥雞胸和鴨胸等主菜，也能單點炸雞。",
+    walking: {"address": "臺中市北區三民路三段142之1號", "source": "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "outMeters": 190.0, "backMeters": 190.0, "estimated": true, "note": "參考三民路三段136號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5142%E4%B9%8B1%E8%99%9F", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8-%E4%B8%80%E4%B8%AD%E5%BA%97/dch6oUgCVXi76u9ixAyEpQ",
+    photo: "assets/shops/shop-80.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8-%E4%B8%80%E4%B8%AD%E5%BA%97/dch6oUgCVXi76u9ixAyEpQ",
+  });
+  businessHours["yizhong-080"] = {"days": "週一至週日", "hours": "12:00–21:30", "closed": "無公休"};
+  storefrontMenus["yizhong-080"] = {
+    source: "https://www.ubereats.com/tw/store/8%E5%BE%B7%E5%8F%B8%E5%89%B5%E6%84%8F%E9%A4%90%E9%A4%A8-%E4%B8%80%E4%B8%AD%E5%BA%97/dch6oUgCVXi76u9ixAyEpQ",
+    originalCount: 12, count: 12,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "鮮蝦太太套餐", "price": "478 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蝦仁": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 2, "name": "辣味炸雞腿套餐", "price": "199 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "澱粉": 11, "香料": 2, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 3, "name": "蛤蠣迪迪套餐", "price": "439 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 4, "name": "很多魚卵套餐", "price": "199 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "魚肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 5, "name": "舒肥雞胸肉套餐", "price": "199 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 7, "name": "嫩煎舒肥鴨胸套餐", "price": "504 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "鴨肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 8, "name": "卡拉姊姊套餐", "price": "465 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "雞肉": 105, "澱粉": 11, "香料": 2, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 9, "name": "雞腿哥哥套餐", "price": "478 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 10, "name": "涮嘴辣雞義式麵套餐", "price": "504 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 11, "name": "爆炸魚卵套餐", "price": "452 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "魚肉": 170, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+        {"line": 12, "name": "魚排妹妹套餐", "price": "465 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "魚肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15, "麵包": 45, "馬鈴薯": 75}, "kwh": 0.32},
+      ]],
+      ["小點", [
+        {"line": 6, "name": "炸雞們(小份)", "price": "268 元", "grams": {"雞肉": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+      ]],
+    ]
+  };
+
+  // 81. 亞丁尼義式麵屋 一中店
+  restaurants.push({
+    id: "yizhong-081",
+    name: "亞丁尼義式麵屋 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段126巷6號",
+    phone: "04-2225-1668",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/57a0e0332756dd47bec3e94c-%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B-%E4%B8%80%E4%B8%AD%E5%BA%97",
+    note: "義大利麵可選松子青醬、橘醬或奶油醬，部分品項另有焗烤版本。",
+    walking: {"address": "臺中市北區三民路三段126巷6號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "outMeters": 133.0, "backMeters": 133.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E4%BA%9E%E4%B8%81%E5%B0%BC%E7%BE%A9%E5%BC%8F%E9%BA%B5%E5%B1%8B%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B76%E8%99%9F&query_place_id=ChIJNyoMlWg9aTQRd-L9PwXkSKY", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%BA%9E%E4%B8%81%E5%B0%BC-%E4%B8%80%E4%B8%AD%E5%BA%97/YJ6StsEcRySPw-vTatItsA",
+    photo: "assets/shops/shop-81.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%BA%9E%E4%B8%81%E5%B0%BC-%E4%B8%80%E4%B8%AD%E5%BA%97/YJ6StsEcRySPw-vTatItsA",
+  });
+  businessHours["yizhong-081"] = {"days": "週一至週日", "hours": "11:30–21:00", "closed": "無公休"};
+  storefrontMenus["yizhong-081"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%BA%9E%E4%B8%81%E5%B0%BC-%E4%B8%80%E4%B8%AD%E5%BA%97/YJ6StsEcRySPw-vTatItsA",
+    originalCount: 19, count: 19,
+    categories: [
+      ["小點", [
+        {"line": 1, "name": "麵包", "price": "108 元", "grams": {"麵包": 70, "奶油": 8}, "kwh": 0.175},
+        {"line": 2, "name": "深海鱈魚條", "price": "115 元", "grams": {"魚肉": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+        {"line": 6, "name": "燒烤雞翅", "price": "115 元", "grams": {"雞肉": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+        {"line": 7, "name": "翻滾薯條", "price": "108 元", "grams": {"馬鈴薯": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+      ]],
+      ["義式主餐", [
+        {"line": 3, "name": "松子青醬雞肉麵", "price": "297 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "雞肉": 105, "香草": 10, "堅果": 10}, "kwh": 0.24},
+        {"line": 4, "name": "橘醬雙菇嫩雞麵", "price": "297 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 5, "name": "奶油雙菇嫩雞麵", "price": "284 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 8, "name": "奶油煙燻培根麵", "price": "284 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 9, "name": "焗烤橘醬雙菇嫩雞麵", "price": "338 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "雞肉": 105, "起司": 48, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.355},
+        {"line": 10, "name": "蒜香白酒蛤蠣", "price": "311 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "貝類": 105}, "kwh": 0.24},
+        {"line": 11, "name": "奶油蒜香蛤蠣麵", "price": "311 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "貝類": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 12, "name": "焗烤番茄雙菇嫩雞麵", "price": "324 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "番茄": 72, "雞肉": 105, "起司": 48}, "kwh": 0.355},
+        {"line": 13, "name": "焗烤奶油蒜香蛤蠣麵", "price": "351 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "貝類": 105, "起司": 48, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.355},
+        {"line": 14, "name": "焗烤奶油綜合海鮮麵", "price": "365 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "起司": 48, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.355},
+        {"line": 15, "name": "蕃茄雙菇嫩雞麵", "price": "284 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "番茄": 72, "雞肉": 105}, "kwh": 0.24},
+        {"line": 16, "name": "橘醬蒜香蛤蠣麵", "price": "324 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "貝類": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 17, "name": "橘醬綜合海鮮麵", "price": "338 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 18, "name": "焗烤波隆那肉醬麵", "price": "281 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "牛肉": 35, "豬肉": 35, "起司": 48, "番茄": 58}, "kwh": 0.355},
+        {"line": 19, "name": "波隆那肉醬麵", "price": "240 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "牛肉": 35, "豬肉": 35, "番茄": 58}, "kwh": 0.24},
+      ]],
+    ]
+  };
+
+  // 82. 御私藏鮮奶茶 台中一中店
+  restaurants.push({
+    id: "yizhong-082",
+    name: "御私藏鮮奶茶 台中一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區太平路50號",
+    phone: "04-2225-8266",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://sipspot.wisplu.com.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/%E5%BE%A1%E7%A7%81%E8%97%8F/",
+    note: "鮮奶茶可搭配奶粿和布蕾，也提供水果冰沙、檸檬系列與純茶。",
+    walking: {"address": "臺中市北區太平路50號", "source": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "outMeters": 340.0, "backMeters": 340.0, "estimated": true, "note": "參考太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF50%E8%99%9F&query_place_id=ChIJ8WjOyak9aTQRGsMrxEz537g", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw-en/store/%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD/ngA1hHmoTpuxlFwZBy9fAQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD/ngA1hHmoTpuxlFwZBy9fAQ",
+    photo: "assets/shops/shop-82.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD/ngA1hHmoTpuxlFwZBy9fAQ",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-082"] = {"days": "週一至週日", "hours": "10:30–翌日02:00", "closed": "無公休"};
+  storefrontMenus["yizhong-082"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E5%BE%A1%E7%A7%81%E8%97%8F%E9%AE%AE%E5%A5%B6%E8%8C%B6-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD/ngA1hHmoTpuxlFwZBy9fAQ",
+    originalCount: 19, count: 19,
+    categories: [
+      ["調味茶飲", [
+        {"line": 1, "name": "蜜奶粿奶茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 2, "name": "茶王807鮮奶茶", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 3, "name": "皇家重乳厚奶茶", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 4, "name": "布蕾。雪莓", "price": "140 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "布丁": 85, "莓果": 95, "冰水": 127}, "kwh": 0.043},
+        {"line": 6, "name": "雪莓。生乳", "price": "130 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "莓果": 95, "冰水": 212}, "kwh": 0.043},
+        {"line": 9, "name": "冠軍。布蕾", "price": "130 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "布丁": 85, "冰水": 222}, "kwh": 0.043},
+        {"line": 10, "name": "耶誕生抹茶", "price": "95 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 11, "name": "燄燒布蕾黑龍奶", "price": "95 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "布丁": 85, "冰水": 222}, "kwh": 0.043},
+      ]],
+      ["果茶與果飲", [
+        {"line": 5, "name": "雲朵芒果雪酪 冰沙", "price": "95 元", "grams": {"糖": 21, "奶蓋": 60, "其他水果": 80, "冰水": 389}, "kwh": 0.074},
+        {"line": 7, "name": "爆打芭樂檸檬綠", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "其他水果": 80, "冰水": 390}, "kwh": 0.043},
+        {"line": 8, "name": "雲朵草莓雪酪 冰沙", "price": "95 元", "grams": {"糖": 21, "奶蓋": 60, "莓果": 95, "冰水": 374}, "kwh": 0.074},
+        {"line": 14, "name": "爆打蜂蜜檸檬", "price": "90 元", "grams": {"糖": 12, "乾茶葉": 7, "蜂蜜": 25, "柑橘": 52, "冰水": 454}, "kwh": 0.043},
+        {"line": 15, "name": "爆打渣男檸檬", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 16, "name": "爆打渣女檸檬", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 17, "name": "爆打雷蒙楊桃", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 18, "name": "爆打冬瓜檸檬", "price": "90 元", "grams": {"糖": 12, "糖漿": 32, "柑橘": 52, "冰水": 454}, "kwh": 0.043},
+      ]],
+      ["茶飲", [
+        {"line": 12, "name": "碧螺春茉薰綠 x2", "price": "60 元", "grams": {"糖": 42, "乾茶葉": 14, "冰水": 1044}, "kwh": 0.086},
+        {"line": 13, "name": "台灣原生青茶X2", "price": "60 元", "grams": {"糖": 42, "乾茶葉": 14, "冰水": 1044}, "kwh": 0.086},
+        {"line": 19, "name": "琥珀阿薩姆紅茶", "price": "40 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 83. 季緣 CHI YUAN 一中店
+  restaurants.push({
+    id: "yizhong-083",
+    name: "季緣 CHI YUAN 一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段114號1樓",
+    phone: "04-2225-5188",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.chiyuantea.com/store/Middle/",
+    note: "以產區茶為主，有阿里山金萱、杉林溪烏龍和日月潭紅玉，可選鮮乳茶。",
+    walking: {"address": "臺中市北區三民路三段114號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E5%AD%A3%E7%B7%A3%20CHI%20YUAN%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F1%E6%A8%93&query_place_id=ChIJfUNR_wo9aTQRyeZN9s_FnZM", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw-en/store/%E5%AD%A3%E7%B7%A3chi-yuan-%E4%B8%80%E4%B8%AD%E5%BA%97/CCk_gY_DV4av90yB_oIpfg", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E5%AD%A3%E7%B7%A3chi-yuan-%E4%B8%80%E4%B8%AD%E5%BA%97/CCk_gY_DV4av90yB_oIpfg",
+    photo: "assets/shops/shop-83.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E5%AD%A3%E7%B7%A3chi-yuan-%E4%B8%80%E4%B8%AD%E5%BA%97/CCk_gY_DV4av90yB_oIpfg",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-083"] = {"days": "週一至週日", "hours": "週一至週四、週日 10:30–21:00，週五、週六 10:30–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-083"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E5%AD%A3%E7%B7%A3chi-yuan-%E4%B8%80%E4%B8%AD%E5%BA%97/CCk_gY_DV4av90yB_oIpfg",
+    originalCount: 18, count: 18,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "水蜜桃青韻茶王", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 2, "name": "富士蘋果青韻茶王", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "蘋果": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 3, "name": "蓮霧青烏龍", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 4, "name": "山茶花蜜桃奶蓋", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "其他水果": 80, "冰水": 382}, "kwh": 0.043},
+        {"line": 10, "name": "金鑽青韻茶王", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 12, "name": "脆梅貴妃烏龍", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+      ]],
+      ["茶飲", [
+        {"line": 5, "name": "阿里山•雲嶺金萱", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 6, "name": "杉林溪•青韻茶王", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 7, "name": "杉林溪•貴妃烏龍", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 13, "name": "北埔•東方美人", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 15, "name": "日月潭•潭韻紅玉", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 8, "name": "黑糖珍珠鮮奶", "price": "80 元", "grams": {"糖": 12, "鮮奶": 215, "珍珠粉角": 70, "糖漿": 32, "冰水": 221}, "kwh": 0.074},
+        {"line": 9, "name": "魚池阿薩姆鮮乳", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 11, "name": "貴妃烏龍鮮乳", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 14, "name": "東方美人鮮乳", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 16, "name": "潭韻紅玉鮮乳", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 17, "name": "暮嵐茉莉鮮乳", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+      ["調味茶飲", [
+        {"line": 18, "name": "潭韻紅玉奶茶", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 84. 青山 青茶專業製作 台中一中店
+  restaurants.push({
+    id: "yizhong-084",
+    name: "青山 青茶專業製作 台中一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區太平路36之1號",
+    phone: "04-2225-0063",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g",
+    note: "以春青、夏青為茶底，搭配水梨、芭樂、白甘蔗或海鹽奶蓋。",
+    walking: {"address": "臺中市北區太平路36之1號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "outMeters": 365.0, "backMeters": 365.0, "estimated": true, "note": "參考太平路21號、太平路63巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%20%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF36%E4%B9%8B1%E8%99%9F&query_place_id=ChIJJbwrq3g9aTQRbuCkZhQqZR4", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g",
+    photo: "assets/shops/shop-84.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-084"] = {"days": "週一至週日", "hours": "週一至週四 10:00–22:00，週五、週六 10:00–23:00，週日 10:00–22:30", "closed": "無公休"};
+  storefrontMenus["yizhong-084"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%9D%92%E5%B1%B1-%E9%9D%92%E8%8C%B6%E5%B0%88%E6%A5%AD%E8%A3%BD%E4%BD%9C-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97/wwZbayg7ULKuPsxrY4wl0g",
+    originalCount: 19, count: 19,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "水蜜桃夏青", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 2, "name": "水梨春青", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 4, "name": "輕蘋香茶", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "蘋果": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 5, "name": "柳丁綠水", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 6, "name": "芭樂春青", "price": "74 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 7, "name": "橘子春青", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 10, "name": "荔枝春青（含茶凍）", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "果凍配料": 60, "其他水果": 80, "冰水": 382}, "kwh": 0.043},
+        {"line": 17, "name": "紅柚綠水", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+      ]],
+      ["茶飲", [
+        {"line": 3, "name": "冬青", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+        {"line": 8, "name": "東方菊花茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 522}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 9, "name": "天蟬那堤", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 13, "name": "夏青那堤", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 14, "name": "琥珀珍珠天蟬那堤", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "珍珠粉角": 70, "冰水": 237}, "kwh": 0.074},
+        {"line": 19, "name": "香鳶尾青茶那堤", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+      ["調味茶飲", [
+        {"line": 11, "name": "白甘蔗春青", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "果汁": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 12, "name": "琥珀珍珠奶茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.074},
+        {"line": 15, "name": "海鹽奶蓋春青", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "冰水": 462}, "kwh": 0.043},
+        {"line": 16, "name": "多多綠水", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "發酵乳飲": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 18, "name": "海鹽奶蓋紅茶", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "冰水": 462}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 85. 一沐日 一中尊賢店
+  restaurants.push({
+    id: "yizhong-085",
+    name: "一沐日 一中尊賢店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區尊賢街32號1樓",
+    phone: "04-2223-1299",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.aniceholiday.com.tw/news/article/29",
+    note: "茶飲可搭配粉粿、芝麻或仙草，也有蕎麥和糯香鮮奶茶。",
+    walking: {"address": "臺中市北區尊賢街32號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "outMeters": 265.0, "backMeters": 265.0, "estimated": true, "note": "參考尊賢街38號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%B2%90%E6%97%A5%20%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%8A%E8%B3%A2%E8%A1%9732%E8%99%9F1%E6%A8%93&query_place_id=ChIJldQDsWc9aTQRfF1EFYQb0gI", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E4%B8%80%E6%B2%90%E6%97%A5-%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97/hc0ifhaNRgqyHnarlFGKVg", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E6%B2%90%E6%97%A5-%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97/hc0ifhaNRgqyHnarlFGKVg",
+    photo: "assets/shops/shop-85.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E6%B2%90%E6%97%A5-%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97/hc0ifhaNRgqyHnarlFGKVg",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-085"] = {"days": "週一至週日", "hours": "平日 11:00–22:00，假日 11:00–23:00", "closed": "無公休"};
+  storefrontMenus["yizhong-085"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E6%B2%90%E6%97%A5-%E4%B8%80%E4%B8%AD%E5%B0%8A%E8%B3%A2%E5%BA%97/hc0ifhaNRgqyHnarlFGKVg",
+    originalCount: 20, count: 20,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "芭樂甘露", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 3, "name": "粉粿桂花檸檬", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "珍珠粉角": 70, "柑橘": 52, "冰水": 400}, "kwh": 0.074},
+        {"line": 4, "name": "荔枝烏龍", "price": "75 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 9, "name": "芭樂紅柚", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "其他水果": 80, "冰水": 347}, "kwh": 0.043},
+        {"line": 12, "name": "荔枝蘆薈", "price": "80 元", "grams": {"糖": 21, "乾茶葉": 7, "果凍配料": 60, "其他水果": 80, "冰水": 382}, "kwh": 0.043},
+        {"line": 18, "name": "粉粿黑糖檸檬", "price": "85 元", "grams": {"糖": 12, "乾茶葉": 7, "珍珠粉角": 70, "糖漿": 32, "柑橘": 52, "冰水": 377}, "kwh": 0.074},
+      ]],
+      ["調味茶飲", [
+        {"line": 2, "name": "逮丸奶茶", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.043},
+        {"line": 10, "name": "粉粿黑糖奶茶", "price": "85 元", "grams": {"糖": 12, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "糖漿": 32, "冰水": 395}, "kwh": 0.074},
+        {"line": 13, "name": "黃金蕎麥奶茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "穀物": 12, "冰水": 476}, "kwh": 0.043},
+        {"line": 14, "name": "奶蓋島韻紅", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "冰水": 462}, "kwh": 0.043},
+        {"line": 17, "name": "極黑芝麻奶茶", "price": "85 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "芝麻": 16, "冰水": 472}, "kwh": 0.043},
+        {"line": 19, "name": "冬瓜仙草蜜", "price": "65 元", "grams": {"糖": 12, "仙草凍": 95, "糖漿": 32, "冰水": 411}, "kwh": 0.043},
+        {"line": 20, "name": "島韻紅奶茶", "price": "70 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 5, "name": "糯香鮮奶茶", "price": "95 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 6, "name": "蕎麥鮮奶茶", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "穀物": 12, "冰水": 295}, "kwh": 0.043},
+        {"line": 7, "name": "極黑芝麻鮮奶茶", "price": "100 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "芝麻": 16, "冰水": 291}, "kwh": 0.043},
+        {"line": 8, "name": "烏龍鮮奶茶", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 11, "name": "島韻紅鮮奶茶", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 15, "name": "粉粿黑糖鮮奶茶", "price": "100 元", "grams": {"糖": 12, "乾茶葉": 7, "鮮奶": 215, "珍珠粉角": 70, "糖漿": 32, "冰水": 214}, "kwh": 0.074},
+        {"line": 16, "name": "烏龍綠鮮奶茶", "price": "95 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 86. 林香檸手打檸檬茶 一中店
+  restaurants.push({
+    id: "yizhong-086",
+    name: "林香檸手打檸檬茶 一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區一中街27號",
+    phone: "04-2229-8090",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw",
+    note: "招牌手打檸檬茶之外，另有鳳梨、白桃、青瓜和蜂蜜等口味。",
+    walking: {"address": "臺中市北區一中街27號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "outMeters": 338.0, "backMeters": 338.0, "estimated": true, "note": "參考一中街22號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9727%E8%99%9F&query_place_id=ChIJP_IGT5g9aTQRwYs8wqlKOqw", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw",
+    photo: "assets/shops/shop-86.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-086"] = {"days": "週一至週日", "hours": "週一至週四、週日 13:00–21:00，週五、週六 13:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-086"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E6%9E%97%E9%A6%99%E6%AA%B8%E6%89%8B%E6%89%93%E6%AA%B8%E6%AA%AC%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/TQFpjr4JUFi9-IoSYTfgQw",
+    originalCount: 13, count: 13,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "鴨屎香檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 2, "name": "白桃檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "其他水果": 80, "冰水": 390}, "kwh": 0.043},
+        {"line": 3, "name": "招牌手打檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 4, "name": "青瓜檸檬茶", "price": "90 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "蔬菜": 45, "冰水": 425}, "kwh": 0.043},
+        {"line": 5, "name": "鳳梨檸檬茶", "price": "108 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "其他水果": 80, "冰水": 390}, "kwh": 0.043},
+        {"line": 6, "name": "特濃手打檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 7, "name": "渣男手打檸檬茶", "price": "84 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 8, "name": "蜂蜜檸檬茶", "price": "78 元", "grams": {"糖": 12, "乾茶葉": 7, "蜂蜜": 25, "柑橘": 52, "冰水": 454}, "kwh": 0.043},
+        {"line": 9, "name": "可樂檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "汽水": 210, "柑橘": 52, "冰水": 260}, "kwh": 0.043},
+        {"line": 10, "name": "鹹濕檸檬茶", "price": "84 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 11, "name": "虎肉檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 12, "name": "四季春檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+        {"line": 13, "name": "東方櫻花檸檬茶", "price": "78 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 52, "冰水": 470}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 87. 圓稼嚼感奶茶 台中一中店
+  restaurants.push({
+    id: "yizhong-087",
+    name: "圓稼嚼感奶茶 台中一中店",
+    kind: "飲品",
+    location: "一中商圈",
+    address: "臺中市北區一中街96號1樓01櫃（愛廣場）",
+    phone: "04-2229-5939",
+    source: "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9301%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJje5R5Gg9aTQRduwC8ZRo6As",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/5a4a78062756dd7d922e77e0-%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6%E4%B8%80%E4%B8%AD%E5%BA%97",
+    note: "提供波霸厚奶、紅烏龍鮮奶茶，也有水果茶、優多與果凍飲品。",
+    walking: {"address": "臺中市北區一中街96號1樓01櫃（愛廣場）", "source": "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9301%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJje5R5Gg9aTQRduwC8ZRo6As", "outMeters": 126.3, "backMeters": 126.3, "estimated": true, "note": "沿用同址商場的路程與參考點，不含櫃位間或樓層移動。", "point": [24.1493425, 120.6852026], "pointSource": "專案同址商場參考點"},
+    amenities: {"seats": false, "air": false, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9301%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJje5R5Gg9aTQRduwC8ZRo6As", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9301%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJje5R5Gg9aTQRduwC8ZRo6As", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/-68V9eo3QnC39_9AHLwhzQ", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/-68V9eo3QnC39_9AHLwhzQ",
+    photo: "assets/shops/shop-87.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/-68V9eo3QnC39_9AHLwhzQ",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-087"] = {"days": "週一至週日", "hours": "週一至週五 11:30–22:30，週六、週日 11:00–22:30", "closed": "無公休"};
+  storefrontMenus["yizhong-087"] = {
+    source: "https://www.ubereats.com/tw/store/%E5%9C%93%E7%A8%BC%E5%9A%BC%E6%84%9F%E5%A5%B6%E8%8C%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/-68V9eo3QnC39_9AHLwhzQ",
+    originalCount: 20, count: 20,
+    categories: [
+      ["果茶與果飲", [
+        {"line": 1, "name": "莓果美人膠原Q菓", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "果凍配料": 60, "莓果": 95, "冰水": 367}, "kwh": 0.043},
+        {"line": 2, "name": "西瓜四季春烏龍", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "其他水果": 80, "冰水": 442}, "kwh": 0.043},
+        {"line": 3, "name": "三顆蘋果の雨後紅", "price": "74 元", "grams": {"糖": 21, "乾茶葉": 7, "蘋果": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 6, "name": "八顆柳橙の綠", "price": "65 元", "grams": {"糖": 21, "乾茶葉": 7, "柑橘": 95, "冰水": 427}, "kwh": 0.043},
+        {"line": 10, "name": "鮮蘋阿里山青茶", "price": "60 元", "grams": {"糖": 21, "乾茶葉": 7, "蘋果": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 16, "name": "貴妃荔枝麥香", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "穀物": 12, "其他水果": 80, "冰水": 430}, "kwh": 0.043},
+      ]],
+      ["鮮乳飲品", [
+        {"line": 4, "name": "招牌の嚼感煮濃鮮奶茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "珍珠粉角": 70, "冰水": 237}, "kwh": 0.043},
+        {"line": 5, "name": "日曬煮濃鮮奶茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 7, "name": "紅烏龍鮮奶茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+        {"line": 9, "name": "波霸煮濃鮮奶茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "珍珠粉角": 70, "冰水": 237}, "kwh": 0.074},
+        {"line": 11, "name": "和穀蕎麥鮮奶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "穀物": 12, "冰水": 295}, "kwh": 0.043},
+        {"line": 12, "name": "麥香鮮奶茶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "穀物": 12, "冰水": 295}, "kwh": 0.043},
+        {"line": 14, "name": "錫蘭冰磚煮濃鮮奶", "price": "55 元", "grams": {"糖": 21, "乾茶葉": 7, "鮮奶": 215, "冰水": 307}, "kwh": 0.043},
+      ]],
+      ["調味茶飲", [
+        {"line": 8, "name": "優多綠膠原Q凍", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "發酵乳飲": 110, "果凍配料": 60, "冰水": 352}, "kwh": 0.043},
+        {"line": 13, "name": "頂級香草籽奶蓋", "price": "50 元", "grams": {"糖": 21, "乾茶葉": 7, "奶蓋": 60, "冰水": 462}, "kwh": 0.043},
+        {"line": 15, "name": "優多菌綠茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "發酵乳飲": 110, "冰水": 412}, "kwh": 0.043},
+        {"line": 17, "name": "招牌の嚼感厚奶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.043},
+        {"line": 18, "name": "錫蘭冰磚奶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "冰水": 488}, "kwh": 0.043},
+        {"line": 19, "name": "招牌の嚼感蕎麥", "price": "40 元", "grams": {"糖": 21, "乾茶葉": 7, "珍珠粉角": 70, "穀物": 12, "冰水": 440}, "kwh": 0.043},
+        {"line": 20, "name": "波霸厚奶茶", "price": "45 元", "grams": {"糖": 21, "乾茶葉": 7, "奶精": 34, "珍珠粉角": 70, "冰水": 418}, "kwh": 0.074},
+      ]],
+    ]
+  };
+
+  // 88. HUN 混義大利麵 一中店
+  restaurants.push({
+    id: "yizhong-088",
+    name: "HUN 混義大利麵 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段114號2樓",
+    phone: "04-2223-1080",
+    source: "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://inline.app/booking/-MyqLsCwhSNatFMaPll7%3Ainline-live-2/-MyqLsRwkxI3mfXXTuS5",
+    note: "二樓義式餐廳以橘醬搭配雞腿、脆皮豬與蛤蜊，另有麻奶和白醬選擇。",
+    walking: {"address": "臺中市北區三民路三段114號2樓", "source": "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=HUN%20%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F2%E6%A8%93", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/hun%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/w1ruAORWTVaJa-4R2Vvw-A",
+    photo: "assets/shops/shop-88.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/hun%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/w1ruAORWTVaJa-4R2Vvw-A",
+  });
+  businessHours["yizhong-088"] = {"days": "週一至週日", "hours": "11:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-088"] = {
+    source: "https://www.ubereats.com/tw/store/hun%E6%B7%B7%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/w1ruAORWTVaJa-4R2Vvw-A",
+    originalCount: 20, count: 20,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "橘醬美式雞腿肉", "price": "300 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 2, "name": "辣橘醬美式雞腿肉", "price": "300 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 3, "name": "橘醬胭脂脆皮豬", "price": "350 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 4, "name": "橘醬蛤蜊", "price": "300 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 5, "name": "卡拉奶青醬美式雞腿肉", "price": "300 元", "grams": {"乾麵": 105, "植物油": 32, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "香草": 10, "堅果": 10, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 6, "name": "辣橘醬胭脂脆皮豬", "price": "350 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "辣椒": 6, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 7, "name": "辣橘醬綜合海鮮", "price": "355 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 8, "name": "佩里斯奶油白醬美式雞腿肉", "price": "295 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 9, "name": "奶油蝦醬美式雞腿肉", "price": "275 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "蝦仁": 10}, "kwh": 0.24},
+        {"line": 10, "name": "蒜香辣味蛤蜊", "price": "270 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "辣椒": 6, "貝類": 105}, "kwh": 0.24},
+        {"line": 11, "name": "卡拉奶青醬蛤蜊", "price": "300 元", "grams": {"乾麵": 105, "植物油": 32, "蔬菜": 55, "醬料": 18, "雞肉": 52, "貝類": 52, "鮮奶油": 44, "鮮奶": 35, "香草": 10, "堅果": 10, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 12, "name": "佩里斯奶油白醬蛤蜊", "price": "295 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 13, "name": "凡爾賽麻奶美式雞腿肉", "price": "265 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 14, "name": "辣橘醬蛤蜊", "price": "300 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "貝類": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 15, "name": "凡爾賽麻奶胭脂脆皮豬", "price": "300 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 16, "name": "橘醬鮮蝦", "price": "330 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蝦仁": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 17, "name": "奶油蝦醬綜合海鮮", "price": "290 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "蝦仁": 10}, "kwh": 0.24},
+        {"line": 18, "name": "佩里斯奶油白醬綜合海鮮", "price": "350 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 19, "name": "奶油蝦醬胭脂脆皮豬", "price": "295 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "澱粉": 11, "香料": 2, "蝦仁": 10}, "kwh": 0.24},
+        {"line": 20, "name": "佩里斯奶油白醬胭脂脆皮豬", "price": "345 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+      ]],
+    ]
+  };
+
+  // 89. 雞肉本家 一中店
+  restaurants.push({
+    id: "yizhong-089",
+    name: "雞肉本家 一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段178號",
+    phone: "04-2222-2203",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA",
+    note: "雞肉飯可選雙倍肉量、咖哩或獅子頭，套餐可搭配時蔬、丸湯或果醋。",
+    walking: {"address": "臺中市北區三民路三段178號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA", "outMeters": 515.0, "backMeters": 515.0, "estimated": true, "note": "參考三民路三段161號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5178%E8%99%9F&query_place_id=ChIJp6ANbYc9aTQRSBT9GNXC5oA", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA",
+    photo: "assets/shops/shop-89.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA",
+  });
+  businessHours["yizhong-089"] = {"days": "週一至週日", "hours": "11:00–20:30", "closed": "無公休"};
+  storefrontMenus["yizhong-089"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%9B%9E%E8%82%89%E6%9C%AC%E5%AE%B6-%E4%B8%80%E4%B8%AD%E5%BA%97/Ni93lMvhWYe6j-MiJU3UEA",
+    originalCount: 20, count: 20,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "好吃雞肉飯", "price": "165 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 75}, "kwh": 0.205},
+        {"line": 2, "name": "雙倍雞肉飯", "price": "259 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 150}, "kwh": 0.205},
+        {"line": 3, "name": "獅子頭雞肉飯", "price": "229 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 75, "肉丸": 90}, "kwh": 0.205},
+        {"line": 4, "name": "雙倍雞肉飯套餐(時蔬+綜合丸湯)", "price": "339 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 150, "高湯": 225, "肉丸": 55}, "kwh": 0.205},
+        {"line": 5, "name": "咖哩雞肉飯", "price": "185 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 75}, "kwh": 0.205},
+        {"line": 6, "name": "好吃雞肉飯套餐(時蔬+綜合丸湯)", "price": "259 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "高湯": 225, "肉丸": 55}, "kwh": 0.205},
+        {"line": 7, "name": "獅子頭雞肉飯套餐(時蔬+綜合丸湯)", "price": "319 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "肉丸": 145, "高湯": 225}, "kwh": 0.205},
+        {"line": 8, "name": "雙倍雞肉飯套餐(時蔬+蘋果果醋)", "price": "355 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 150, "果汁": 65, "糖": 12, "冰水": 260}, "kwh": 0.205},
+        {"line": 9, "name": "獅子頭飯", "price": "165 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "肉丸": 90}, "kwh": 0.205},
+        {"line": 10, "name": "咖哩雞肉飯套餐(時蔬+綜合丸湯)", "price": "279 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "高湯": 225, "肉丸": 55}, "kwh": 0.205},
+        {"line": 11, "name": "雙倍雞肉飯套餐(時蔬+葡萄果醋)", "price": "355 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 150, "果汁": 65, "糖": 12, "冰水": 260}, "kwh": 0.205},
+        {"line": 12, "name": "獅子頭雞肉飯套餐(時蔬+葡萄果醋)", "price": "325 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "肉丸": 90, "果汁": 65, "糖": 12, "冰水": 260}, "kwh": 0.205},
+        {"line": 14, "name": "好吃雞肉飯套餐(時蔬+蘋果果醋)", "price": "269 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "果汁": 65, "糖": 12, "冰水": 260}, "kwh": 0.205},
+        {"line": 15, "name": "咖哩獅子頭飯", "price": "185 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "肉丸": 90}, "kwh": 0.205},
+        {"line": 17, "name": "獅子頭雞肉飯套餐(時蔬+蘋果果醋)", "price": "325 元", "grams": {"乾米": 85, "蔬菜": 160, "植物油": 6, "醬料": 14, "雞肉": 75, "肉丸": 90, "果汁": 65, "糖": 12, "冰水": 260}, "kwh": 0.205},
+        {"line": 19, "name": "咖哩醬飯", "price": "109 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14}, "kwh": 0.205},
+      ]],
+      ["單點與湯品", [
+        {"line": 13, "name": "好吃雞肉(份)", "price": "99 元", "grams": {"雞肉": 125, "醬料": 8}, "kwh": 0.11},
+        {"line": 20, "name": "綜合丸湯", "price": "89 元", "grams": {"高湯": 260, "肉丸": 70}, "kwh": 0.11, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+      ]],
+      ["果茶與果飲", [
+        {"line": 16, "name": "果漾果醋(葡萄)", "price": "99 元", "grams": {"糖": 21, "果汁": 95, "其他水果": 80, "冰水": 204}, "kwh": 0.043, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 18, "name": "果漾果醋(蘋果)", "price": "99 元", "grams": {"糖": 21, "果汁": 95, "蘋果": 110, "冰水": 174}, "kwh": 0.043, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+      ]],
+    ]
+  };
+
+  // 90. JAI 宅 一中店
+  restaurants.push({
+    id: "yizhong-090",
+    name: "JAI 宅 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段125號2樓",
+    phone: "04-2227-8666",
+    source: "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://inline.app/booking/-MRz-0f5qNkB6q-cZvur%3Ainline-live-2/-MWTBsd6nPPeELIcLaOw",
+    note: "義大利麵和燉飯可搭配松阪豬、烤雞腿或蛤蜊，也有鮮蔬野菇麵。",
+    walking: {"address": "臺中市北區三民路三段125號2樓", "source": "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "outMeters": 115.0, "backMeters": 115.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "商家或用餐紀錄提到內用座位。"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "分店用餐紀錄提到室內空調。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=JAI%20%E5%AE%85%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5125%E8%99%9F2%E6%A8%93", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/jai%E5%AE%85%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/8r7gH6a-SmSkouETSi6dkQ",
+    photo: "assets/shops/shop-90.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/jai%E5%AE%85%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/8r7gH6a-SmSkouETSi6dkQ",
+  });
+  businessHours["yizhong-090"] = {"days": "週一至週日", "hours": "11:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-090"] = {
+    source: "https://www.ubereats.com/tw/store/jai%E5%AE%85%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%BA%97/8r7gH6a-SmSkouETSi6dkQ",
+    originalCount: 31, count: 31,
+    categories: [
+      ["燉飯與焗烤飯", [
+        {"line": 1, "name": "Cheese奶油松阪豬飯", "price": "415 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 2, "name": "佩里斯白醬主廚烤雞腿飯", "price": "385 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 5, "name": "Cheese奶油紐奧良雞腿飯", "price": "330 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 7, "name": "松露奶油主廚烤雞腿飯", "price": "420 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 9, "name": "橘醬主廚烤雞腿飯", "price": "385 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 10, "name": "Cheese奶油主廚烤雞腿飯", "price": "400 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 11, "name": "橘醬爆炸蛤蜊飯", "price": "325 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 170, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 16, "name": "松露奶油爆炸蛤蜊飯", "price": "365 元", "grams": {"乾米": 90, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "貝類": 170, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+      ]],
+      ["義式主餐", [
+        {"line": 3, "name": "橘醬爆炸蛤蜊麵", "price": "325 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 170, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 4, "name": "法式白酒爆炸蛤蜊麵", "price": "325 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 170}, "kwh": 0.24},
+        {"line": 6, "name": "Cheese奶油松阪豬筆管麵", "price": "415 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 8, "name": "Cheese奶油松阪豬麵", "price": "415 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 12, "name": "橘醬主廚烤雞腿麵", "price": "385 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 13, "name": "蒜香辣味鮮蝦麵", "price": "335 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "辣椒": 6, "蝦仁": 105}, "kwh": 0.24},
+        {"line": 14, "name": "松露奶油松阪豬麵", "price": "435 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 15, "name": "橘醬松阪豬麵", "price": "405 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 17, "name": "麻辣奶油松阪豬筆管麵", "price": "405 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 18, "name": "墨西哥奶油莎莎松阪豬筆管麵", "price": "405 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 19, "name": "Cheese奶油主廚烤雞腿麵", "price": "400 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 20, "name": "松露奶油爆炸蛤蜊麵", "price": "365 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "貝類": 170, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 21, "name": "橘醬紐奧良雞腿麵", "price": "315 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "番茄": 58}, "kwh": 0.24},
+        {"line": 22, "name": "Cheese奶油紐奧良雞腿麵", "price": "330 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 23, "name": "Cheese奶油爆炸蛤蜊麵", "price": "335 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "起司": 25, "貝類": 170, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 24, "name": "蒜香辣味爆炸蛤蜊麵", "price": "315 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "辣椒": 6, "貝類": 170}, "kwh": 0.24},
+        {"line": 25, "name": "牛肝菌鮮蔬野菇麵", "price": "325 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "牛肉": 105}, "kwh": 0.24},
+        {"line": 26, "name": "麻辣奶油紐奧良雞腿麵", "price": "315 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 27, "name": "麻辣奶油爆炸蛤蜊麵", "price": "325 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "貝類": 170, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 28, "name": "麻辣奶油主廚烤雞腿麵", "price": "375 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 29, "name": "麻辣奶油松阪豬麵", "price": "405 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 30, "name": "墨西哥奶油莎莎爆炸蛤蜊麵", "price": "325 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 170, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 31, "name": "墨西哥奶油莎莎主廚烤雞腿麵", "price": "385 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+      ]],
+    ]
+  };
+
+  // 91. 鉄人麵倉
+  restaurants.push({
+    id: "yizhong-091",
+    name: "鉄人麵倉",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區育才北路18號",
+    phone: "0979-564-361",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.openrice.com/zh-tw/taichung/r-%E9%90%B5%E4%BA%BA%E9%BA%B5%E5%80%89-%E5%8C%97%E5%8D%80-%E6%97%A5%E5%BC%8F%E6%96%99%E7%90%86-%E6%97%A5%E5%BC%8F%E6%8B%89%E9%BA%B5-r427987",
+    note: "有南洋、椒麻、番茄湯麵與乾拌麵，另供應馬告肉燥飯和餛飩湯。",
+    walking: {"address": "臺中市北區育才北路18號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F", "outMeters": 388.0, "backMeters": 388.0, "estimated": true, "note": "參考育才北路42號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF18%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89/fJm5KUFdRl6IpT0K468qtw",
+    photo: "assets/shops/shop-91.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89/fJm5KUFdRl6IpT0K468qtw",
+  });
+  businessHours["yizhong-091"] = {"days": "週一至週日", "hours": "11:00–14:00、17:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-091"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%89%84%E4%BA%BA%E9%BA%B5%E5%80%89/fJm5KUFdRl6IpT0K468qtw",
+    originalCount: 14, count: 14,
+    categories: [
+      ["麵類", [
+        {"line": 1, "name": "鉄人湯麵套餐", "price": "135 元", "grams": {"鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7, "高湯": 320, "豬肉": 75, "蛋": 28}, "kwh": 0.212},
+        {"line": 2, "name": "南洋湯麵套餐", "price": "135 元", "grams": {"鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7, "高湯": 320, "豬肉": 75, "蛋": 28, "椰奶": 50}, "kwh": 0.212},
+        {"line": 3, "name": "四川椒麻湯麵套餐", "price": "135 元", "grams": {"辣椒": 6, "鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7, "高湯": 320, "豬肉": 75, "蛋": 28}, "kwh": 0.212},
+        {"line": 4, "name": "番茄湯麵套餐", "price": "135 元", "grams": {"番茄": 72, "鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7, "高湯": 320, "豬肉": 75, "蛋": 28}, "kwh": 0.212},
+        {"line": 7, "name": "鉄人拌麵", "price": "60 元", "grams": {"鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7}, "kwh": 0.212},
+        {"line": 8, "name": "燃舌拌麵", "price": "60 元", "grams": {"辣椒": 6, "鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7}, "kwh": 0.212},
+        {"line": 11, "name": "胡麻拌麵", "price": "60 元", "grams": {"芝麻醬": 22, "鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7}, "kwh": 0.212},
+        {"line": 12, "name": "麻醬拌麵", "price": "60 元", "grams": {"芝麻醬": 22, "鮮麵": 165, "醬料": 24, "蔬菜": 70, "植物油": 7}, "kwh": 0.212},
+      ]],
+      ["飯類與小點", [
+        {"line": 5, "name": "炸響鈴（炸餛飩）", "price": "65 元", "grams": {"餃類": 100, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.212},
+        {"line": 6, "name": "鉄人咖哩肉燥", "price": "110 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 85}, "kwh": 0.212},
+        {"line": 9, "name": "馬告肉燥飯", "price": "60 元", "grams": {"香草": 4, "乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 85}, "kwh": 0.212},
+        {"line": 10, "name": "炸雞柳咖哩", "price": "145 元", "grams": {"咖哩醬": 62, "乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 85, "澱粉": 11, "香料": 2}, "kwh": 0.212},
+        {"line": 13, "name": "紫菜蛋花餛飩湯（8顆）", "price": "65 元", "grams": {"餃類": 145, "海苔": 4, "高湯": 260, "蛋": 48}, "kwh": 0.212},
+        {"line": 14, "name": "炸鹹酥雞柳條", "price": "100 元", "grams": {"雞肉": 125, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.212},
+      ]],
+    ]
+  };
+
+  // 92. 橙 義大利麵
+  restaurants.push({
+    id: "yizhong-092",
+    name: "橙 義大利麵",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段120巷7號",
+    phone: "04-2225-2939",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/63174b5b7cc7fc3f1f52db99-%E6%A9%99-%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5",
+    note: "義大利麵有奶油檸檬雞肉、羅勒松子雞肉和白酒蛤蜊等搭配。",
+    walking: {"address": "臺中市北區三民路三段120巷7號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "outMeters": 96.0, "backMeters": 96.0, "estimated": true, "note": "參考三民路三段120巷1號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E6%A9%99%20%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5120%E5%B7%B77%E8%99%9F&query_place_id=ChIJkbyOeNM9aTQRtPQ8mJq3ZLc", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E6%A9%99%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88/4ZJA5tizWMeYvPOZqSdU2w",
+    photo: "assets/shops/shop-92.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E6%A9%99%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88/4ZJA5tizWMeYvPOZqSdU2w",
+  });
+  businessHours["yizhong-092"] = {"days": "週二至週日", "hours": "11:30–20:00", "closed": "週一公休"};
+  storefrontMenus["yizhong-092"] = {
+    source: "https://www.ubereats.com/tw/store/%E6%A9%99%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88/4ZJA5tizWMeYvPOZqSdU2w",
+    originalCount: 20, count: 20,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "奶油檸檬雞肉義大利麵套餐", "price": "190 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "柑橘": 14, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 2, "name": "羅勒松子雞肉義大利麵套餐", "price": "190 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "香草": 14, "雞肉": 105, "堅果": 10, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 3, "name": "奶油松露蕈菇義大利麵套餐", "price": "200 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "菇類": 45, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 4, "name": "奶油花枝明太子義大利麵套餐", "price": "220 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "魚肉": 52, "魷魚章魚": 52, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 5, "name": "小綠野菇雞肉義大利麵", "price": "220 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "菇類": 45, "雞肉": 105, "香草": 10, "堅果": 10}, "kwh": 0.24},
+        {"line": 6, "name": "奶油培根蕈菇義大利麵套餐", "price": "190 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "菇類": 45, "加工豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 7, "name": "奶油白酒蛤蜊義大利麵套餐", "price": "220 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 8, "name": "奶油海鮮總匯義大利麵套餐", "price": "240 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 9, "name": "奶油泡菜豬義大利麵套餐", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "泡菜": 40, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 10, "name": "奶油泡菜雞義大利麵套餐", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "泡菜": 40, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 11, "name": "奶油墨西哥辣醬豬義大利麵套餐", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "豬肉": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 12, "name": "奶油墨西哥香辣海鮮總匯義大利麵套餐", "price": "240 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "綜合海鮮": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 13, "name": "羅勒鮪魚義大利麵套餐", "price": "180 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "香草": 14, "魚肉": 105, "堅果": 10, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 14, "name": "羅勒白酒蛤蜊義大利麵套餐", "price": "220 元", "grams": {"乾麵": 105, "植物油": 20, "蔬菜": 55, "醬料": 18, "香草": 14, "貝類": 105, "堅果": 10, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 15, "name": "粉紅醬蛤蜊義大利麵套餐", "price": "220 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 130, "貝類": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 16, "name": "粉紅醬彩蔬雞肉義大利麵套餐", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 130, "雞肉": 105, "鮮奶油": 44, "鮮奶": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 17, "name": "番茄肉醬義大利麵套餐", "price": "170 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "牛肉": 35, "豬肉": 35, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 18, "name": "番茄培根德式香腸義大利麵套餐", "price": "200 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "加工豬肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 19, "name": "番茄酸辣雞肉義大利麵套餐", "price": "200 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "辣椒": 6, "番茄": 72, "雞肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+        {"line": 20, "name": "番茄鮪魚義大利麵套餐", "price": "180 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "番茄": 72, "魚肉": 105, "冰水": 290, "乾茶葉": 4, "糖": 15}, "kwh": 0.32},
+      ]],
+    ]
+  };
+
+  // 93. 一中飯飯
+  restaurants.push({
+    id: "yizhong-093",
+    name: "一中飯飯",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區育才南街1號",
+    phone: "04-2220-2889",
+    source: "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "時段以分店點餐頁為準。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://shop.ichefpos.com/store/M9C4v1jZ/information",
+    note: "燒肉、雞腿、牛五花可選單主菜或雙拼，也有青花魚飯和茶碗蒸。",
+    walking: {"address": "臺中市北區育才南街1號", "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F", "outMeters": 157.0, "backMeters": 157.0, "estimated": true, "note": "參考育才街27號之1、育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E9%A3%AF%E9%A3%AF%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%971%E8%99%9F", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/%E9%A3%AF%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/9ID7BGBLTJG8QktalOujDA",
+    photo: "assets/shops/shop-93.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/%E9%A3%AF%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/9ID7BGBLTJG8QktalOujDA",
+  });
+  businessHours["yizhong-093"] = {"days": "週一至週日", "hours": "週一至週五 11:00–14:00、17:00–20:00，週六、週日 11:00–15:30、16:30–20:00", "closed": "無公休"};
+  storefrontMenus["yizhong-093"] = {
+    source: "https://www.ubereats.com/tw-en/store/%E9%A3%AF%E9%A3%AF-%E4%B8%80%E4%B8%AD%E5%BA%97/9ID7BGBLTJG8QktalOujDA",
+    originalCount: 10, count: 10,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "招牌燒肉飯", "price": "240 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 115}, "kwh": 0.205},
+        {"line": 2, "name": "極致雞腿飯", "price": "257 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 115}, "kwh": 0.205},
+        {"line": 3, "name": "黃金唐揚雞腿飯", "price": "200 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 115, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 4, "name": "燒肉黃金唐揚雞雙拼飯", "price": "359 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "雞肉": 88, "豬肉": 88, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 5, "name": "極致燒肉雞腿雙拼飯", "price": "359 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "雞肉": 88, "豬肉": 88}, "kwh": 0.205},
+        {"line": 6, "name": "炙燒牛五花飯", "price": "278 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 115}, "kwh": 0.205},
+        {"line": 7, "name": "鹽烤青花魚飯", "price": "240 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "魚肉": 115}, "kwh": 0.205},
+        {"line": 8, "name": "牛五花黃金唐揚雞雙拼飯", "price": "434 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "牛肉": 88, "雞肉": 88, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 10, "name": "牛五花雞腿雙拼飯", "price": "434 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "牛肉": 88, "雞肉": 88}, "kwh": 0.205},
+      ]],
+      ["單點與湯品", [
+        {"line": 9, "name": "茶碗蒸", "price": "65 元", "grams": {"蛋": 55, "高湯": 75}, "kwh": 0.11},
+      ]],
+    ]
+  };
+
+  // 94. 星空 Stellato 一中店
+  restaurants.push({
+    id: "yizhong-094",
+    name: "星空 Stellato 一中店",
+    kind: "麵食",
+    location: "一中商圈",
+    address: "臺中市北區育才街6巷3之3號",
+    phone: "04-2225-0633",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://inline.app/booking/-NtEIX_aks1QjhuS6FI8%3Ainline-live-3/-NtEIXm9w8VJERxlcnkZ",
+    note: "義式主餐可選嫩肩牛、嫩雞、蛤蜊或野菇，另有排餐與沙拉。",
+    walking: {"address": "臺中市北區育才街6巷3之3號", "source": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "outMeters": 117.2, "backMeters": 117.2, "estimated": true, "note": "參考育才街6巷3號之2的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E7%A9%BA%20Stellato%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%976%E5%B7%B73%E4%B9%8B3%E8%99%9F&query_place_id=ChIJcyrGVcs9aTQRQ9f_Si2OxCg", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E6%98%9F%E7%A9%BAstellato-%E4%B8%80%E4%B8%AD%E5%BA%97/IxVk250rT2iaYPnlSwodNw",
+    photo: "assets/shops/shop-94.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E6%98%9F%E7%A9%BAstellato-%E4%B8%80%E4%B8%AD%E5%BA%97/IxVk250rT2iaYPnlSwodNw",
+  });
+  businessHours["yizhong-094"] = {"days": "週一至週日", "hours": "11:30–21:00", "closed": "無公休"};
+  storefrontMenus["yizhong-094"] = {
+    source: "https://www.ubereats.com/tw/store/%E6%98%9F%E7%A9%BAstellato-%E4%B8%80%E4%B8%AD%E5%BA%97/IxVk250rT2iaYPnlSwodNw",
+    originalCount: 20, count: 20,
+    categories: [
+      ["義式主餐", [
+        {"line": 1, "name": "奶油蒜香嫩肩牛（義式主餐）", "price": "375 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蔥蒜": 9, "牛肉": 105, "鮮奶油": 44, "鮮奶": 35}, "kwh": 0.24},
+        {"line": 2, "name": "嫩雞（義式主餐）", "price": "230 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105}, "kwh": 0.24},
+        {"line": 3, "name": "培根（義式主餐）", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 4, "name": "香煎雞腿排（義式主餐）", "price": "310 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "雞肉": 105}, "kwh": 0.24},
+        {"line": 5, "name": "脆皮唐揚雞（義式主餐）", "price": "290 元", "grams": {"乾麵": 105, "植物油": 24, "蔬菜": 55, "醬料": 18, "雞肉": 105, "澱粉": 11, "香料": 2}, "kwh": 0.24},
+        {"line": 7, "name": "蛤蜊（義式主餐）", "price": "230 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 105}, "kwh": 0.24},
+        {"line": 8, "name": "肉腸（義式主餐）", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 105}, "kwh": 0.24},
+        {"line": 9, "name": "星空香煎蝦（義式主餐）", "price": "370 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "蝦仁": 105}, "kwh": 0.24},
+        {"line": 10, "name": "野菇（義式主餐）", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "菇類": 45}, "kwh": 0.24},
+        {"line": 11, "name": "很多很多蛤蜊（義式主餐）", "price": "340 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "貝類": 170}, "kwh": 0.24},
+        {"line": 12, "name": "海鮮總匯（義式主餐）", "price": "345 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "綜合海鮮": 105}, "kwh": 0.24},
+        {"line": 17, "name": "超巨大培根（義式主餐）", "price": "330 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 55, "醬料": 18, "加工豬肉": 170}, "kwh": 0.24},
+        {"line": 19, "name": "鄉村南瓜（義式主餐）", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18, "根菜": 55}, "kwh": 0.24},
+        {"line": 20, "name": "義式田園鄉村（義式主餐）", "price": "210 元", "grams": {"乾麵": 105, "植物油": 12, "蔬菜": 130, "醬料": 18}, "kwh": 0.24},
+      ]],
+      ["排餐", [
+        {"line": 6, "name": "嫩肩牛排排餐(附濃湯)", "price": "375 元", "grams": {"高湯": 155, "鮮奶": 45, "馬鈴薯": 95, "植物油": 12, "蔬菜": 55, "醬料": 18, "牛肉": 170}, "kwh": 0.355},
+        {"line": 18, "name": "脆皮唐揚雞排餐(附濃湯)", "price": "290 元", "grams": {"高湯": 155, "鮮奶": 45, "馬鈴薯": 95, "植物油": 24, "蔬菜": 55, "醬料": 18, "雞肉": 170, "澱粉": 11, "香料": 2}, "kwh": 0.355},
+      ]],
+      ["小點", [
+        {"line": 13, "name": "綜合炸物", "price": "280 元", "grams": {"雞肉": 115, "馬鈴薯": 95, "魚肉": 65, "澱粉": 30, "植物油": 33, "香料": 2}, "kwh": 0.175},
+        {"line": 14, "name": "唐揚雞 (單點)", "price": "180 元", "grams": {"雞肉": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+        {"line": 15, "name": "經典嫩雞沙拉", "price": "170 元", "grams": {"蔬菜": 130, "雞肉": 85, "沙拉醬": 22}, "kwh": 0.175},
+        {"line": 16, "name": "炸雞翅", "price": "160 元", "grams": {"雞肉": 130, "澱粉": 14, "植物油": 16, "香料": 2}, "kwh": 0.175},
+      ]],
+    ]
+  };
+
+  // 95. 饕饌小食堂 烤肉飯糰
+  restaurants.push({
+    id: "yizhong-095",
+    name: "饕饌小食堂 烤肉飯糰",
+    kind: "小吃",
+    location: "一中商圈",
+    address: "臺中市北區育才南街33號 F2 攤位",
+    phone: "0970-130-559",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.findglocal.com/TW/Taichung/214539795254272/饕饌小食堂-烤肉飯糰(燒餅)",
+    note: "烤肉可選飯糰或燒餅，提供牛、豬、雞和泡菜等口味。",
+    walking: {"address": "臺中市北區育才南街33號 F2 攤位", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "outMeters": 293.0, "backMeters": 293.0, "estimated": true, "note": "參考育才南街31號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": false, "air": false, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "按公開資料的外帶型態推估，不含店外公共座椅。", "estimated"],
+      air: [false, "https://www.google.com/maps/search/?api=1&query=%E9%A5%95%E9%A5%8C%E5%B0%8F%E9%A3%9F%E5%A0%82%20%E7%83%A4%E8%82%89%E9%A3%AF%E7%B3%B0%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8D%97%E8%A1%9733%E8%99%9F%20F2%20%E6%94%A4%E4%BD%8D&query_place_id=ChIJk5p0EGk9aTQRtjD3e8wD8A0", "按外帶取餐型態推估，僅計顧客用餐區冷氣。", "estimated"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%A5%95%E9%A5%8C%E7%83%A4%E8%82%89%E9%A3%AF%E5%9C%98-%E7%83%A4%E8%82%89%E7%87%92%E9%A4%85/f6ikKBKbUWSvXECurs4_-w",
+    photo: "assets/shops/shop-95.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%A5%95%E9%A5%8C%E7%83%A4%E8%82%89%E9%A3%AF%E5%9C%98-%E7%83%A4%E8%82%89%E7%87%92%E9%A4%85/f6ikKBKbUWSvXECurs4_-w",
+    capacityNote: "外帶型門市以 0 席推估，不含公共座位。",
+  });
+  businessHours["yizhong-095"] = {"days": "週二至週日", "hours": "11:00–21:30", "closed": "週一公休"};
+  storefrontMenus["yizhong-095"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E9%A5%95%E9%A5%8C%E7%83%A4%E8%82%89%E9%A3%AF%E5%9C%98-%E7%83%A4%E8%82%89%E7%87%92%E9%A4%85/f6ikKBKbUWSvXECurs4_-w",
+    originalCount: 9, count: 9,
+    categories: [
+      ["飯糰與燒餅", [
+        {"line": 1, "name": "泡菜燒餅", "price": "65 元", "grams": {"泡菜": 40, "餅皮": 82, "蛋": 30, "蔬菜": 25, "醬料": 10}, "kwh": 0.146, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 2, "name": "泡菜飯糰(蛋奶素)", "price": "75 元", "grams": {"泡菜": 40, "乾米": 82, "蛋": 30, "蔬菜": 25, "醬料": 10}, "kwh": 0.146, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 3, "name": "牛肉烤肉飯糰", "price": "85 元", "grams": {"乾米": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "牛肉": 28, "豬肉": 28}, "kwh": 0.146},
+        {"line": 4, "name": "牛肉烤肉燒餅", "price": "80 元", "grams": {"餅皮": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "牛肉": 28, "豬肉": 28}, "kwh": 0.146},
+        {"line": 5, "name": "泡菜（單點）", "price": "25 元", "grams": {"泡菜": 95}, "kwh": 0.025},
+        {"line": 6, "name": "豬肉烤肉飯糰", "price": "80 元", "grams": {"乾米": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "豬肉": 55}, "kwh": 0.146},
+        {"line": 7, "name": "雞肉烤肉飯糰", "price": "80 元", "grams": {"乾米": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "雞肉": 28, "豬肉": 28}, "kwh": 0.146},
+        {"line": 8, "name": "豬肉烤肉燒餅", "price": "75 元", "grams": {"餅皮": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "豬肉": 55}, "kwh": 0.146},
+        {"line": 9, "name": "雞肉烤肉燒餅", "price": "75 元", "grams": {"餅皮": 82, "蛋": 30, "蔬菜": 25, "醬料": 10, "雞肉": 28, "豬肉": 28}, "kwh": 0.146},
+      ]],
+    ]
+  };
+
+  // 96. 食的初 職人炸蛋雞魯飯 一中店
+  restaurants.push({
+    id: "yizhong-096",
+    name: "食的初 職人炸蛋雞魯飯 一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段126巷3號1樓",
+    phone: "",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。一中商圈名錄亦作「食的初職人雞魯飯」，未查得可核實的分店專線。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://yizhong.taiwan-hong.com/store_detail.php",
+    note: "半熟炸蛋搭配蔥油雞肉飯、雞滷飯或椒麻滷肉飯，另有冷泡青茶和果露飲。",
+    walking: {"address": "臺中市北區三民路三段126巷3號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ", "outMeters": 122.0, "backMeters": 122.0, "estimated": true, "note": "參考三民路三段126巷4號的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E7%9A%84%E5%88%9D%20%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5126%E5%B7%B73%E8%99%9F1%E6%A8%93&query_place_id=ChIJcUXpGPw9aTQR7A5Y2SRwJeQ", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.ubereats.com/tw/store/%E9%A3%9F%E7%9A%84%E5%88%9D%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF/reRxaZpEW6qoQqxc3cYDOw", "平台可見飲品或含飲品的餐點。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%A3%9F%E7%9A%84%E5%88%9D%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF/reRxaZpEW6qoQqxc3cYDOw",
+    photo: "assets/shops/shop-96.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%A3%9F%E7%9A%84%E5%88%9D%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF/reRxaZpEW6qoQqxc3cYDOw",
+  });
+  businessHours["yizhong-096"] = {"days": "週一至週日", "hours": "週一 11:00–19:30，週二至週日 11:00–19:20", "closed": "無公休"};
+  storefrontMenus["yizhong-096"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%A3%9F%E7%9A%84%E5%88%9D%E8%81%B7%E4%BA%BA%E7%82%B8%E8%9B%8B%E9%9B%9E%E9%AD%AF%E9%A3%AF/reRxaZpEW6qoQqxc3cYDOw",
+    originalCount: 11, count: 11,
+    categories: [
+      ["主餐", [
+        {"line": 1, "name": "大滿足滴汁半熟炸蛋 超人氣綜合雞滷飯", "price": "119 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "雞肉": 55, "豬肉": 42}, "kwh": 0.205},
+        {"line": 2, "name": "大滿足滴汁半熟炸蛋 招牌熬煉蔥油雞肉飯", "price": "108 元", "grams": {"蔥蒜": 9, "乾米": 85, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "雞肉": 95}, "kwh": 0.205},
+        {"line": 3, "name": "小份招牌炸蛋熬煉蔥油雞肉飯", "price": "75 元", "grams": {"蔥蒜": 9, "乾米": 60, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "雞肉": 60}, "kwh": 0.205},
+        {"line": 4, "name": "大滿足滴汁半熟炸蛋 罪惡椒麻滷肉飯", "price": "98 元", "grams": {"辣椒": 6, "乾米": 85, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "豬肉": 95}, "kwh": 0.205},
+        {"line": 5, "name": "小份炸蛋罪惡椒麻滷肉飯", "price": "69 元", "grams": {"辣椒": 6, "乾米": 60, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "豬肉": 60}, "kwh": 0.205},
+        {"line": 6, "name": "小份炸蛋傳統秘香肉燥飯", "price": "69 元", "grams": {"乾米": 60, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "豬肉": 60}, "kwh": 0.205},
+        {"line": 7, "name": "大滿足滴汁半熟炸蛋 傳統秘香肉燥飯", "price": "88 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 13, "醬料": 14, "蛋": 50, "豬肉": 95}, "kwh": 0.205},
+      ]],
+      ["茶飲", [
+        {"line": 8, "name": "高山冷泡青茶", "price": "40 元", "grams": {"糖": 21, "乾茶葉": 7, "冰水": 372}, "kwh": 0.043},
+      ]],
+      ["果茶與果飲", [
+        {"line": 9, "name": "香檳葡萄果露飲", "price": "40 元", "grams": {"糖": 21, "果汁": 95, "其他水果": 80, "冰水": 204}, "kwh": 0.043},
+        {"line": 10, "name": "冬瓜檸檬露", "price": "40 元", "grams": {"糖": 12, "糖漿": 32, "柑橘": 52, "冰水": 304}, "kwh": 0.043},
+        {"line": 11, "name": "陽光柳橙果露飲", "price": "40 元", "grams": {"糖": 21, "果汁": 95, "柑橘": 95, "冰水": 189}, "kwh": 0.043},
+      ]],
+    ]
+  };
+
+  // 97. 開運炸雞滷肉飯 一中總店
+  restaurants.push({
+    id: "yizhong-097",
+    name: "開運炸雞滷肉飯 一中總店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段114號",
+    phone: "0980-740-508",
+    source: "https://www.google.com/maps/search/?api=1&query=%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F&query_place_id=ChIJh6ousgU9aTQRKUv_prPb1SQ",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "時段以分店點餐頁為準。電話採用分店線上點餐頁的號碼。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://shop.ichefpos.com/store/KKN2GTTA/information",
+    note: "滷肉飯或打拋豬便當可搭配雞翅、無骨雞塊或大豬排。",
+    walking: {"address": "臺中市北區三民路三段114號", "source": "https://www.google.com/maps/search/?api=1&query=%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF%20%E4%B8%80%E4%B8%AD%E7%B8%BD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5114%E8%99%9F&query_place_id=ChIJh6ousgU9aTQRKUv_prPb1SQ", "outMeters": 30.0, "backMeters": 30.0, "estimated": true, "note": "參考三民路三段112號之1的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": null, "air": null, "drink": null, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [null, null, "未查到此分店的明確資料。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [null, null, "未查到此分店的明確資料。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF/Az6YabEqVOutKcq9Xxf-3g",
+    photo: "assets/shops/shop-97.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF/Az6YabEqVOutKcq9Xxf-3g",
+  });
+  businessHours["yizhong-097"] = {"days": "週一至週日", "hours": "11:00–19:00", "closed": "無公休"};
+  storefrontMenus["yizhong-097"] = {
+    source: "https://www.ubereats.com/tw/store/%E9%96%8B%E9%81%8B%E7%82%B8%E9%9B%9E%E6%BB%B7%E8%82%89%E9%A3%AF/Az6YabEqVOutKcq9Xxf-3g",
+    originalCount: 12, count: 12,
+    categories: [
+      ["單點與湯品", [
+        {"line": 1, "name": "炸雞(翅)", "price": "154 元", "grams": {"雞肉": 155, "澱粉": 16, "植物油": 18, "香料": 2}, "kwh": 0.11, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 2, "name": "比臉大豬排", "price": "154 元", "grams": {"豬肉": 155, "澱粉": 16, "植物油": 18, "香料": 2}, "kwh": 0.11, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 3, "name": "無骨炸雞塊", "price": "154 元", "grams": {"雞肉": 155, "澱粉": 16, "植物油": 18, "香料": 2}, "kwh": 0.11, "note": "平台可能有促銷，份量按單份估算，未自動納入贈品。"},
+        {"line": 12, "name": "蛋", "price": "18 元", "grams": {"蛋": 55}, "kwh": 0.11},
+      ]],
+      ["主餐", [
+        {"line": 4, "name": "雞(翅)打拋豬飯便當", "price": "118 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 55, "雞肉": 110, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 5, "name": "比臉大打拋豬飯便當", "price": "140 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 205, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 6, "name": "炸雞打拋豬飯便當", "price": "118 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 55, "雞肉": 110, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 7, "name": "炸雞滷肉飯便當", "price": "154 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 55, "雞肉": 110, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 8, "name": "大豬排滷肉飯便當", "price": "185 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 205, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 9, "name": "滷肉飯便當", "price": "92 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 55}, "kwh": 0.205},
+        {"line": 10, "name": "雞(翅)滷肉飯便當", "price": "154 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 18, "醬料": 14, "豬肉": 55, "雞肉": 110, "澱粉": 11, "香料": 2}, "kwh": 0.205},
+        {"line": 11, "name": "打拋豬飯便當", "price": "108 元", "grams": {"乾米": 85, "蔬菜": 85, "植物油": 6, "醬料": 14, "豬肉": 55}, "kwh": 0.205},
+      ]],
+    ]
+  };
+
+  // 98. 摸摸韓食堂 台中一中店
+  restaurants.push({
+    id: "yizhong-098",
+    name: "摸摸韓食堂 台中一中店",
+    kind: "飯類",
+    location: "一中商圈",
+    address: "臺中市北區育才街3巷2號1樓",
+    phone: "04-2229-6689",
+    source: "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間與公休依商家一週時段整理。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://ifoodie.tw/restaurant/652e39d2eb74c4a956e871c8-%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82-%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97",
+    note: "韓式海苔飯捲有招牌和辣豬肉口味，另有炒年糕、魚板湯及豆腐鍋。",
+    walking: {"address": "臺中市北區育才街3巷2號1樓", "source": "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "outMeters": 260.0, "backMeters": 260.0, "estimated": true, "note": "參考育才街3巷4號之6的既有步行距離，依鄰近街廓估算往返，不含樓層移動。實際路線請以導航為準。"},
+    amenities: {"seats": true, "air": null, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "商家或用餐紀錄提到內用座位。"],
+      air: [null, null, "未查到此分店的明確資料。"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82%20%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E8%A1%973%E5%B7%B72%E8%99%9F1%E6%A8%93&query_place_id=ChIJ0-ZlezQ9aTQR2Vu4J4SImtA", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82-%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2-%E5%B0%8F%E5%90%83/kbzMnwVuU5qMrdVGAI5AbQ",
+    photo: "assets/shops/shop-98.jpg",
+    photoSource: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82-%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2-%E5%B0%8F%E5%90%83/kbzMnwVuU5qMrdVGAI5AbQ",
+  });
+  businessHours["yizhong-098"] = {"days": "週一至週日", "hours": "11:30–14:30、16:30–20:30", "closed": "無公休"};
+  storefrontMenus["yizhong-098"] = {
+    source: "https://www.ubereats.com/tw/store/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88-%E6%91%B8%E6%91%B8%E9%9F%93%E9%A3%9F%E5%A0%82-%E9%9F%93%E5%BC%8F%E9%A3%AF%E6%8D%B2-%E5%B0%8F%E5%90%83/kbzMnwVuU5qMrdVGAI5AbQ",
+    originalCount: 12, count: 12,
+    categories: [
+      ["鍋物與湯品", [
+        {"line": 1, "name": "韓式豆腐鍋", "price": "310 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "豬肉": 60}, "kwh": 0.28},
+        {"line": 6, "name": "韓式辣牛肉湯", "price": "310 元", "grams": {"辣椒": 6, "高湯": 320, "蔬菜": 65, "醬料": 25, "牛肉": 105}, "kwh": 0.28},
+        {"line": 9, "name": "韓式年糕湯", "price": "290 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "年糕": 120, "魚漿製品": 55}, "kwh": 0.28},
+        {"line": 10, "name": "魚板湯", "price": "99 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "魚漿製品": 55}, "kwh": 0.28},
+        {"line": 12, "name": "雪濃湯", "price": "310 元", "grams": {"高湯": 320, "蔬菜": 65, "醬料": 25, "牛肉": 65}, "kwh": 0.28},
+      ]],
+      ["韓式料理", [
+        {"line": 2, "name": "摸摸招牌海苔飯捲", "price": "200 元", "grams": {"乾米": 75, "蔬菜": 65, "蛋": 24, "海苔": 5, "醬料": 14, "豬肉": 24}, "kwh": 0.18},
+        {"line": 3, "name": "雙醬辣炒年糕(小)", "price": "150 元", "grams": {"辣椒": 6, "高湯": 100, "蔬菜": 65, "醬料": 25, "年糕": 120, "魚漿製品": 55}, "kwh": 0.18},
+        {"line": 4, "name": "炸海苔捲", "price": "90 元", "grams": {"海苔": 5, "冬粉": 55, "蔬菜": 25, "澱粉": 12, "植物油": 13, "香料": 2}, "kwh": 0.18},
+        {"line": 5, "name": "辣豬肉海苔飯捲", "price": "195 元", "grams": {"辣椒": 6, "乾米": 75, "蔬菜": 65, "蛋": 24, "海苔": 5, "醬料": 14, "豬肉": 55}, "kwh": 0.18},
+        {"line": 7, "name": "甜辣辣炒年糕拉麵", "price": "220 元", "grams": {"辣椒": 6, "高湯": 100, "蔬菜": 65, "醬料": 25, "油炸麵": 95, "年糕": 120, "魚漿製品": 55}, "kwh": 0.18},
+        {"line": 8, "name": "雙醬辣炒年糕(大)", "price": "195 元", "grams": {"辣椒": 6, "高湯": 100, "蔬菜": 65, "醬料": 25, "年糕": 220, "魚漿製品": 55}, "kwh": 0.18},
+        {"line": 11, "name": "韓式豆腐海鮮鍋", "price": "349 元", "grams": {"高湯": 360, "蔬菜": 140, "菇類": 30, "豆腐": 55, "綜合鍋料": 70, "醬料": 24, "乾米": 58, "綜合海鮮": 100}, "kwh": 0.28},
+      ]],
+    ]
+  };
+
+  // 99. EATPIZZA 易披薩 一中店
+  restaurants.push({
+    id: "yizhong-099",
+    name: "EATPIZZA 易披薩 一中店",
+    kind: "咖啡與輕食",
+    location: "一中商圈",
+    address: "臺中市北區一中街96號1樓08櫃（愛廣場）",
+    phone: "0981-225-676",
+    source: "https://www.google.com/maps/search/?api=1&query=EATPIZZA%20%E6%98%93%E6%8A%AB%E8%96%A9%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9308%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJs0I1Cv49aTQRs7ULowKCAxM",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.eatpizza.com.tw/store",
+    note: "個人披薩有夏威夷、地瓜和牛排等口味，也可選炸雞與披薩組合。",
+    walking: {"address": "臺中市北區一中街96號1樓08櫃（愛廣場）", "source": "https://www.google.com/maps/search/?api=1&query=EATPIZZA%20%E6%98%93%E6%8A%AB%E8%96%A9%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9308%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJs0I1Cv49aTQRs7ULowKCAxM", "outMeters": 126.3, "backMeters": 126.3, "estimated": true, "note": "沿用同址商場的路程與參考點，不含櫃位間或樓層移動。", "point": [24.1493425, 120.6852026], "pointSource": "專案同址商場參考點"},
+    amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=EATPIZZA%20%E6%98%93%E6%8A%AB%E8%96%A9%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9308%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJs0I1Cv49aTQRs7ULowKCAxM", "以愛廣場美食區共用座位估算，依商場開放情況而定。", "shared"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=EATPIZZA%20%E6%98%93%E6%8A%AB%E8%96%A9%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9308%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJs0I1Cv49aTQRs7ULowKCAxM", "以美食區共用空調推估。", "shared"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=EATPIZZA%20%E6%98%93%E6%8A%AB%E8%96%A9%20%E4%B8%80%E4%B8%AD%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%9796%E8%99%9F1%E6%A8%9308%E6%AB%83%EF%BC%88%E6%84%9B%E5%BB%A3%E5%A0%B4%EF%BC%89&query_place_id=ChIJs0I1Cv49aTQRs7ULowKCAxM", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw-en/store/eatpizza-%E6%98%93%E6%8A%AB%E8%96%A9-%E4%B8%80%E4%B8%AD%E5%BA%97/RJxPYh7_WBigJCL6ujPzVA",
+    photo: "assets/shops/shop-99.jpg",
+    photoSource: "https://www.ubereats.com/tw-en/store/eatpizza-%E6%98%93%E6%8A%AB%E8%96%A9-%E4%B8%80%E4%B8%AD%E5%BA%97/RJxPYh7_WBigJCL6ujPzVA",
+  });
+  businessHours["yizhong-099"] = {"days": "週一至週日", "hours": "11:00–22:00", "closed": "無公休"};
+  storefrontMenus["yizhong-099"] = {
+    source: "https://www.ubereats.com/tw-en/store/eatpizza-%E6%98%93%E6%8A%AB%E8%96%A9-%E4%B8%80%E4%B8%AD%E5%BA%97/RJxPYh7_WBigJCL6ujPzVA",
+    originalCount: 26, count: 26,
+    categories: [
+      ["披薩", [
+        {"line": 1, "name": "原味炸雞+披薩組合", "price": "189 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 25, "雞肉": 135, "澱粉": 15, "香料": 2, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 2, "name": "雪花起司炸雞+披薩組合", "price": "219 元", "grams": {"麵粉": 105, "起司": 90, "番茄": 27, "植物油": 25, "雞肉": 135, "澱粉": 15, "香料": 2, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 3, "name": "義式臘腸披薩套餐", "price": "229 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "加工豬肉": 65, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 4, "name": "青醬蝦肉培根披薩套餐", "price": "239 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "蝦仁": 32, "加工豬肉": 32, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 5, "name": "夏威夷披薩套餐", "price": "199 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "其他水果": 48, "加工豬肉": 35, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 6, "name": "起司三重奏披薩套餐", "price": "219 元", "grams": {"麵粉": 105, "起司": 90, "番茄": 27, "植物油": 9, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 7, "name": "總匯披薩套餐", "price": "239 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "蔬菜": 60, "加工豬肉": 50, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 9, "name": "蔬食披薩(五辛素) 套餐", "price": "199 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "蔬菜": 60, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 10, "name": "夏威夷披薩", "price": "145 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "其他水果": 48, "加工豬肉": 35}, "kwh": 0.28},
+        {"line": 11, "name": "甜地瓜披薩", "price": "172 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "地瓜": 55}, "kwh": 0.28},
+        {"line": 12, "name": "紐奧良雞肉披薩套餐", "price": "239 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "雞肉": 65, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 13, "name": "瑪格麗特披薩套餐", "price": "189 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 15, "name": "牛排披薩", "price": "198 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "牛肉": 65}, "kwh": 0.28},
+        {"line": 16, "name": "雙重起司培根披薩套餐", "price": "229 元", "grams": {"麵粉": 105, "起司": 90, "番茄": 27, "植物油": 9, "加工豬肉": 65, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 17, "name": "甜地瓜披薩套餐", "price": "219 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "地瓜": 55, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 18, "name": "甜味炸雞+披薩組合", "price": "219 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 25, "雞肉": 135, "澱粉": 15, "香料": 2, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 19, "name": "牛排披薩套餐", "price": "239 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "牛肉": 65, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 20, "name": "甜玉米披薩套餐", "price": "199 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "玉米": 58, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 24, "name": "甜味炸雞披薩套餐", "price": "239 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 25, "雞肉": 135, "澱粉": 15, "香料": 2, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 25, "name": "阿羅哈披薩套餐", "price": "219 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "其他水果": 48, "加工豬肉": 35, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+        {"line": 26, "name": "地瓜培根披薩套餐", "price": "229 元", "grams": {"麵粉": 105, "起司": 48, "番茄": 27, "植物油": 9, "加工豬肉": 65, "地瓜": 55, "汽水": 330, "馬鈴薯": 75}, "kwh": 0.28},
+      ]],
+      ["單點", [
+        {"line": 8, "name": "起司紅醬義大利麵", "price": "198 元", "grams": {"乾麵": 95, "起司": 42, "番茄": 85, "植物油": 9}, "kwh": 0.165},
+        {"line": 14, "name": "雪花起司炸雞", "price": "92 元", "grams": {"雞肉": 170, "起司": 30, "澱粉": 19, "植物油": 20, "香料": 2}, "kwh": 0.165},
+        {"line": 21, "name": "炸洋蔥圈", "price": "73 元", "grams": {"蔬菜": 110, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.165},
+        {"line": 22, "name": "地瓜薯條", "price": "73 元", "grams": {"地瓜": 110, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.165},
+        {"line": 23, "name": "玉米布丁酥", "price": "73 元", "grams": {"布丁": 110, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.165},
+      ]],
+    ]
+  };
+
+  // 100. bb.q CHICKEN 中友百貨店
+  restaurants.push({
+    id: "yizhong-100",
+    name: "bb.q CHICKEN 中友百貨店",
+    kind: "炸物",
+    location: "一中商圈",
+    address: "臺中市北區三民路三段161號B棟B2",
+    phone: "04-2227-1397",
+    source: "https://www.google.com/maps/search/?api=1&query=bb.q%20CHICKEN%20%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5161%E8%99%9FB%E6%A3%9FB2&query_place_id=ChIJv5Yr1D49aTQRAH1lTTOYnnk",
+    sourceName: "商家地圖",
+    checkedOn: "2026-12-26",
+    review: "營業時間依品牌門市公告。已比對分店地址與公開餐單。特殊日期或臨時店休以現場公告為準。",
+    reviewSource: "https://www.bbqchicken.com.tw/location.aspx",
+    note: "位於中友百貨地下二樓，韓式炸雞有去骨、雞翅與拼盤，另有冬粉捲和燉排骨湯。",
+    walking: {"address": "臺中市北區三民路三段161號B棟B2", "source": "https://www.google.com/maps/search/?api=1&query=bb.q%20CHICKEN%20%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5161%E8%99%9FB%E6%A3%9FB2&query_place_id=ChIJv5Yr1D49aTQRAH1lTTOYnnk", "outMeters": 482.8, "backMeters": 482.8, "estimated": true, "note": "沿用同址商場的路程與參考點，不含櫃位間或樓層移動。", "point": [24.1522, 120.6847], "pointSource": "專案同址商場參考點"},
+    amenities: {"seats": true, "air": true, "drink": true, "wifi": null, "power": null},
+    facilityEvidence: {
+      seats: [true, "https://www.google.com/maps/search/?api=1&query=bb.q%20CHICKEN%20%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5161%E8%99%9FB%E6%A3%9FB2&query_place_id=ChIJv5Yr1D49aTQRAH1lTTOYnnk", "商家或用餐紀錄提到內用座位。"],
+      air: [true, "https://www.google.com/maps/search/?api=1&query=bb.q%20CHICKEN%20%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5161%E8%99%9FB%E6%A3%9FB2&query_place_id=ChIJv5Yr1D49aTQRAH1lTTOYnnk", "依百貨室內用餐環境推估。", "estimated"],
+      drink: [true, "https://www.google.com/maps/search/?api=1&query=bb.q%20CHICKEN%20%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5161%E8%99%9FB%E6%A3%9FB2&query_place_id=ChIJv5Yr1D49aTQRAH1lTTOYnnk", "用餐資訊或套餐說明提及飲品，是否另計費依門市為準。"],
+      wifi: [null, null, "未查到此分店的明確資料。"],
+      power: [null, null, "未查到此分店的明確資料。"],
+    },
+    menuURL: "https://www.ubereats.com/tw/store/bbq-chicken-%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97/zOjW-q4YX9mGqpdUkOdPEQ",
+    photo: "assets/shops/shop-100.png",
+    photoSource: "https://www.bbqchicken.com.tw/",
+    photoFit: "contain",
+  });
+  businessHours["yizhong-100"] = {"days": "週一至週日", "hours": "週一至週四、週日 11:00–21:30，週五、週六 11:00–22:00", "closed": "無公休", "note": "最後點餐時間為閉店前 1 小時。"};
+  storefrontMenus["yizhong-100"] = {
+    source: "https://www.ubereats.com/tw/store/bbq-chicken-%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8%E5%BA%97/zOjW-q4YX9mGqpdUkOdPEQ",
+    originalCount: 16, count: 16,
+    categories: [
+      ["韓式炸雞", [
+        {"line": 1, "name": "去骨炸雞雙拼", "price": "494 元", "grams": {"雞肉": 380, "醬料": 40, "澱粉": 42, "植物油": 46, "香料": 2}, "kwh": 0.36},
+        {"line": 2, "name": "起司炸雞", "price": "402 元", "grams": {"雞肉": 290, "醬料": 40, "澱粉": 32, "植物油": 35, "香料": 2, "起司": 25}, "kwh": 0.36},
+        {"line": 4, "name": "半雞拼盤", "price": "447 元", "grams": {"雞肉": 380, "醬料": 40, "澱粉": 42, "植物油": 46, "香料": 2}, "kwh": 0.36},
+        {"line": 5, "name": "去骨炸雞拼盤", "price": "494 元", "grams": {"雞肉": 380, "醬料": 40, "澱粉": 42, "植物油": 46, "香料": 2}, "kwh": 0.36},
+        {"line": 6, "name": "起司炸雞翅", "price": "287 元", "grams": {"雞肉": 210, "醬料": 40, "澱粉": 23, "植物油": 25, "香料": 2, "起司": 25}, "kwh": 0.36},
+        {"line": 7, "name": "去骨半半炸雞", "price": "482 元", "grams": {"雞肉": 380, "醬料": 40, "澱粉": 42, "植物油": 46, "香料": 2}, "kwh": 0.36},
+        {"line": 8, "name": "蜂蜜蒜味炸雞", "price": "402 元", "grams": {"雞肉": 290, "醬料": 40, "澱粉": 32, "植物油": 35, "香料": 2, "蔥蒜": 9, "蜂蜜": 22}, "kwh": 0.36},
+        {"line": 9, "name": "bb.q 黃金炸雞", "price": "344 元", "grams": {"雞肉": 290, "醬料": 40, "澱粉": 32, "植物油": 35, "香料": 2}, "kwh": 0.36},
+        {"line": 10, "name": "秘製炸雞", "price": "402 元", "grams": {"雞肉": 290, "醬料": 40, "澱粉": 32, "植物油": 35, "香料": 2}, "kwh": 0.36},
+        {"line": 13, "name": "蜂蜜蒜味炸雞翅", "price": "287 元", "grams": {"雞肉": 210, "醬料": 40, "澱粉": 23, "植物油": 25, "香料": 2, "蔥蒜": 9, "蜂蜜": 22}, "kwh": 0.36},
+        {"line": 14, "name": "韓式甘醬炸雞", "price": "402 元", "grams": {"雞肉": 290, "醬料": 40, "澱粉": 32, "植物油": 35, "香料": 2}, "kwh": 0.36},
+      ]],
+      ["韓式料理", [
+        {"line": 3, "name": "金瑪莉冬粉捲", "price": "148 元", "grams": {"冬粉": 78, "海苔": 5, "蔬菜": 55, "植物油": 10}, "kwh": 0.196},
+        {"line": 11, "name": "馬西搜唷起司球", "price": "194 元", "grams": {"起司": 65, "麵粉": 45, "澱粉": 11, "植物油": 12, "香料": 2}, "kwh": 0.196},
+        {"line": 12, "name": "雜菜冬粉", "price": "194 元", "grams": {"冬粉": 78, "海苔": 5, "蔬菜": 55, "植物油": 10}, "kwh": 0.196},
+        {"line": 15, "name": "馬鈴薯燉排骨湯", "price": "278 元", "grams": {"高湯": 380, "豬肉": 145, "馬鈴薯": 105, "醬料": 24}, "kwh": 0.36},
+        {"line": 16, "name": "五花肉肉包起來", "price": "297 元", "grams": {"豬肉": 160, "蔬菜": 85, "醬料": 22}, "kwh": 0.196},
+      ]],
+    ]
+  };
+
+  for (const shop of restaurants.slice(50)) {
+    const menu = storefrontMenus[shop.id];
+    menu.sourceText = menu.categories.map(([group, dishes]) =>
+      group + "｜" + dishes.map(d => d.name + " " + d.price).join("、")
+    );
+  }
+}
+
 if (typeof module !== 'undefined') {
   module.exports = {restaurants, businessHours, storefrontMenus, storefrontMealProfile,
     electricityFactor, factors, factorBasis, estimateMeal, modes, roundTripDistance, features,

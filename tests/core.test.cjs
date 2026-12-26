@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const {roundTripDistance, seatingFor, estimateSeats, estimateMeal, features, restaurants, modes, emissions, selectRestaurants, mapEmbedUrl, googleDirectionsUrl, googleDirectionsEmbedUrl, storefrontMenus, storefrontMealProfile, businessHours} = require('../data.js');
 
 test('公開店家資料具有唯一 ID、合法距離與設施狀態', () => {
-  assert.equal(restaurants.length, 50);
+  assert.equal(restaurants.length, 100);
   const records = restaurants;
   assert.equal(new Set(records.map(item => item.id)).size, records.length);
   for (const item of records) {
@@ -35,7 +35,7 @@ test('搜尋、設施交集與無符合結果', () => {
   assert.deepEqual(selectRestaurants(restaurants,'',['wifi'],'near').map(item => item.id),[
     'directory-泰丘鍋物', 'directory-single-place-coffee-lab', 'directory-海底撈火鍋 中友店', 'directory-微滷'
   ]);
-  assert.equal(selectRestaurants(restaurants,'',['drink'],'near').length,31);
+  assert.equal(selectRestaurants(restaurants,'',['drink'],'near').length,67);
   assert.deepEqual(selectRestaurants(restaurants,'不存在的店名',['wifi','drink'],'near'),[]);
 });
 test('排序不修改原始資料', () => {
@@ -92,7 +92,7 @@ test('店家菜單存在，既有配方索引可用', () => {
     assert.equal(keys.size,menu.count);
     options += keys.size;
   }
-  assert.equal(options,2491);
+  assert.equal(options,3285);
   for (const store of restaurants) {
     const {capacity:[low,high],peak} = seatingFor(store);
     assert.ok(Number.isInteger(low) && Number.isInteger(high) && low >= 0 && high >= low,store.name);
@@ -105,7 +105,7 @@ test('店家菜單存在，既有配方索引可用', () => {
 });
 test('公開店家以各據點步行去回程計算，缺少資料保留空值', () => {
   const routes = restaurants.filter(shop => shop.walking);
-  assert.equal(routes.length,50);
+  assert.equal(routes.length,100);
   for (const {walking} of routes) assert.ok(walking.outMeters > 0 && walking.backMeters > 0);
   assert.ok(new Set(routes.map(shop=>roundTripDistance(shop))).size > 25);
   assert.equal(roundTripDistance({km:0.3}),null);
@@ -171,3 +171,24 @@ test('Single Place 咖啡店的搜尋、營業時間、菜單與估算', () => {
   }
 });
 
+
+test('新增分店具有圖片、門牌、營業時段、設施依據及獨立計價', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  assert.equal(new Set(restaurants.map(s => s.name)).size, 100);
+  const added = restaurants.slice(50);
+  assert.equal(new Set(added.map(s => s.menuURL)).size, 50);
+  for (const shop of added) {
+    assert.ok(fs.statSync(path.join(__dirname,'..',shop.photo)).size > 1000);
+    assert.ok(shop.address.startsWith('臺中市北區'));
+    const hours = businessHours[shop.id];
+    assert.ok(hours.days && hours.hours && hours.closed);
+    assert.ok(shop.walking.estimated && shop.walking.note);
+    for (const key of Object.keys(features)) {
+      assert.equal(shop.facilityEvidence[key][0], shop.amenities[key]);
+    }
+    for (const [,items] of storefrontMenus[shop.id].categories) {
+      for (const item of items) assert.match(item.price, /^[0-9]+ 元$/);
+    }
+  }
+});

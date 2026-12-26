@@ -3,9 +3,9 @@
 const assert = require('node:assert/strict');
 const {restaurants, storefrontMenus, storefrontMealProfile, estimateMeal, electricityFactor,
        roundTripDistance, modes, factors} = require('./data.js');
-assert.equal(restaurants.length, 50);
-assert.equal(new Set(restaurants.map(s=>s.id)).size, 50);
-assert.equal(Object.keys(storefrontMenus).length, 50);
+assert.equal(restaurants.length, 100);
+assert.equal(new Set(restaurants.map(s=>s.id)).size, 100);
+assert.equal(Object.keys(storefrontMenus).length, 100);
 let originals = 0, checked = 0, trips = 0;
 function equal(x,y) {
   assert.ok(Number.isFinite(x) && Math.abs(x-y) < 1e-8, x+' ≠ '+y);
@@ -50,7 +50,7 @@ for (const shop of restaurants) {
   originals+=lines.size;
   console.log(shop.name,lines.size,'→',keys.size,'筆通過');
 }
-assert.equal(originals,2316);
-assert.equal(checked,2491);
-assert.equal(trips,12455);
+assert.equal(originals,3110);
+assert.equal(checked,3285);
+assert.equal(trips,16425);
 console.log({shops:restaurants.length, originals, checked, trips});
