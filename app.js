@@ -126,7 +126,7 @@ function setLocationStatus(message) {
   const status = $('location-status');
   if (status.textContent !== message) status.textContent = message;
 }
-function stopLocationRecommendation(message, sort = 'near') {
+function stopLocationRecommendation(message, sort = 'near', animate = true) {
   const watch = locationWatch;
   locationWatch = null;
   if (watch?.id != null) watch.geolocation.clearWatch(watch.id);
@@ -135,7 +135,7 @@ function stopLocationRecommendation(message, sort = 'near') {
   $('sort').value = sort;
   $('location-option').disabled = true;
   setLocationStatus(message);
-  renderCards(true);
+  renderCards(animate);
 }
 $('campus-origin').addEventListener('click',() => {
   stopLocationRecommendation('以三民校區站為起點，按步行去程距離排序。');
@@ -823,7 +823,10 @@ initializeFilters();
 for (const jump of document.querySelectorAll('.jump a')) {
   jump.addEventListener('click', () => {
     resetFilters();
-    stopLocationRecommendation('已切換為資料原始順序，已點餐的店家仍會置頂。','default');
-    document.getElementById(jump.hash.slice(1)).scrollIntoView({block:'start'});
+    // 跳轉時直接排好圖卡，避免瀏覽器捲到動畫開始前的位置。
+    stopLocationRecommendation('已切換為資料原始順序，已點餐的店家仍會置頂。', 'default', false);
+    const target = document.getElementById(jump.hash.slice(1));
+    target.getAnimations().forEach(animation => animation.cancel());
+    target.scrollIntoView({block:'start'});
   });
 }
